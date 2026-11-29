@@ -86,6 +86,8 @@
 .src-list { margin: 0 0 10px 1.2em; }
 .src-list li { margin-bottom: 8px; overflow-wrap: anywhere; }
 @media print {
+  /* Print article content even if it has not scrolled into view. */
+  html.js .article-container article .reveal { opacity: 1; transform: none; transition: none; }
   .check-card { break-inside: avoid; box-shadow: none; }
   .checklist li::before { border-color: #555; }
 }
