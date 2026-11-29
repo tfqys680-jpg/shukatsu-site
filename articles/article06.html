@@ -39,6 +39,8 @@
 .checklist li::before{content:"";position:absolute;left:4px;top:13px;width:14px;height:14px;border:2px solid var(--green-soft);border-radius:3px;}
 .note{font-size:14px;color:#5a6b60;background:var(--kinari);border-radius:8px;padding:10px 14px;margin:0 0 26px;}
 @media print {
+  /* Print article content even if it has not scrolled into view. */
+  html.js .article-container article .reveal { opacity: 1; transform: none; transition: none; }
   .site-header, .global-nav, .to-top, .site-footer, .breadcrumb { display: none !important; }
   body { background: #fff; font-size: 11pt; }
   .tbl-wrap { overflow: visible; }
