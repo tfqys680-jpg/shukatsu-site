@@ -1260,3 +1260,19 @@
 - トップ新着3件・全記事一覧、sitemap、content-inventory、keyword-map、リンク台帳、編集カレンダー、最新記事記録を同期。指定画像原本・WebP派生・OGPと一般情報の注意事項を維持。
 - 公式Webの受付時間の表記不一致は公式窓口への確認を案内する注記を保持。専門家監修済みと表示しない。
 - ローカル検査後にコミットし共通ハーネスを実行。公開後のHTTP・HTML・画像の検証結果とPR/CIはPR本文・作業報告へ記録する。
+
+## 2026-11-29 デジタル終活チェック・未公開実装
+
+- 開始時の作業ツリーはクリーン。基点e1f8f24d65eec4125eaaa7dd91709ecb814fda86。
+- 既存article06と検索意図が重複。既存記事へ追記するプレビューをdrafts/article06-digital-update/に作成。公開記事本体・記事一覧・sitemapは変更せず。公開済み台帳の行・日付は維持、下書きの行を別途追加。
+- 同梱article-draftと画像を使用。news-briefは本文に不使用。PNG保存、WebP640/1280、OGP1200x630。
+- node tools/check-site.js / node tools/check-click-tracking.js 成功。ハーネス各3チェック成功、未コミットのため総合blocked（コミット禁止のユーザー指示を優先）。
+- package.json/lockfileおよびbuild/lint/型チェック専用コマンドなし。
+- コミット・プッシュ・PR・マージ・公開・デプロイ未実施。確認待ち。人による専門事項確認はymyl-review-queue参照。
+
+## 2026-11-29 デジタル終活の公開承認反映
+
+- ユーザーが既存記事反映からコミット・PR・マージ・公開まで明示承認。
+- article06へ差分を適用。初回公開日2026-07-06維持、実質更新日2026-11-29。画像・OGP・台帳・記事一覧・sitemap同期。候補slugは公開せず、作業用下書きを撤去。
+- 町田市公式案内を再取得し、受付開始前の記述と申込期間を照合。
+- 公開前後の検証・PRはdigital-shukatsu-first-checklist/publication-review.md参照。

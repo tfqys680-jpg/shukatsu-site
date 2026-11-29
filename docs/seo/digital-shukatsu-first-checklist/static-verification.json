@@ -1,0 +1,149 @@
+{
+  "http_resources": [
+    {
+      "path": "about.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article02.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article04.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article05.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article08.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article15.html",
+      "status": 200
+    },
+    {
+      "path": "articles/article18.html",
+      "status": 200
+    },
+    {
+      "path": "css/style.css",
+      "status": 200
+    },
+    {
+      "path": "disclaimer.html",
+      "status": 200
+    },
+    {
+      "path": "images/apple-touch-icon.png",
+      "status": 200
+    },
+    {
+      "path": "images/favicon-32.png",
+      "status": 200
+    },
+    {
+      "path": "images/favicon-48.png",
+      "status": 200
+    },
+    {
+      "path": "images/favicon.png",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "status": 200
+    },
+    {
+      "path": "js/main.js",
+      "status": 200
+    },
+    {
+      "path": "parent-shukatsu",
+      "status": 200
+    },
+    {
+      "path": "parent-shukatsu/living-alone",
+      "status": 200
+    },
+    {
+      "path": "privacy.html",
+      "status": 200
+    },
+    {
+      "path": "public/images/shukatsu/digital-shukatsu-first-checklist-hero-1280.webp",
+      "status": 200
+    },
+    {
+      "path": "public/images/shukatsu/digital-shukatsu-first-checklist-hero-640.webp",
+      "status": 200
+    },
+    {
+      "path": "where-to-ask",
+      "status": 200
+    },
+    {
+      "path": "favicon.ico",
+      "status": 200
+    },
+    {
+      "path": "public/images/shukatsu/digital-shukatsu-first-checklist-ogp.webp",
+      "status": 200
+    }
+  ],
+  "headings": {
+    "h1": 1,
+    "hierarchy_jumps": []
+  },
+  "datePublished": "2026-07-06",
+  "dateModified": "2026-11-10",
+  "canonical": "https://shukatsu-guide.jp/articles/article06.html",
+  "robots": "noindex, nofollow",
+  "faq_questions": 8,
+  "form_count": 0,
+  "published_files_unchanged": {
+    "articles/article06.html": true,
+    "index.html": true,
+    "sitemap.xml": true
+  },
+  "images": {
+    "digital-shukatsu-first-checklist-hero-640.webp": {
+      "size": [
+        640,
+        360
+      ],
+      "bytes": 23816
+    },
+    "digital-shukatsu-first-checklist-hero-1280.webp": {
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 66388
+    },
+    "digital-shukatsu-first-checklist-ogp.webp": {
+      "size": [
+        1200,
+        630
+      ],
+      "bytes": 67420
+    },
+    "digital-shukatsu-first-checklist-hero.png": {
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2036832
+    }
+  },
+  "browser_checks": {
+    "mobile_320_375_390": "not_run",
+    "horizontal_scroll": "not_run",
+    "CLS": "not_measured",
+    "OGP_visual": "not_run",
+    "reason": "Playwright executable unavailable; browser download HTTP 403; cloud browser local preview ERR_CONNECTION_REFUSED."
+  },
+  "source_image_unchanged": true
+}
