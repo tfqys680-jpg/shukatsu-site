@@ -107,6 +107,13 @@
 table.sheet input, table.sheet td { min-height: 1.6em; }
 table.sheet td.fill { min-width: 160px; }
 @media print {
+  /* Print article content even if it has not scrolled into view. */
+  html.js .article-container article .reveal { opacity: 1; transform: none; transition: none; }
+  .tbl-wrap:has(table.sheet) { overflow: visible; }
+  table.cmp.sheet { width: 100%; min-width: 0; table-layout: fixed; }
+  table.sheet td.fill { min-width: 0; }
+  table.sheet th, table.sheet td, table.sheet td.pname { white-space: normal; overflow-wrap: anywhere; }
+  table.sheet tr { break-inside: avoid; }
   .site-header, .global-nav, .to-top, .site-footer, .btn-cta, .breadcrumb { display: none !important; }
   body { background: #fff; font-size: 11pt; }
   .priority-group, table.cmp { box-shadow: none; break-inside: avoid; }
