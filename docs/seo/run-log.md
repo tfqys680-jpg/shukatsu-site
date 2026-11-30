@@ -1276,3 +1276,23 @@
 - article06へ差分を適用。初回公開日2026-07-06維持、実質更新日2026-11-29。画像・OGP・台帳・記事一覧・sitemap同期。候補slugは公開せず、作業用下書きを撤去。
 - 町田市公式案内を再取得し、受付開始前の記述と申込期間を照合。
 - 公開前後の検証・PRはdigital-shukatsu-first-checklist/publication-review.md参照。
+
+## 2026-11-30 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- 実行日時: 2026-11-30 09:08 JST（定期実行）
+- ブランチ: claude/seo-weekly-2026-11-30（main bfc6f17 起点）
+- 既存の未完了PR: #104（介護保険料の通知書記事・codexブランチ）のみ。週次SEO・article11を扱うPRなし、重複なし
+- 判定: 前回の大幅更新（2026-11-10）から20日で隔週条件を満たすため、優先順位1位の終活チェックリスト（article11）を大幅更新。編集カレンダー2026-12後半の「導入/FAQ/家族で話す案内更新」を、年末年始（約4〜5週間後）の需要に合わせて前倒し。新規記事は11/24・11/27・11/29に運営者指示の公開が続いており、2027-01予定記事は運営者判断・一次情報照合待ちのため今回は作成しない
+- 処理したタスク:
+  - article11: 「年末年始に家族で見直す：年1回の確認手順」節を追加（見直す5項目の優先順位、年内・当日・年明けの手順、会話例3、失敗例3、状況別4ケース）。FAQ2件を追加しFAQPage構造化データと一致。導入文・目次から節へ導線。親の確認は/parent-shukatsu/questions/#sec-kiseiへ分担しカニバリゼーションを回避
+  - 日付同期: Article dateModified・本文の最終更新日・sitemap lastmod・content-inventory・keyword-mapを2026-11-30へ（マージ日が異なる場合は同期が必要）
+  - 内部リンク: article11→questions#sec-kisei、siblings、ohitorisama、where-to-ask、PDF（internal-link-map.csvに1行追加）
+- 変更URL: /articles/article11.html
+- 作成・変更ファイル: articles/article11.html、sitemap.xml、docs/seo/content-inventory.csv、docs/seo/keyword-map.csv、docs/seo/internal-link-map.csv、docs/seo/editorial-calendar.csv、docs/seo/ymyl-review-queue.md、docs/seo/automation-state.json、docs/seo/run-log.md
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 66・内部リンク2249）、`node tools/check-click-tracking.js` PASSED。補助監査: sitemap 60URLのcanonical自己参照一致・意図しないnoindexなし・drafts混入なし・画像alt欠落なし・PDF/DOCXローカルリンク切れなし。robots.txtはAllow: /とSitemap指定のみ。共通ハーネスはコミット後に実行（結果はPR本文）。モバイル・印刷の実表示はブラウザ未確認（既存CSSのクラスのみ使用）。PDFは変更なし
+- Search Console: docs/seo/sc-data/ なし。分析・効果測定は数値を推測せず未実施
+- 季節需要: 6〜10週間後（2027-01-11〜02-08）は年明け・春彼岸準備前。春彼岸（03-20頃）は2027-02上旬のarticle14更新で対応予定。年末年始の帰省は今回article11と既存questions#sec-kiseiで対応
+- 定期頻度: 月次レビューは12月最初の実行（12/7）で実施。四半期article08確認は外部の価格・販売確認が必要で未実施のまま、12月前半の2027年版更新と合わせる。半期YMYLは2027-01
+- YMYL: 新たな法令・期限・金額の記載なし。年末年始の窓口休業は具体日付を書かず公式案内の確認を案内（e-Gov到達不可で原文照合できないため）。専門家レビュー未実施の表示は維持
+- 阻害要因: Search Consoleデータ未取得、laws.e-gov.go.jpがネットワーク許可外、article08の価格・販売状況の一次確認、2027-01記事の案A/B判断
+- 次回予定（2026-12-07）: 月次レビュー（親の終活クラスタ内部リンク・title/description重複・孤立ページ・カニバリ）。12月前半のarticle08 2027年版更新の準備（価格・販売状況は確認できた範囲のみ、推測しない）
