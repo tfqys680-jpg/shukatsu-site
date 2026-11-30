@@ -51,7 +51,7 @@
     "2026-11-23 週次: check-site全通過（HTML 64・内部リンク2152）・補助監査（canonical/noindex/sitemap/drafts混入/title・description重複/画像alt/PDF・DOCXリンク/孤立ページ）異常なし。編集カレンダー・content-inventoryの公開状態をgit履歴（PR #58/#74/#80/#83/#85/#94/#95/#96）と同期。PR #74統合（旧PR #44/#45/#47/#50/#52/#57/#62）は2026-11-10マージ済みを確認しpendingから解消。2027-01「子どものいない夫婦の終活」の設計書を作成（本文・公開なし）",
     "2026-11-23 PR #97監査修正: 本番58 URLすべてHTTP 200・HTMLがmain a48598dと一致。公開inventoryとsitemapの集合一致。keyword-map車売却の公開状態と更新日5件を同期、about本文追加（0b87c27・2026-07-08）を台帳へ反映、sitemap 4件のlastmod訂正。おひとりさま記事の旧公開不可・案A/B待ちを解消。2027-01記事は設計のみを維持。",
     "2026-11-24 運営者が川崎市終活情報登録記事の公開・デプロイ・コミット・プッシュ・PR作成・マージを承認。正式URL・日付・sitemap・台帳・公開導線を同期。専門家レビュー未実施と受付時間の資料間不一致の注意を保持。",
-    "2026-11-30 週次: check-site全通過（HTML 66・内部リンク2249）・click-tracking通過・補助監査（sitemap 60URLのcanonical一致/noindex・drafts混入なし/画像alt/PDF・DOCXローカルリンク）異常なし。article11へ年末年始の見直し節を追加（編集カレンダー2026-12後半タスクの前倒し、ドラフトPR作成まで。マージ・公開は未実施）"
+    "2026-11-30 週次: check-site全通過（HTML 66・内部リンク2249）・click-tracking通過・印刷時にリビール要素が消える既存不具合をcss/style.cssの@media printで全体修正・補助監査（sitemap 60URLのcanonical一致/noindex・drafts混入なし/画像alt/PDF・DOCXローカルリンク）異常なし。article11へ年末年始の見直し節を追加（編集カレンダー2026-12後半タスクの前倒し、ドラフトPR作成まで。マージ・公開は未実施）"
   ],
   "pending_review_tasks": [
     "/column/car-sale-retirement-checklist/: 2026-11-06運営者がコミット・プッシュ・PR・マージ・公開を明示承認。公開設定・導線を実装。専門家レビュー未実施は継続。一次資料3件の照合方法はsource-policy.md。",

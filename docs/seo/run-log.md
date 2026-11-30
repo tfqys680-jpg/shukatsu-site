@@ -1287,9 +1287,10 @@
   - article11: 「年末年始に家族で見直す：年1回の確認手順」節を追加（見直す5項目の優先順位、年内・当日・年明けの手順、会話例3、失敗例3、状況別4ケース）。FAQ2件を追加しFAQPage構造化データと一致。導入文・目次から節へ導線。親の確認は/parent-shukatsu/questions/#sec-kiseiへ分担しカニバリゼーションを回避
   - 日付同期: Article dateModified・本文の最終更新日・sitemap lastmod・content-inventory・keyword-mapを2026-11-30へ（マージ日が異なる場合は同期が必要）
   - 内部リンク: article11→questions#sec-kisei、siblings、ohitorisama、where-to-ask、PDF（internal-link-map.csvに1行追加）
-- 変更URL: /articles/article11.html
-- 作成・変更ファイル: articles/article11.html、sitemap.xml、docs/seo/content-inventory.csv、docs/seo/keyword-map.csv、docs/seo/internal-link-map.csv、docs/seo/editorial-calendar.csv、docs/seo/ymyl-review-queue.md、docs/seo/automation-state.json、docs/seo/run-log.md
-- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 66・内部リンク2249）、`node tools/check-click-tracking.js` PASSED。補助監査: sitemap 60URLのcanonical自己参照一致・意図しないnoindexなし・drafts混入なし・画像alt欠落なし・PDF/DOCXローカルリンク切れなし。robots.txtはAllow: /とSitemap指定のみ。共通ハーネスはコミット後に実行（結果はPR本文）。モバイル・印刷の実表示はブラウザ未確認（既存CSSのクラスのみ使用）。PDFは変更なし
+  - テクニカル修正（印刷）: Playwrightの印刷メディア確認で、スクロール前のリビール要素がopacity 0のまま印刷される既存不具合をarticle11で確認（PR #102/#103は5ページへの個別対処）。css/style.cssに@media printで.revealを常時表示する全体ルールを追加。article11・questions・トップ・article08で印刷時の非表示0件、画面表示のアニメーションは維持
+- 変更URL: /articles/article11.html（本文）。css/style.css変更により全ページの印刷表示に影響（画面表示は変更なし）
+- 作成・変更ファイル: css/style.css、articles/article11.html、sitemap.xml、docs/seo/content-inventory.csv、docs/seo/keyword-map.csv、docs/seo/internal-link-map.csv、docs/seo/editorial-calendar.csv、docs/seo/ymyl-review-queue.md、docs/seo/automation-state.json、docs/seo/run-log.md
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 66・内部リンク2249）、`node tools/check-click-tracking.js` PASSED。補助監査: sitemap 60URLのcanonical自己参照一致・意図しないnoindexなし・drafts混入なし・画像alt欠落なし・PDF/DOCXローカルリンク切れなし。robots.txtはAllow: /とSitemap指定のみ。共通ハーネスはコミット後に実行（結果はPR本文）。Playwright（file://）で320/375/390pxの横スクロールなし、印刷メディアで新節を含む全要素の表示を確認。目視のスクリーンショット確認・実機確認は未実施。PDFは変更なし
 - Search Console: docs/seo/sc-data/ なし。分析・効果測定は数値を推測せず未実施
 - 季節需要: 6〜10週間後（2027-01-11〜02-08）は年明け・春彼岸準備前。春彼岸（03-20頃）は2027-02上旬のarticle14更新で対応予定。年末年始の帰省は今回article11と既存questions#sec-kiseiで対応
 - 定期頻度: 月次レビューは12月最初の実行（12/7）で実施。四半期article08確認は外部の価格・販売確認が必要で未実施のまま、12月前半の2027年版更新と合わせる。半期YMYLは2027-01
