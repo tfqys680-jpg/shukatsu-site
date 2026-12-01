@@ -50,7 +50,8 @@
     "2026-11-21 運営者依頼: 職場への介護相談準備記事の公開準備。公式出典・注意事項・提供生成画像を保持、正式URL・日付・sitemap・公開導線・台帳を同期。実行証跡はPR参照",
     "2026-11-23 週次: check-site全通過（HTML 64・内部リンク2152）・補助監査（canonical/noindex/sitemap/drafts混入/title・description重複/画像alt/PDF・DOCXリンク/孤立ページ）異常なし。編集カレンダー・content-inventoryの公開状態をgit履歴（PR #58/#74/#80/#83/#85/#94/#95/#96）と同期。PR #74統合（旧PR #44/#45/#47/#50/#52/#57/#62）は2026-11-10マージ済みを確認しpendingから解消。2027-01「子どものいない夫婦の終活」の設計書を作成（本文・公開なし）",
     "2026-11-23 PR #97監査修正: 本番58 URLすべてHTTP 200・HTMLがmain a48598dと一致。公開inventoryとsitemapの集合一致。keyword-map車売却の公開状態と更新日5件を同期、about本文追加（0b87c27・2026-07-08）を台帳へ反映、sitemap 4件のlastmod訂正。おひとりさま記事の旧公開不可・案A/B待ちを解消。2027-01記事は設計のみを維持。",
-    "2026-11-24 運営者が川崎市終活情報登録記事の公開・デプロイ・コミット・プッシュ・PR作成・マージを承認。正式URL・日付・sitemap・台帳・公開導線を同期。専門家レビュー未実施と受付時間の資料間不一致の注意を保持。"
+    "2026-11-24 運営者が川崎市終活情報登録記事の公開・デプロイ・コミット・プッシュ・PR作成・マージを承認。正式URL・日付・sitemap・台帳・公開導線を同期。専門家レビュー未実施と受付時間の資料間不一致の注意を保持。",
+    "2026-12-01 認知症研究ニュース記事の公開承認反映：正式URL・実公開日・SEO・sitemap・導線・台帳同期。"
   ],
   "pending_review_tasks": [
     "/column/car-sale-retirement-checklist/: 2026-11-06運営者がコミット・プッシュ・PR・マージ・公開を明示承認。公開設定・導線を実装。専門家レビュー未実施は継続。一次資料3件の照合方法はsource-policy.md。",
@@ -71,7 +72,8 @@
     "/column/shukatsu-free-consultation-preparation/: 2026-11-09運営者がコミット・プッシュ・PR・マージ・公開を明示承認。専門家レビューは未実施。",
     "article11相続期限の法務レビューは未実施。2026-11-10一次資料照合と注意書き追加は専門家レビューとは別。",
     "おひとりさまの終活チェックリスト: 2026-11-17に案Aで公開済み（PR #91）。一次情報確認は同PR・source-policy.mdの記録に基づく。法務・医療の専門家レビューは任意・未実施。公開状態とは区別する。",
-    "2027-01 子どものいない夫婦の終活: 案A（新規URL候補 /column/childless-couple-shukatsu-checklist/）/案B（既存記事へ統合）の運営者判断、民法の相続人・遺留分の一次情報原文照合（未実施）。設計書 docs/seo/childless-couple-shukatsu-article-plan.md"
+    "2027-01 子どものいない夫婦の終活: 案A（新規URL候補 /column/childless-couple-shukatsu-checklist/）/案B（既存記事へ統合）の運営者判断、民法の相続人・遺留分の一次情報原文照合（未実施）。設計書 docs/seo/childless-couple-shukatsu-article-plan.md",
+    "/column/dementia-research-news-family-checklist/: 2026-12-01公開承認・注意事項掲載。医学・法務の専門家レビュー、全文確認、iPhone実機検証は未実施。"
   ],
   "blocked_tasks": [
     "エンディングノート比較記事の実機確認・自前写真（運営者の実物確認が必要）",
