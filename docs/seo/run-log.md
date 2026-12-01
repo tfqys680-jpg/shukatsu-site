@@ -1276,3 +1276,15 @@
 - article06へ差分を適用。初回公開日2026-07-06維持、実質更新日2026-11-29。画像・OGP・台帳・記事一覧・sitemap同期。候補slugは公開せず、作業用下書きを撤去。
 - 町田市公式案内を再取得し、受付開始前の記述と申込期間を照合。
 - 公開前後の検証・PRはdigital-shukatsu-first-checklist/publication-review.md参照。
+
+## 2026-12-01 認知症研究ニュースの未公開記事実装
+
+- main 45bd01dce285c51d29c0a63be11f30850c236df9から専用checkoutで着手。初期git statusはclean。同目的のopen PR検索結果なし。既存差分の上書きなし。
+- drafts/dementia-research-news-family-checklist/index.html、指定PNGとWebP4点、原稿・検証記録を追加。SEO台帳は下書きとして登録。sitemap・公開ページ導線・既存記事の本文と日付は変更なし。
+- node tools/check-site.js / node tools/check-click-tracking.js 通過。共通ハーネス3チェック通過、未コミット差分のため総合blocked。ユーザーのコミット禁止を優先。
+- 320/375/390pxの同一オリジンiframeで横はみ出し・欠落なし、初回CLS0。375pxメニュー・FAQ開閉確認。iPhone Safari実機・SNS配信は未検証。
+- 公開・デプロイ・コミット・プッシュ・PR・マージ未実施。医学・法務確認事項と変更一覧は同名SEOフォルダーのimplementation-review.mdを参照。
+
+### 2026-12-01 認知症研究ニュース記事の公開承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示承認。先行する操作禁止を解除。正式URL `/column/dementia-research-news-family-checklist/` に移動しnoindex解除、実公開日・更新日2026-12-01、Article・sitemap・台帳・トップ新着/全記事・ハブ導線を同期。コンピューター解析と臨床試験の区別、公開抄録のみ確認・全文未確認、医療専門家レビュー未実施と注意事項を維持。承認・適応の断定や投薬推奨なし。利用条件・広告該当性の法的判断を確認済みとは扱わない。検証の詳細は同名フォルダーpublication-review.md。
