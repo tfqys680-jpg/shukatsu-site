@@ -1288,3 +1288,17 @@
 ### 2026-12-01 認知症研究ニュース記事の公開承認反映
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示承認。先行する操作禁止を解除。正式URL `/column/dementia-research-news-family-checklist/` に移動しnoindex解除、実公開日・更新日2026-12-01、Article・sitemap・台帳・トップ新着/全記事・ハブ導線を同期。コンピューター解析と臨床試験の区別、公開抄録のみ確認・全文未確認、医療専門家レビュー未実施と注意事項を維持。承認・適応の断定や投薬推奨なし。利用条件・広告該当性の法的判断を確認済みとは扱わない。検証の詳細は同名フォルダーpublication-review.md。
+
+
+## 2026-12-04 公営墓地申込みチェック・未公開実装
+
+- 最新main 4629b7dの新規checkout（開始時clean）。同目的open PRなし。既存の別作業差分は無変更。
+- 添付原稿を基にdrafts/public-cemetery-application-checklistへ確認用記事を追加。公営墓地の申込資格・行政募集の確認に絞り、既存生前墓/墓じまいと区別。指定PNGとWebP4点、原稿・画像情報・実装/ハーネス記録を追加。news-briefは不使用。
+- noindex・公開日未定・sitemap非掲載。SEO2台帳は下書き登録。既存公開HTML/画像/共通CSS/JSとsitemapは無変更。
+- siteとclick-trackingの既存検査成功。共通ハーネス3チェックpassed、コミット禁止によるdirtyのため総合blocked。専用build/lint/型チェックなし。モバイル/PC描画・CLSはブラウザー環境不足で未実施（合格扱いなし）。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。人の確認待ちで停止。詳細はpublic-cemetery-application-checklist/implementation-review.md。
+
+
+### 2026-12-04 公営墓地記事・公開操作の承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
