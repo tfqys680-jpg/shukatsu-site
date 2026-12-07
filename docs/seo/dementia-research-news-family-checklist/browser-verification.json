@@ -1,0 +1,36 @@
+{
+  "method": "Chromium through CUA, same-origin iframe viewports; initial load, buffered layout-shift observer; no throttling",
+  "viewports": [
+    {
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "brokenImages": 0,
+      "cls": 0
+    },
+    {
+      "width": 375,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "brokenImages": 0,
+      "cls": 0
+    },
+    {
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "brokenImages": 0,
+      "cls": 0
+    }
+  ],
+  "mobileInteractions": {
+    "width": 375,
+    "menuAriaExpanded": "true",
+    "firstFaqOpen": true
+  },
+  "limits": [
+    "iPhone Safari実機は未検証",
+    "SNSカードの実配信・キャッシュ未検証",
+    "遅い回線・低速CPU・実利用データのCLS未計測"
+  ]
+}

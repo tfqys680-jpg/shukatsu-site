@@ -189,3 +189,14 @@
 /parent-shukatsu/,/column/parent-care-family-conversation/,公開記事への導線,介護の話を始める前の準備と会話例
 /parent-shukatsu/questions/,/column/parent-care-family-conversation/,公開記事への導線,介護の話を始める前の準備と会話例
 /column/parent-care-family-conversation/,/articles/article02.html;/where-to-ask/;/column/work-care-consultation-preparation/;/parent-shukatsu/questions/,記事→関連記事,記録・相談先・介護開始後の職場相談・終活全般の質問
+/,/column/care-insurance-premium-notice-checklist/,公開記事への導線,介護保険料の通知書確認
+/parent-shukatsu/,/column/care-insurance-premium-notice-checklist/,公開記事への導線,介護保険料の通知書確認
+/column/care-insurance-premium-notice-checklist/,/articles/article02.html;/cost/;/column/care-facility-food-housing-cost-application-checklist/;/where-to-ask/,記事→関連記事,終活ノート・費用整理・介護施設費用・相談先
+/column/dementia-research-news-family-checklist/,/articles/article02.html;/column/parent-care-family-conversation/;/parent-shukatsu/questions/,記事→記事,CTAと関連記事から既存の整理・会話へ
+/,/column/dementia-research-news-family-checklist/,トップ→記事,新着3本・全記事一覧
+/parent-shukatsu/,/column/dementia-research-news-family-checklist/,ハブ→記事,親の終活関連記事一覧
+/,/column/public-cemetery-application-checklist/,トップ→記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
+/parent-shukatsu/,/column/public-cemetery-application-checklist/,ハブ→記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
+/articles/article14.html,/column/public-cemetery-application-checklist/,関連記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
+/column/pre-need-grave-guide/,/column/public-cemetery-application-checklist/,関連記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
+/column/public-cemetery-application-checklist/,/column/pre-need-grave-guide/;/articles/article14.html;/articles/article02.html,記事→関連記事,生前墓・墓じまい・終活ノート

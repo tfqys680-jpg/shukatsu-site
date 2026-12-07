@@ -1298,3 +1298,28 @@
 - 阻害要因: Search Consoleデータ未取得、laws.e-gov.go.jpがネットワーク許可外、article08の価格・販売状況の一次確認、2027-01記事の案A/B判断
 - PR: #105（ドラフト）https://github.com/tfqys680-jpg/shukatsu-site/pull/105
 - 次回予定（2026-12-07）: 月次レビュー（親の終活クラスタ内部リンク・title/description重複・孤立ページ・カニバリ）。12月前半のarticle08 2027年版更新の準備（価格・販売状況は確認できた範囲のみ、推測しない）
+## 2026-12-01 認知症研究ニュースの未公開記事実装
+
+- main 45bd01dce285c51d29c0a63be11f30850c236df9から専用checkoutで着手。初期git statusはclean。同目的のopen PR検索結果なし。既存差分の上書きなし。
+- drafts/dementia-research-news-family-checklist/index.html、指定PNGとWebP4点、原稿・検証記録を追加。SEO台帳は下書きとして登録。sitemap・公開ページ導線・既存記事の本文と日付は変更なし。
+- node tools/check-site.js / node tools/check-click-tracking.js 通過。共通ハーネス3チェック通過、未コミット差分のため総合blocked。ユーザーのコミット禁止を優先。
+- 320/375/390pxの同一オリジンiframeで横はみ出し・欠落なし、初回CLS0。375pxメニュー・FAQ開閉確認。iPhone Safari実機・SNS配信は未検証。
+- 公開・デプロイ・コミット・プッシュ・PR・マージ未実施。医学・法務確認事項と変更一覧は同名SEOフォルダーのimplementation-review.mdを参照。
+
+### 2026-12-01 認知症研究ニュース記事の公開承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示承認。先行する操作禁止を解除。正式URL `/column/dementia-research-news-family-checklist/` に移動しnoindex解除、実公開日・更新日2026-12-01、Article・sitemap・台帳・トップ新着/全記事・ハブ導線を同期。コンピューター解析と臨床試験の区別、公開抄録のみ確認・全文未確認、医療専門家レビュー未実施と注意事項を維持。承認・適応の断定や投薬推奨なし。利用条件・広告該当性の法的判断を確認済みとは扱わない。検証の詳細は同名フォルダーpublication-review.md。
+
+
+## 2026-12-04 公営墓地申込みチェック・未公開実装
+
+- 最新main 4629b7dの新規checkout（開始時clean）。同目的open PRなし。既存の別作業差分は無変更。
+- 添付原稿を基にdrafts/public-cemetery-application-checklistへ確認用記事を追加。公営墓地の申込資格・行政募集の確認に絞り、既存生前墓/墓じまいと区別。指定PNGとWebP4点、原稿・画像情報・実装/ハーネス記録を追加。news-briefは不使用。
+- noindex・公開日未定・sitemap非掲載。SEO2台帳は下書き登録。既存公開HTML/画像/共通CSS/JSとsitemapは無変更。
+- siteとclick-trackingの既存検査成功。共通ハーネス3チェックpassed、コミット禁止によるdirtyのため総合blocked。専用build/lint/型チェックなし。モバイル/PC描画・CLSはブラウザー環境不足で未実施（合格扱いなし）。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。人の確認待ちで停止。詳細はpublic-cemetery-application-checklist/implementation-review.md。
+
+
+### 2026-12-04 公営墓地記事・公開操作の承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
