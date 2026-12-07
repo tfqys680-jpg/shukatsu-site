@@ -1,5 +1,13 @@
 # 情報源ポリシー（source-policy）
 
+## 2026-12-07 詐欺被害の回復依頼前の契約確認（ローカル下書き）
+
+- 対象：`drafts/fraud-recovery-contract-checklist/index.html`。未公開・noindex・sitemap非掲載・記事日付未定。
+- 国民生活センター https://www.kokusen.go.jp/news/data/n-20261201_1.html と https://www.kokusen.go.jp/pdf/n-20261201_1.pdf （全5頁）の本文を2026-12-07照合。2026-12-01公表。全世代向けの注意喚起を高齢者限定の統計として扱わない。
+- 公式相談先 https://www.kokusen.go.jp/map/index.html の本文を確認。連絡方法・受付条件・時間は公式ページへ誘導。
+- 三つの質問・五欄メモ・記録整理・家族の声かけは編集提案。個別契約の取消し・解約・費用返還・回収は保証しない。専門家レビュー未実施。詳細：`fraud-recovery-contract-checklist/source-review.md`。
+- 添付原稿・生成PNG原本を保持。news-briefと実装プロンプトは記事本文に混ぜない。公開等の操作は禁止、ユーザー確認待ち。
+
 ## 優先順位
 
 1. 法令・公的機関（法務省・国税庁・厚生労働省・裁判所・消費者庁・自治体・JPRS等の一次情報）
@@ -593,3 +601,7 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 ### 2026-12-04 公営墓地記事・公開操作の承認反映
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
+
+### 2026-12-07 被害回復の契約確認記事・公開操作の承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/fraud-recovery-contract-checklist/` へ移動し、index/follow、実公開用日付2026-12-07、Article・sitemap・SEO台帳・トップ新着/全記事一覧・親の終活ハブを同期。公式HTML・PDF5頁・公式相談先案内を同日再確認。全世代の注意喚起と本人・家族向けという編集判断を区別し、回収保証・架空監修を追加しない。専門家レビューとモバイル実描画/CLS実測は未実施のまま明示。指定画像・原本保持を維持。先行する下書き報告とverification.jsonはその時点の記録として残す。公開作業の最新記録は `fraud-recovery-contract-checklist/publication-review.md` を参照。
