@@ -1323,3 +1323,23 @@
 ### 2026-12-04 公営墓地記事・公開操作の承認反映
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
+
+## 2026-12-07 週次SEO定期実行＋12月の月次レビュー（Asia/Tokyo 09:07）
+
+- ブランチ: `claude/seo-weekly-2026-11-30`（既存のドラフトPR #105を更新）。PR #105の「次回予定」が今回の作業（月次レビュー・article08準備）そのもので、同じ週次タスクの未完了PRのため、新しいブランチ・PRは作らなかった（2026-07-27の前例と同じ扱い）。
+- 開始時: 作業ツリーはクリーン。origin/main = e8d08e8。open PRは #105 のみ。
+- 最新mainの統合: PR #105（基点45bd01d）へ main e8d08e8 をマージ。run-log.md・ymyl-review-queue.md・automation-state.json のコンフリクトは両方の記録を残して解消（last_new_articleはmainの2026-12-04、last_major_updateはPR #105の内容）。
+- 月次（12月最初の実行）:
+  - title・meta descriptionの重複なし。sitemap 63 URLのcanonicalはすべて自己参照。意図しないnoindexなし。drafts（parent-care-without-burnout）はnoindex・sitemap非掲載。H1は全ページ1つ。画像altの欠落なし。PDF・DOCXのローカルリンク切れなし。robots.txt問題なし。
+  - 孤立ページなし（被リンク最少はarticle03と/column/shukatsu-information-registration-checklist/の各1件。次回以降の関連記事調整の候補）。
+  - keyword-mapの公開中ページで主キーワードの重複なし（カニバリゼーションの機械確認）。
+  - ハブ→記事・記事→ハブ: 親の終活ハブに掲載されているのにハブへ戻るリンクがない記事を確認し、`/column/care-insurance-premium-notice-checklist/` と `/column/public-cemetery-application-checklist/` の関連記事へハブへのリンクを1件ずつ追加。本文・日付は変更していない（リンク追加は実質更新に数えない）。article08・15・17・18もハブから掲載されているが戻りリンクはなく、関連の深さを見て次回判断。
+  - Search Console: docs/seo/sc-data/ がないため、表示回数・CTR・11〜30位クエリ・前月比較は未実施（数値は推測しない）。
+- 編集カレンダー2026-12前半（article08 2027年版）: 実行環境から出版社・メーカー・Amazon・楽天へ接続できず、販売状況・価格を確認できなかった。本文は変更せず、設計と確認表を `docs/seo/article08-2027-update-plan.md` に作成。年号だけの変更はしない。2026-10期の四半期確認も同じ理由で未実施のまま。
+- 新規記事: なし（2026-12-04に運営者承認の新規記事が公開済み）。大幅更新: なし（article11の大幅更新がPR #105で未マージのため、隔週枠を重ねない）。
+- 季節需要（6〜10週間後＝2027-01-18〜02-15）: 該当する主要な季節イベントなし。年末年始の需要はPR #105のarticle11の節で対応済み。春のお彼岸（3月）は次回以降に確認。
+- 変更URL: /column/care-insurance-premium-notice-checklist/、/column/public-cemetery-application-checklist/（関連記事リンク1件ずつ）。作成ファイル: docs/seo/article08-2027-update-plan.md。
+- テスト: `node tools/check-site.js` ALL CHECKS PASSED（HTML 69・内部リンク2358）。`node tools/check-click-tracking.js` PASSED。Playwright（file://）で変更2ページの320/375/390pxに横スクロールなし。共通ハーネス passed（commit 75f634d、harness-regression／site／click-tracking、release_ready=false）。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。
+- YMYL: 今回は本文の追加・変更なし。新たな出典照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
+- 阻害要因: 外部ネットワーク不可（article08の商品確認、e-Gov）。Search Consoleデータなし。
+- 次回予定（2026-12-14）: PR #105のマージ状況確認（マージ日に合わせた日付同期）。article08は商品確認ができ次第、隔週枠で2027年版更新。2027-01の子どものいない夫婦の終活は運営者の案A/B判断待ち。
