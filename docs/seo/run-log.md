@@ -1,5 +1,15 @@
 # 実行ログ（run-log）
 
+## 2026-12-07 被害回復の追加契約確認・未公開ローカル実装
+
+- 最新main `e8d08e88a6cb1c36123a18900b640311637ed602` を専用cloneへ取得し、開始時clean。ローカルブランチ `codex/draft-fraud-recovery-20261207`。同目的の未完了PRなし。別作業の未コミット差分は無変更。
+- `drafts/fraud-recovery-contract-checklist/index.html` を新規実装。検索意図の強い重複なし。原稿の導入・見出し・本文・6チェック・FAQ3・CTA・出典を保持し、全世代向け注意喚起の表現を1か所精度調整。news-briefは本文に不使用。
+- 指定PNG原本を保持し、WebP640/960/1600pxとOGP1200×630に実使用。noindex・日付未定・sitemap非掲載・公開側の導線なし。公開HTML・共通CSS/JS・既存画像・sitemapは無変更。
+- 公式HTML/PDF5頁/相談先案内の本文照合。専門家レビュー未実施と編集提案を明示。国民生活センターの資料公表日を記事公開日に流用しない。
+- check-site（HTML70・内部リンク2377）、check-click-tracking、回帰4 tests、下書き受入39アサーション、git diff --check成功。共通ハーネス3チェックはpassed、未コミット差分により総合blocked/終了1。ユーザーのコミット禁止を優先。
+- build/lint/型チェックは設定未定義。ブラウザー実体不足・公式配布先HTTP403・代替ブラウザーのローカル接続不可により、モバイル/PC実描画・CLS/LCP・実機確認は未実施。成功とは記載しない。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。確認待ちで停止。全変更ファイル、画像の実寸/容量、証跡、人手確認事項は `fraud-recovery-contract-checklist/implementation-review.md` と同フォルダーの資料を参照。
+
 ## 2026-09-21（週次・定期実行・隔週大幅更新）
 
 - 実行日時: 2026-09-21 09:07 JST（Asia/Tokyo。無人の定期実行）
@@ -1302,3 +1312,7 @@
 ### 2026-12-04 公営墓地記事・公開操作の承認反映
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
+
+### 2026-12-07 被害回復の契約確認記事・公開操作の承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/fraud-recovery-contract-checklist/` へ移動し、index/follow、実公開用日付2026-12-07、Article・sitemap・SEO台帳・トップ新着/全記事一覧・親の終活ハブを同期。公式HTML・PDF5頁・公式相談先案内を同日再確認。全世代の注意喚起と本人・家族向けという編集判断を区別し、回収保証・架空監修を追加しない。専門家レビューとモバイル実描画/CLS実測は未実施のまま明示。指定画像・原本保持を維持。先行する下書き報告とverification.jsonはその時点の記録として残す。公開作業の最新記録は `fraud-recovery-contract-checklist/publication-review.md` を参照。

@@ -1,0 +1,457 @@
+{
+  "recorded_at": "2026-12-07T09:52:01.879242+09:00",
+  "scope": "local unpublished draft; no commit/push/PR/merge/deployment",
+  "base_commit": "e8d08e88a6cb1c36123a18900b640311637ed602",
+  "branch": "codex/draft-fraud-recovery-20261207",
+  "agent_harness": {
+    "schema_version": 1,
+    "status": "blocked",
+    "release_ready": false,
+    "started_at": "2026-12-07T00:52:01.163581+00:00",
+    "checks": [
+      {
+        "id": "harness-regression",
+        "command": [
+          "python3",
+          "tools/agent-harness/test_runner.py"
+        ],
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.123,
+        "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.073s\n\nOK\n"
+      },
+      {
+        "id": "site",
+        "command": [
+          "node",
+          "tools/check-site.js"
+        ],
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.163,
+        "output": "HTML files: 70, internal links checked: 2377\nALL CHECKS PASSED\n"
+      },
+      {
+        "id": "click-tracking",
+        "command": [
+          "node",
+          "tools/check-click-tracking.js"
+        ],
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.098,
+        "output": "CLICK TRACKING CHECKS PASSED (public HTML: 66, affiliate links: 38, CTAs: 13, products: 12)\n"
+      }
+    ],
+    "commit": "e8d08e88a6cb1c36123a18900b640311637ed602",
+    "dirty_before": true,
+    "manual_review": [
+      "記事本文・一次資料・専門家レビューの状態を確認。機械検証成功を事実照合済みと扱わない。",
+      "公開状態、dateModified、sitemap、content-inventory、keyword-mapの変更理由と整合性を確認。",
+      "UI変更は320px/375px/390pxで確認。"
+    ],
+    "dirty_after": true
+  },
+  "draft_acceptance": {
+    "status": "passed",
+    "base_commit": "e8d08e88a6cb1c36123a18900b640311637ed602",
+    "checks": [
+      {
+        "name": "original_draft_byte_preservation",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "original_image_byte_preservation",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "title_and_single_h1",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "description_preserved",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "all_original_h2_h3_preserved",
+        "passed": true,
+        "detail": {
+          "h2": 4,
+          "h3": 7
+        }
+      },
+      {
+        "name": "all_original_prose_preserved",
+        "passed": true,
+        "detail": {
+          "paragraphs_including_lead": 10
+        }
+      },
+      {
+        "name": "six_checklist_items",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "three_original_faqs",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "cta_preserved",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_editorial_material_in_article",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "single_noindex",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "planned_canonical",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "structured_data_types",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_invented_publication_dates",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "faq_schema_exact_match",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "real_operator_only",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "hero_alt_and_priority",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "image_space_reserved",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "responsive_640w",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "responsive_960w",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "responsive_1600w",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "responsive_sizes_match_container",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "manifest_fraud-recovery-contract-hero.png",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "manifest_fraud-recovery-contract-hero-640.webp",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "manifest_fraud-recovery-contract-hero-960.webp",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "manifest_fraud-recovery-contract-hero-1600.webp",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "manifest_fraud-recovery-contract-ogp.webp",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "same_ogp_for_all_metadata",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "ogp_dimensions",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "sitemap_excludes_draft",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_public_route",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_public_link_to_draft",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "draft_ledger_content-inventory.csv",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "draft_ledger_keyword-map.csv",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "only_expected_existing_files_changed",
+        "passed": true,
+        "detail": [
+          "docs/seo/ymyl-review-queue.md",
+          "docs/seo/automation-state.json",
+          "docs/seo/internal-link-map.csv",
+          "docs/seo/keyword-map.csv",
+          "docs/seo/editorial-calendar.csv",
+          "docs/seo/source-policy.md",
+          "docs/seo/content-inventory.csv",
+          "docs/seo/run-log.md"
+        ]
+      },
+      {
+        "name": "all_existing_public_assets_unchanged",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "head_unchanged_no_commit",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "index_not_staged",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "automation_history_preserved",
+        "passed": true,
+        "detail": null
+      }
+    ],
+    "responsive_variants": [
+      {
+        "file": "fraud-recovery-contract-hero-640.webp",
+        "actual": [
+          640,
+          360
+        ],
+        "descriptor": "640w"
+      },
+      {
+        "file": "fraud-recovery-contract-hero-960.webp",
+        "actual": [
+          960,
+          540
+        ],
+        "descriptor": "960w"
+      },
+      {
+        "file": "fraud-recovery-contract-hero-1600.webp",
+        "actual": [
+          1600,
+          900
+        ],
+        "descriptor": "1600w"
+      }
+    ],
+    "published_html_unchanged": 64,
+    "not_measured": [
+      "mobile browser rendering",
+      "CLS",
+      "LCP",
+      "iPhone Safari",
+      "social crawler image rendering"
+    ]
+  },
+  "git_diff_check": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0
+  },
+  "undefined_checks": [
+    "build: no build stage/package.json",
+    "lint: no configured lint command",
+    "typecheck: no TypeScript or typecheck configuration"
+  ],
+  "browser_validation": {
+    "status": "not_completed",
+    "mobile_viewports_unverified": [
+      320,
+      375,
+      390
+    ],
+    "attempts": [
+      {
+        "method": "local Playwright launch",
+        "result": "failed: Chromium binary missing"
+      },
+      {
+        "method": "official Playwright Chromium installation",
+        "result": "failed: distribution URL HTTP 403"
+      },
+      {
+        "method": "connected Browser",
+        "result": "unavailable: originating browser context required"
+      },
+      {
+        "method": "cloud browser local HTTP preview",
+        "result": "connection refused; error-page control denied by URL policy; no workaround attempted"
+      }
+    ],
+    "cls": null,
+    "lcp": null,
+    "actual_mobile_srcset_selection": null,
+    "iphone_safari": null,
+    "sns_ogp": null
+  },
+  "image_visual_inspection": {
+    "original": true,
+    "hero_640": true,
+    "ogp": true,
+    "device_rendering": false
+  },
+  "file_hash_note": "verification.json omits its own recursive hash; other listed files are SHA-256 at final snapshot",
+  "changed_files": [
+    {
+      "path": "docs/seo/automation-state.json",
+      "kind": "modified",
+      "sha256": "c6808fe1c7c2c89b6c5a0cccea768afe9392d1833c65359a9b6a9d07bf3f1ede"
+    },
+    {
+      "path": "docs/seo/content-inventory.csv",
+      "kind": "modified",
+      "sha256": "6aff84db92533117c19882f35b86ff41e5beef9d3e1e022a9f8538badf937e45"
+    },
+    {
+      "path": "docs/seo/editorial-calendar.csv",
+      "kind": "modified",
+      "sha256": "283ea82184c3687b877b34c1841365f5f774c9c6a0a5c6aa730dd6d1a6b7053c"
+    },
+    {
+      "path": "docs/seo/fraud-recovery-contract-checklist/article-draft.txt",
+      "kind": "new",
+      "sha256": "0a41b8f4665ae6d0b4be298ade1a5de50bb8847f66ccea53c3a83ee979a176ae"
+    },
+    {
+      "path": "docs/seo/fraud-recovery-contract-checklist/image-manifest.json",
+      "kind": "new",
+      "sha256": "2915c05431a01f50f09718aa78dbe2443c5156ce883fd44c8d4d3c4d4a45a686"
+    },
+    {
+      "path": "docs/seo/fraud-recovery-contract-checklist/implementation-review.md",
+      "kind": "new",
+      "sha256": "63fc859b1ee62a318199612a02c6bb8b0f3594dff659a51f9d1aa9759fd74b21"
+    },
+    {
+      "path": "docs/seo/fraud-recovery-contract-checklist/source-review.md",
+      "kind": "new",
+      "sha256": "33bc181a17e07a5be286296c735a8a484a1cc93078517ca806de2036364dc0e1"
+    },
+    {
+      "path": "docs/seo/fraud-recovery-contract-checklist/verification.json",
+      "kind": "new",
+      "sha256": null
+    },
+    {
+      "path": "docs/seo/internal-link-map.csv",
+      "kind": "modified",
+      "sha256": "647cc4cdf3e34593916d86f590fd246c485d46c6067e79c44088e2b7bba53456"
+    },
+    {
+      "path": "docs/seo/keyword-map.csv",
+      "kind": "modified",
+      "sha256": "353096886fd340d1c435d14a735b5cdec5546d6848a227b72ab647b748c96548"
+    },
+    {
+      "path": "docs/seo/run-log.md",
+      "kind": "modified",
+      "sha256": "5ba60a2effcd6b18a641023de31afb085cc762748d782acfff828cabc9fd91fe"
+    },
+    {
+      "path": "docs/seo/source-policy.md",
+      "kind": "modified",
+      "sha256": "c281998984881c6ef62df2461fa3b30f6638caaa56028c97d0b285b7816ad6a0"
+    },
+    {
+      "path": "docs/seo/ymyl-review-queue.md",
+      "kind": "modified",
+      "sha256": "1df7cc61ff9749aa4e360a7c1e6f9b2c55ac4e04f2263d3e85b227a030bde7c7"
+    },
+    {
+      "path": "drafts/fraud-recovery-contract-checklist/index.html",
+      "kind": "new",
+      "sha256": "b04b2206573b5bfcb5de4c2cdff4cc2eacfd157dfb80ac04709d8825fbe55e58"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-1600.webp",
+      "kind": "new",
+      "sha256": "c6f812a4477c41aaf85fea6c649ad0d925d24b100d962a01e54e875c2b887e52"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-640.webp",
+      "kind": "new",
+      "sha256": "887ebb2e4f3e31eb3b29a9bf9b9741b269dc9ab62ee5d71135a4df6842962b6b"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-960.webp",
+      "kind": "new",
+      "sha256": "9354e65b5531f5c860c8a0c267e99181cceb285f324888ef46b3765b1f50723d"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero.png",
+      "kind": "new",
+      "sha256": "afb2c720d22a2e6434f05fbf8c20ba10f6bdf2d8448964698e50be29e236b246"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-ogp.webp",
+      "kind": "new",
+      "sha256": "6fa61113fed429380427c693141970157fa4a109a110212dbbb4d756224f6974"
+    }
+  ],
+  "file_counts": {
+    "modified": 8,
+    "new": 11,
+    "total": 19
+  }
+}

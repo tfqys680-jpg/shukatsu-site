@@ -1,12 +1,13 @@
 {
   "timezone": "Asia/Tokyo",
   "last_run": "2026-11-23 JST（週次SEOと運営者承認によるPR #97監査修正。台帳・sitemapの日付訂正。記事HTMLの変更なし）",
-  "last_new_article": "2026-12-04 /column/public-cemetery-application-checklist/（運営者公開承認）",
+  "last_new_article": "2026-12-07 /column/fraud-recovery-contract-checklist/（運営者公開承認）",
   "last_major_update": "2026-11-10 article06・article11と帰省FAQを統合（PR #74は2026-11-10にマージ・公開済み。2026-11-23に記録を同期）",
   "last_monthly_review": "2026-11-02 機械チェック記録をPR #74から取り込み。Search Console分析・前月比較はデータ不足のため未実施",
   "last_quarterly_product_review": "2026-07-07 article08 実在10商品へ差し替え（次回: 2026-10）",
   "last_semiannual_ymyl_review": "2026-07-20（相続/税務/遺言/専門職業務範囲/デジタルサービス/医療の該当箇所を確認。詳細は docs/seo/ymyl-review-queue.md「半期事実確認の実施記録」参照。次回: 2027-01）",
   "completed_tasks": [
+    "2026-12-07 被害回復の追加契約確認記事の公開用実装。正式URL・公開日・Article・sitemap・台帳・トップ新着/全記事/ハブ導線を同期。ユーザーが公開等の操作を明示承認。",
     "2026-07-11 初回: site-audit/管理ファイル一式/親の終活ハブ/article11チェックリスト化/30項目記事/PDF2種/定期プロンプト",
     "2026-07-16 月次レビュー実施（親の終活クラスタ内部リンク・ハブ導線・title/meta description重複・カニバリ・孤立ページを確認、問題なし）+ サイト健全性チェック（tools/check-site.js全通過、canonical/robots/noindex/画像alt/PDF・DOCXリンクを個別確認、問題なし）",
     "2026-07-19 臨時: SC未登録6件を精査（要対応はarticle12のみ）→ article12を部屋別チェックリスト+8週間プラン+PDFへ大幅改修（編集カレンダー2026-10後半タスクの前倒し）+ SCサイトマップ再送信（検出22ページ）",
@@ -55,6 +56,7 @@
     "2026-12-04 公営墓地申込み記事を正式URLへ移動し公開準備。日付・sitemap・台帳・トップ/ハブ/墓関連記事の導線を同期。地域条件・専門家未監修の注意事項を維持。ユーザーが公開・コミット・プッシュ・PR・マージを明示承認。"
   ],
   "pending_review_tasks": [
+    "/column/fraud-recovery-contract-checklist/: 2026-12-07公開承認・一般情報と注意事項を掲載。法務の専門家レビュー、モバイル実描画・CLS/LCP・iPhone実機確認は未実施。公開承認と専門家確認は区別する。",
     "/column/car-sale-retirement-checklist/: 2026-11-06運営者がコミット・プッシュ・PR・マージ・公開を明示承認。公開設定・導線を実装。専門家レビュー未実施は継続。一次資料3件の照合方法はsource-policy.md。",
     "article18のデジタル遺産の相続記述（NISA死亡時の扱い・暗号資産の課税・遺族の初動）の税理士または司法書士による内容レビュー（未実施）",
     "article15の期限記述4件（一次情報URL付与済み）・article07（遺言3種比較）・article10（士業業務範囲）の司法書士/税理士による内容レビュー（未実施）",
