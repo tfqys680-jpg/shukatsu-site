@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-12-11 (Asia/Tokyo)",
+  "base_commit": "7dc2a0ac0485a6ed739e3dc2cb8fb9d1db7652af",
+  "local_branch": "claude/draft-parent-foot-health-consultation-20261211",
+  "committed": false,
+  "commands": {
+    "node tools/check-site.js": "passed (HTML 71, internal links 2418)",
+    "node tools/check-click-tracking.js": "passed (public HTML 67, affiliate 38, CTAs 13, products 12)",
+    "python3 tools/agent-harness/test_runner.py": "passed (4 tests)",
+    "git diff --check": "passed for tracked changes; image-details.txt (byte-identical copy of supplied original) has one trailing blank line",
+    "python3 tools/agent-harness/run.py": {
+      "status": "blocked",
+      "release_ready": false,
+      "dirty_before": true,
+      "dirty_after": true,
+      "checks": {
+        "harness-regression": "passed",
+        "site": "passed",
+        "click-tracking": "passed"
+      }
+    },
+    "build/lint/typecheck": "not defined in repository; not run"
+  },
+  "browser": [
+    {
+      "viewport": "320",
+      "dpr": 2,
+      "cls": 0,
+      "lcp": {
+        "time": 1176,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:8765/public/images/shukatsu/parent-foot-health-consultation-hero-800.webp"
+      },
+      "img": {
+        "complete": true,
+        "naturalWidth": 284,
+        "naturalHeight": 159,
+        "currentSrc": "parent-foot-health-consultation-hero-800.webp",
+        "boxW": 284,
+        "boxH": 160,
+        "ratio": 1.7778,
+        "loading": "eager",
+        "fetchPriority": "high"
+      },
+      "layout": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "overflow": false,
+        "offenders": [],
+        "stillHidden": 0,
+        "clsAfterScroll": 0
+      },
+      "faq": {
+        "count": 3,
+        "opened": 3,
+        "closed": 3
+      },
+      "menu_expanded": "true",
+      "http_errors": [],
+      "console_errors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    {
+      "viewport": "375",
+      "dpr": 3,
+      "cls": 0,
+      "lcp": {
+        "time": 812,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:8765/public/images/shukatsu/parent-foot-health-consultation-hero-1600.webp"
+      },
+      "img": {
+        "complete": true,
+        "naturalWidth": 339,
+        "naturalHeight": 190,
+        "currentSrc": "parent-foot-health-consultation-hero-1600.webp",
+        "boxW": 339,
+        "boxH": 191,
+        "ratio": 1.7778,
+        "loading": "eager",
+        "fetchPriority": "high"
+      },
+      "layout": {
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "overflow": false,
+        "offenders": [],
+        "stillHidden": 0,
+        "clsAfterScroll": 0
+      },
+      "faq": {
+        "count": 3,
+        "opened": 3,
+        "closed": 3
+      },
+      "menu_expanded": "true",
+      "http_errors": [],
+      "console_errors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    {
+      "viewport": "390",
+      "dpr": 3,
+      "cls": 0,
+      "lcp": {
+        "time": 760,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:8765/public/images/shukatsu/parent-foot-health-consultation-hero-1600.webp"
+      },
+      "img": {
+        "complete": true,
+        "naturalWidth": 354,
+        "naturalHeight": 199,
+        "currentSrc": "parent-foot-health-consultation-hero-1600.webp",
+        "boxW": 354,
+        "boxH": 199,
+        "ratio": 1.7778,
+        "loading": "eager",
+        "fetchPriority": "high"
+      },
+      "layout": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflow": false,
+        "offenders": [],
+        "stillHidden": 0,
+        "clsAfterScroll": 0
+      },
+      "faq": {
+        "count": 3,
+        "opened": 3,
+        "closed": 3
+      },
+      "menu_expanded": "true",
+      "http_errors": [],
+      "console_errors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    },
+    {
+      "viewport": "pc-1280",
+      "dpr": 1,
+      "cls": 0,
+      "lcp": {
+        "time": 804,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:8765/public/images/shukatsu/parent-foot-health-consultation-hero-800.webp"
+      },
+      "img": {
+        "complete": true,
+        "naturalWidth": 724,
+        "naturalHeight": 407,
+        "currentSrc": "parent-foot-health-consultation-hero-800.webp",
+        "boxW": 724,
+        "boxH": 407,
+        "ratio": 1.7778,
+        "loading": "eager",
+        "fetchPriority": "high"
+      },
+      "layout": {
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "overflow": false,
+        "offenders": [],
+        "stillHidden": 0,
+        "clsAfterScroll": 0
+      },
+      "faq": {
+        "count": 3,
+        "opened": 3,
+        "closed": 3
+      },
+      "menu_expanded": null,
+      "http_errors": [],
+      "console_errors": [
+        "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+      ]
+    }
+  ],
+  "not_verified": [
+    "iPhone Safari / Android real devices",
+    "SNS OGP card rendering (X 2:1 crop, WebP support)",
+    "production image URLs before deploy",
+    "paper full text"
+  ],
+  "files_sha256": {
+    "docs/seo/automation-state.json": "ceb476b80df67b518cc15070f6feda34bfe62636b60618a3944b0f4eb9148774",
+    "docs/seo/content-inventory.csv": "3d9e6ea5c142d008b5dd13f4adc174beaeea21305d4fb2492aab6dee35cde7c4",
+    "docs/seo/editorial-calendar.csv": "edaf4b88bd021fe5a0237560fdf256f9088433ebe951e316fd8d63eeb14d8ad1",
+    "docs/seo/internal-link-map.csv": "0290ce57c7d623ad2afe589aea7ec4d4fb72cb01a8e04fc0a68fbcf947733410",
+    "docs/seo/keyword-map.csv": "cccb24d5ab96c7d4a2ef7e2eab51edb2356da69356713ad49e6d2d648c74d2da",
+    "docs/seo/parent-foot-health-consultation-checklist/article-draft.txt": "1aad850bdb94b5e70f07ba16d3389526731bf6dc718a92216f91e07a2ac29d56",
+    "docs/seo/parent-foot-health-consultation-checklist/image-details.txt": "d972283b3aab28d956cfd61cf443f9096356083c617db86a34e584faf2146a63",
+    "docs/seo/parent-foot-health-consultation-checklist/image-manifest.json": "fa931cb95e58bdc1acef54f8bee4cdcbe038689d75b2521f491916460aa25675",
+    "docs/seo/parent-foot-health-consultation-checklist/implementation-review.md": "77847f83d687639693fd843bae83f6c64a47811b5d1c865024bc021e59fee6ba",
+    "docs/seo/parent-foot-health-consultation-checklist/source-review.md": "b2f27c22e3b754990d55574c47364747c1c913dba0fa189436e60dc37fee6069",
+    "docs/seo/run-log.md": "33a09993d665358cf6e6d03419e66501337bdd194614279d75f5797481faf3dd",
+    "docs/seo/source-policy.md": "334c213dc0d6a906af82424ed75c5673cf43845c2999c4abecbf0bf3617bb1af",
+    "docs/seo/ymyl-review-queue.md": "bbdd0432e45dc1489021cf286c03fca2a4c0051dea50101c59192d33c16f109a",
+    "drafts/parent-foot-health-consultation-checklist/index.html": "43a727e8328ed0ffbb81e019f48fb31d1b4235b25f0cd369e2a759a4b5e3ba09",
+    "public/images/shukatsu/parent-foot-health-consultation-hero-1600.webp": "8e860f01ef22a3845a41a64fe7249ea46abe2cc4b25e822e0890574ff311f52b",
+    "public/images/shukatsu/parent-foot-health-consultation-hero-800.webp": "78766018098f437b570ef963e34ae0801f7d66a6c02d2345a83d64368b82e869",
+    "public/images/shukatsu/parent-foot-health-consultation-hero.png": "9786d74507c42b9946c775a7c979ce4374eac9749184705f7b26710169c7ff3b",
+    "public/images/shukatsu/parent-foot-health-consultation-ogp.webp": "922299d59b3c1c5413cd6ac54400769aa74fae9f13068da67423f71166354b9b"
+  }
+}

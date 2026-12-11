@@ -1,0 +1,52 @@
+{
+  "source": "shukatsu-foot-consultation-20261211.zip images/parent-foot-health-consultation-hero.png（ユーザー同梱の生成画像）",
+  "source_sha256": "9786d74507c42b9946c775a7c979ce4374eac9749184705f7b26710169c7ff3b",
+  "processing": {
+    "tool": "Pillow ImageOps.fit / LANCZOS",
+    "hero": "16:9; 原画1672×941の上下を各約0.25px相当だけ調整; 800/1600で同一構図",
+    "ogp": "1200×630(40:21); 横幅は全体を保持し縦のみ上寄せ(centering 0.25)でトリミング。両人の顔・手・ノートが残ることを目視確認",
+    "webp_quality": {
+      "hero": 82,
+      "ogp": 85
+    },
+    "avif": "既存方式がWebPのみのため作成せず",
+    "original_retained": true,
+    "generation_or_external_image_download": false
+  },
+  "alt": "自宅で娘と受診時に聞きたいことをノートに整理する高齢の男性",
+  "ai_label": "人物と場面は架空のAI生成イメージです。実在の患者・家族の写真ではなく、特定の医療機関や治療を推薦するものでもありません。",
+  "files": [
+    {
+      "path": "public/images/shukatsu/parent-foot-health-consultation-hero.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "bytes": 2152410,
+      "sha256": "9786d74507c42b9946c775a7c979ce4374eac9749184705f7b26710169c7ff3b"
+    },
+    {
+      "path": "public/images/shukatsu/parent-foot-health-consultation-hero-800.webp",
+      "width": 800,
+      "height": 450,
+      "format": "WEBP",
+      "bytes": 40574,
+      "sha256": "78766018098f437b570ef963e34ae0801f7d66a6c02d2345a83d64368b82e869"
+    },
+    {
+      "path": "public/images/shukatsu/parent-foot-health-consultation-hero-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "format": "WEBP",
+      "bytes": 108972,
+      "sha256": "8e860f01ef22a3845a41a64fe7249ea46abe2cc4b25e822e0890574ff311f52b"
+    },
+    {
+      "path": "public/images/shukatsu/parent-foot-health-consultation-ogp.webp",
+      "width": 1200,
+      "height": 630,
+      "format": "WEBP",
+      "bytes": 79284,
+      "sha256": "922299d59b3c1c5413cd6ac54400769aa74fae9f13068da67423f71166354b9b"
+    }
+  ]
+}
