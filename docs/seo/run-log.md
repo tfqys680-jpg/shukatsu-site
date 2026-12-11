@@ -1,5 +1,28 @@
 # 実行ログ（run-log）
 
+## 2026-12-11 親の足の傷と受診相談の準備・未公開ローカル実装
+
+- 最新main `7dc2a0ac0485a6ed739e3dc2cb8fb9d1db7652af` を新規cloneで取得し、開始時clean。ローカルブランチ `claude/draft-parent-foot-health-consultation-20261211`。同目的のリモートブランチなし（未完了PR一覧はAPI未接続で未取得）。
+- `drafts/parent-foot-health-consultation-checklist/index.html` を新規実装。検索意図の強い重複なし（認知症研究ニュース・介護の話し始め方とは目的が異なる）。原稿を保持し、年の明記とH3を裏付ける1文の追加のみ調整。
+- 指定PNG原本を保持し、WebP800/1600とOGP1200×630に実使用。noindex・日付未定・sitemap非掲載・公開側の導線なし。公開HTML・共通CSS/JS・既存画像・sitemapは無変更。
+- 研究発表ページ・論文の抄録/書誌・糖尿病情報センター・フットケア外来を確認。論文本文は未確認、研究発表ページの編集用表示は公開前に再確認。専門家レビュー未実施を本文に明記。
+- check-site（HTML71・内部リンク2418）、check-click-tracking、回帰4 tests成功。共通ハーネス3チェックpassed、未コミット差分により総合blocked/終了1。ヘッドレスChromeで320/375/390/1280pxの横はみ出しなし・CLS0・画像404なし。build/lint/型チェックは設定なしで未実行、実機・SNSのOGPは未確認。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。確認待ちで停止。詳細は `parent-foot-health-consultation-checklist/implementation-review.md` と `source-review.md`。
+
+### 2026-12-11 親の足の傷の記事・公開操作の承認反映
+
+ユーザーが公開・コミット・PRを明示指示。push権限付きの新規clone（main `7dc2a0a`）でブランチ `claude/parent-foot-health-consultation-20261211` を作成し、下書きを `column/` へ移動、noindex解除、公開日・更新日2026-12-11、sitemap・台帳・トップ新着（最新3本を維持し認知症研究ニュース記事は全記事一覧に残す）・全記事一覧・親の終活ハブを同期。本文・画像は下書きから不変。検証結果・PR・マージは `parent-foot-health-consultation-checklist/publication-review.md` とPR本文に記録。
+
+## 2026-12-07 被害回復の追加契約確認・未公開ローカル実装
+
+- 最新main `e8d08e88a6cb1c36123a18900b640311637ed602` を専用cloneへ取得し、開始時clean。ローカルブランチ `codex/draft-fraud-recovery-20261207`。同目的の未完了PRなし。別作業の未コミット差分は無変更。
+- `drafts/fraud-recovery-contract-checklist/index.html` を新規実装。検索意図の強い重複なし。原稿の導入・見出し・本文・6チェック・FAQ3・CTA・出典を保持し、全世代向け注意喚起の表現を1か所精度調整。news-briefは本文に不使用。
+- 指定PNG原本を保持し、WebP640/960/1600pxとOGP1200×630に実使用。noindex・日付未定・sitemap非掲載・公開側の導線なし。公開HTML・共通CSS/JS・既存画像・sitemapは無変更。
+- 公式HTML/PDF5頁/相談先案内の本文照合。専門家レビュー未実施と編集提案を明示。国民生活センターの資料公表日を記事公開日に流用しない。
+- check-site（HTML70・内部リンク2377）、check-click-tracking、回帰4 tests、下書き受入39アサーション、git diff --check成功。共通ハーネス3チェックはpassed、未コミット差分により総合blocked/終了1。ユーザーのコミット禁止を優先。
+- build/lint/型チェックは設定未定義。ブラウザー実体不足・公式配布先HTTP403・代替ブラウザーのローカル接続不可により、モバイル/PC実描画・CLS/LCP・実機確認は未実施。成功とは記載しない。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。確認待ちで停止。全変更ファイル、画像の実寸/容量、証跡、人手確認事項は `fraud-recovery-contract-checklist/implementation-review.md` と同フォルダーの資料を参照。
+
 ## 2026-09-21（週次・定期実行・隔週大幅更新）
 
 - 実行日時: 2026-09-21 09:07 JST（Asia/Tokyo。無人の定期実行）
@@ -1324,6 +1347,10 @@
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/public-cemetery-application-checklist/` へ移動し、index/follow、実公開日・初回更新日2026-12-04、Articleの日付・sitemap・SEO台帳・トップ新着/全記事・ハブ・墓関連記事の導線を同期。米子市公式ページと募集要項を同日再取得。受付時刻・電話を転載せず、地域限定と編集提案の区別を保持。公開前確認事項は同名SEOフォルダーのpre-publication-checklist.mdへ保全。専門家レビューは未実施。検証・公開結果はpublication-review.md参照。
 
+### 2026-12-07 被害回復の契約確認記事・公開操作の承認反映
+
+ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/fraud-recovery-contract-checklist/` へ移動し、index/follow、実公開用日付2026-12-07、Article・sitemap・SEO台帳・トップ新着/全記事一覧・親の終活ハブを同期。公式HTML・PDF5頁・公式相談先案内を同日再確認。全世代の注意喚起と本人・家族向けという編集判断を区別し、回収保証・架空監修を追加しない。専門家レビューとモバイル実描画/CLS実測は未実施のまま明示。指定画像・原本保持を維持。先行する下書き報告とverification.jsonはその時点の記録として残す。公開作業の最新記録は `fraud-recovery-contract-checklist/publication-review.md` を参照。
+
 ## 2026-12-07 週次SEO定期実行＋12月の月次レビュー（Asia/Tokyo 09:07）
 
 - ブランチ: `claude/seo-weekly-2026-11-30`（既存のドラフトPR #105を更新）。PR #105の「次回予定」が今回の作業（月次レビュー・article08準備）そのもので、同じ週次タスクの未完了PRのため、新しいブランチ・PRは作らなかった（2026-07-27の前例と同じ扱い）。
@@ -1343,3 +1370,12 @@
 - YMYL: 今回は本文の追加・変更なし。新たな出典照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
 - 阻害要因: 外部ネットワーク不可（article08の商品確認、e-Gov）。Search Consoleデータなし。
 - 次回予定（2026-12-14）: PR #105のマージ状況確認（マージ日に合わせた日付同期）。article08は商品確認ができ次第、隔週枠で2027年版更新。2027-01の子どものいない夫婦の終活は運営者の案A/B判断待ち。
+
+## 2026-12-11 PR #105の競合解消とマージ（運営者指示）
+
+- 指示: 運営者がPR #105の競合解消とマージを明示指示。
+- 統合: PR #105（head `b46d423`、基点 `e8d08e8`）へ最新main `84764c0`（PR #108/#109）をマージ。`automation-state.json`・`internal-link-map.csv`・`run-log.md` の競合は両方の記録を残して解消（last_new_articleはmainの2026-12-11、last_monthly_reviewはPR側の2026-12-07を採用）。
+- 日付同期: PR #105の保留事項どおり、article11の最終更新日・Article dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期。本文は2026-11-30作成時から変更なし。
+- テスト: `node tools/check-site.js` ALL CHECKS PASSED（HTML 71・内部リンク2430）。`node tools/check-click-tracking.js` PASSED（アフィリエイト38・CTA13・商品12）。Playwright（ローカルHTTP）でarticle11・介護保険料・公営墓地の各ページを320/375/390pxで確認し横スクロールなし・JSエラーなし。印刷メディアでarticle11のリビール要素67件がすべて表示。
+- YMYL: 新たな本文追加・出典照合なし。article11追加部分の専門家レビューは任意・未実施のまま、監修済み表示なし。
+- article08 2027年版: 引き続き保留（10商品の一次確認未了）。設計書 `docs/seo/article08-2027-update-plan.md` はこのマージでmainへ入る。

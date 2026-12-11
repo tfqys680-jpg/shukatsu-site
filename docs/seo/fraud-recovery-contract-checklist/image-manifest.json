@@ -1,0 +1,56 @@
+{
+  "source_sha256": "afb2c720d22a2e6434f05fbf8c20ba10f6bdf2d8448964698e50be29e236b246",
+  "processing": {
+    "tool": "Pillow ImageOps.fit / LANCZOS",
+    "hero": "16:9; original crop box (0, 0.25, 1672, 940.75); same crop at every responsive size",
+    "ogp": "40:21; original crop box (0, 15.8, 1672, 893.6); vertical centering=0.25 protects both faces",
+    "webp_quality": {
+      "hero": 82,
+      "ogp": 85
+    },
+    "original_retained": true,
+    "generation_or_external_image_download": false
+  },
+  "files": [
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "bytes": 1989653,
+      "sha256": "afb2c720d22a2e6434f05fbf8c20ba10f6bdf2d8448964698e50be29e236b246"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-640.webp",
+      "width": 640,
+      "height": 360,
+      "format": "WEBP",
+      "bytes": 24898,
+      "sha256": "887ebb2e4f3e31eb3b29a9bf9b9741b269dc9ab62ee5d71135a4df6842962b6b"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-960.webp",
+      "width": 960,
+      "height": 540,
+      "format": "WEBP",
+      "bytes": 42520,
+      "sha256": "9354e65b5531f5c860c8a0c267e99181cceb285f324888ef46b3765b1f50723d"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-hero-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "format": "WEBP",
+      "bytes": 85068,
+      "sha256": "c6f812a4477c41aaf85fea6c649ad0d925d24b100d962a01e54e875c2b887e52"
+    },
+    {
+      "path": "public/images/shukatsu/fraud-recovery-contract-ogp.webp",
+      "width": 1200,
+      "height": 630,
+      "format": "WEBP",
+      "bytes": 64700,
+      "sha256": "6fa61113fed429380427c693141970157fa4a109a110212dbbb4d756224f6974"
+    }
+  ]
+}

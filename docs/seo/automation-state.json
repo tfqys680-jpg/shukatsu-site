@@ -1,12 +1,14 @@
 {
   "timezone": "Asia/Tokyo",
-  "last_run": "2026-12-07 JST（週次SEO＋12月の月次レビュー。既存の週次PR #105を更新。親の終活ハブへの戻りリンク2件追加、article08 2027年版の設計のみ）",
-  "last_new_article": "2026-12-04 /column/public-cemetery-application-checklist/（運営者公開承認）",
-  "last_major_update": "2026-11-30 article11 年末年始の見直し節・FAQ2件・会話例を追加（週次PR・未マージ。公開はマージ後。前回: 2026-11-10 article06・article11と帰省FAQを統合）",
+  "last_run": "2026-12-11 JST（運営者指示でPR #105の競合を解消しマージ。最新main 84764c0（PR #108/#109）を統合し、article11の最終更新日をマージ日2026-12-11へ同期）",
+  "last_new_article": "2026-12-11 /column/parent-foot-health-consultation-checklist/（運営者公開承認）",
+  "last_major_update": "2026-12-11 article11 年末年始の見直し節・FAQ2件・会話例を追加（2026-11-30作成の週次PR #105を2026-12-11にマージ・公開。前回: 2026-11-10 article06・article11と帰省FAQを統合）",
   "last_monthly_review": "2026-12-07 機械監査（title/description重複なし・canonical/noindex/sitemap/drafts混入/H1/画像alt/PDF・DOCXリンク異常なし・孤立ページなし・主キーワード重複なし）。ハブ掲載記事のうち戻りリンク欠落2件を修正。Search Console分析・前月比較はdocs/seo/sc-data/がなくデータ不足のため未実施",
   "last_quarterly_product_review": "2026-07-07 article08 実在10商品へ差し替え（次回: 2026-10）",
   "last_semiannual_ymyl_review": "2026-07-20（相続/税務/遺言/専門職業務範囲/デジタルサービス/医療の該当箇所を確認。詳細は docs/seo/ymyl-review-queue.md「半期事実確認の実施記録」参照。次回: 2027-01）",
   "completed_tasks": [
+    "2026-12-11 親の足の傷と受診相談の準備記事の公開用実装。正式URL・公開日・Article・sitemap・台帳・トップ新着/全記事/ハブ導線を同期。ユーザーが公開・コミット・PR等の操作を明示承認。",
+    "2026-12-07 被害回復の追加契約確認記事の公開用実装。正式URL・公開日・Article・sitemap・台帳・トップ新着/全記事/ハブ導線を同期。ユーザーが公開等の操作を明示承認。",
     "2026-07-11 初回: site-audit/管理ファイル一式/親の終活ハブ/article11チェックリスト化/30項目記事/PDF2種/定期プロンプト",
     "2026-07-16 月次レビュー実施（親の終活クラスタ内部リンク・ハブ導線・title/meta description重複・カニバリ・孤立ページを確認、問題なし）+ サイト健全性チェック（tools/check-site.js全通過、canonical/robots/noindex/画像alt/PDF・DOCXリンクを個別確認、問題なし）",
     "2026-07-19 臨時: SC未登録6件を精査（要対応はarticle12のみ）→ article12を部屋別チェックリスト+8週間プラン+PDFへ大幅改修（編集カレンダー2026-10後半タスクの前倒し）+ SCサイトマップ再送信（検出22ページ）",
@@ -54,9 +56,11 @@
     "2026-11-30 週次: check-site全通過（HTML 66・内部リンク2249）・click-tracking通過・印刷時にリビール要素が消える既存不具合をcss/style.cssの@media printで全体修正・補助監査（sitemap 60URLのcanonical一致/noindex・drafts混入なし/画像alt/PDF・DOCXローカルリンク）異常なし。article11へ年末年始の見直し節を追加（編集カレンダー2026-12後半タスクの前倒し、ドラフトPR作成まで。マージ・公開は未実施）",
     "2026-12-01 認知症研究ニュース記事の公開承認反映：正式URL・実公開日・SEO・sitemap・導線・台帳同期。",
     "2026-12-04 公営墓地申込み記事を正式URLへ移動し公開準備。日付・sitemap・台帳・トップ/ハブ/墓関連記事の導線を同期。地域条件・専門家未監修の注意事項を維持。ユーザーが公開・コミット・プッシュ・PR・マージを明示承認。",
-    "2026-12-07 週次＋月次: 最新main（e8d08e8）をPR #105ブランチへ統合しコンフリクト解消。check-site全通過（HTML 69・内部リンク2358）・click-tracking通過。補助監査で重複title/description・孤立ページ・主キーワード重複なし。/column/care-insurance-premium-notice-checklist/ と /column/public-cemetery-application-checklist/ に親の終活ハブへの戻りリンクを追加（日付変更なし）"
+    "2026-12-07 週次＋月次: 最新main（e8d08e8）をPR #105ブランチへ統合しコンフリクト解消。check-site全通過（HTML 69・内部リンク2358）・click-tracking通過。補助監査で重複title/description・孤立ページ・主キーワード重複なし。/column/care-insurance-premium-notice-checklist/ と /column/public-cemetery-application-checklist/ に親の終活ハブへの戻りリンクを追加（日付変更なし）",
+    "2026-12-11 運営者指示: PR #105の競合（automation-state.json・internal-link-map.csv・run-log.md）を両方の記録を残して解消し、最新main 84764c0（PR #108/#109）を統合。article11の最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期（本文の変更なし）。check-site・click-tracking・共通ハーネスで検証後にマージ。article11追加部分の専門家レビューは任意・未実施"
   ],
   "pending_review_tasks": [
+    "/column/fraud-recovery-contract-checklist/: 2026-12-07公開承認・一般情報と注意事項を掲載。法務の専門家レビュー、モバイル実描画・CLS/LCP・iPhone実機確認は未実施。公開承認と専門家確認は区別する。",
     "/column/car-sale-retirement-checklist/: 2026-11-06運営者がコミット・プッシュ・PR・マージ・公開を明示承認。公開設定・導線を実装。専門家レビュー未実施は継続。一次資料3件の照合方法はsource-policy.md。",
     "article18のデジタル遺産の相続記述（NISA死亡時の扱い・暗号資産の課税・遺族の初動）の税理士または司法書士による内容レビュー（未実施）",
     "article15の期限記述4件（一次情報URL付与済み）・article07（遺言3種比較）・article10（士業業務範囲）の司法書士/税理士による内容レビュー（未実施）",
@@ -76,9 +80,9 @@
     "article11相続期限の法務レビューは未実施。2026-11-10一次資料照合と注意書き追加は専門家レビューとは別。",
     "おひとりさまの終活チェックリスト: 2026-11-17に案Aで公開済み（PR #91）。一次情報確認は同PR・source-policy.mdの記録に基づく。法務・医療の専門家レビューは任意・未実施。公開状態とは区別する。",
     "2027-01 子どものいない夫婦の終活: 案A（新規URL候補 /column/childless-couple-shukatsu-checklist/）/案B（既存記事へ統合）の運営者判断、民法の相続人・遺留分の一次情報原文照合（未実施）。設計書 docs/seo/childless-couple-shukatsu-article-plan.md",
-    "article11 年末年始の見直し節（2026-11-30週次PR）: 運営者のレビュー・マージ待ち。マージ日が2026-11-30と異なる場合はdateModified・本文の最終更新日・sitemap・inventory・keyword-mapの日付をマージ日に同期すること。専門家レビューは任意・未実施",
     "/column/dementia-research-news-family-checklist/: 2026-12-01公開承認・注意事項掲載。医学・法務の専門家レビュー、全文確認、iPhone実機検証は未実施。",
-    "article08 2027年版更新: 設計書 docs/seo/article08-2027-update-plan.md。10商品の販売状況・価格・版の一次確認後に実施。PR #105（article11大幅更新）のマージ後、隔週枠で実施"
+    "/column/parent-foot-health-consultation-checklist/: 2026-12-11公開承認・注意事項掲載。論文本文の確認、研究発表ページ（編集用表示・日付表記）の再確認、医療専門家レビュー、iPhone等の実機・SNSのOGP確認は未実施。",
+    "article08 2027年版更新: 設計書 docs/seo/article08-2027-update-plan.md。10商品の販売状況・価格・版の一次確認後に実施。前提だったPR #105（article11大幅更新）は2026-12-11にマージ済み。隔週枠で実施"
   ],
   "blocked_tasks": [
     "エンディングノート比較記事の実機確認・自前写真（運営者の実物確認が必要）",
