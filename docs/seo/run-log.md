@@ -1,5 +1,18 @@
 # 実行ログ（run-log）
 
+## 2026-12-11 親の足の傷と受診相談の準備・未公開ローカル実装
+
+- 最新main `7dc2a0ac0485a6ed739e3dc2cb8fb9d1db7652af` を新規cloneで取得し、開始時clean。ローカルブランチ `claude/draft-parent-foot-health-consultation-20261211`。同目的のリモートブランチなし（未完了PR一覧はAPI未接続で未取得）。
+- `drafts/parent-foot-health-consultation-checklist/index.html` を新規実装。検索意図の強い重複なし（認知症研究ニュース・介護の話し始め方とは目的が異なる）。原稿を保持し、年の明記とH3を裏付ける1文の追加のみ調整。
+- 指定PNG原本を保持し、WebP800/1600とOGP1200×630に実使用。noindex・日付未定・sitemap非掲載・公開側の導線なし。公開HTML・共通CSS/JS・既存画像・sitemapは無変更。
+- 研究発表ページ・論文の抄録/書誌・糖尿病情報センター・フットケア外来を確認。論文本文は未確認、研究発表ページの編集用表示は公開前に再確認。専門家レビュー未実施を本文に明記。
+- check-site（HTML71・内部リンク2418）、check-click-tracking、回帰4 tests成功。共通ハーネス3チェックpassed、未コミット差分により総合blocked/終了1。ヘッドレスChromeで320/375/390/1280pxの横はみ出しなし・CLS0・画像404なし。build/lint/型チェックは設定なしで未実行、実機・SNSのOGPは未確認。
+- 公開・デプロイ・コミット・プッシュ・PR作成・マージ未実施。確認待ちで停止。詳細は `parent-foot-health-consultation-checklist/implementation-review.md` と `source-review.md`。
+
+### 2026-12-11 親の足の傷の記事・公開操作の承認反映
+
+ユーザーが公開・コミット・PRを明示指示。push権限付きの新規clone（main `7dc2a0a`）でブランチ `claude/parent-foot-health-consultation-20261211` を作成し、下書きを `column/` へ移動、noindex解除、公開日・更新日2026-12-11、sitemap・台帳・トップ新着（最新3本を維持し認知症研究ニュース記事は全記事一覧に残す）・全記事一覧・親の終活ハブを同期。本文・画像は下書きから不変。検証結果・PR・マージは `parent-foot-health-consultation-checklist/publication-review.md` とPR本文に記録。
+
 ## 2026-12-07 被害回復の追加契約確認・未公開ローカル実装
 
 - 最新main `e8d08e88a6cb1c36123a18900b640311637ed602` を専用cloneへ取得し、開始時clean。ローカルブランチ `codex/draft-fraud-recovery-20261207`。同目的の未完了PRなし。別作業の未コミット差分は無変更。
