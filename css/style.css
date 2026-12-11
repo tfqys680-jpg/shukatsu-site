@@ -405,6 +405,14 @@ table.cmp td.pname a:hover { opacity: .75; }
    ========================================================= */
 
 /* ---------- スクロール連動リビール ---------- */
+/* 印刷時は、まだスクロールしていない要素も含めて全文を表示する（2026-11-30 追加） */
+@media print {
+  html.js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   html.js .reveal {
     opacity: 0;

@@ -1,9 +1,9 @@
 {
   "timezone": "Asia/Tokyo",
-  "last_run": "2026-11-23 JST（週次SEOと運営者承認によるPR #97監査修正。台帳・sitemapの日付訂正。記事HTMLの変更なし）",
+  "last_run": "2026-12-11 JST（運営者指示でPR #105の競合を解消しマージ。最新main 84764c0（PR #108/#109）を統合し、article11の最終更新日をマージ日2026-12-11へ同期）",
   "last_new_article": "2026-12-11 /column/parent-foot-health-consultation-checklist/（運営者公開承認）",
-  "last_major_update": "2026-11-10 article06・article11と帰省FAQを統合（PR #74は2026-11-10にマージ・公開済み。2026-11-23に記録を同期）",
-  "last_monthly_review": "2026-11-02 機械チェック記録をPR #74から取り込み。Search Console分析・前月比較はデータ不足のため未実施",
+  "last_major_update": "2026-12-11 article11 年末年始の見直し節・FAQ2件・会話例を追加（2026-11-30作成の週次PR #105を2026-12-11にマージ・公開。前回: 2026-11-10 article06・article11と帰省FAQを統合）",
+  "last_monthly_review": "2026-12-07 機械監査（title/description重複なし・canonical/noindex/sitemap/drafts混入/H1/画像alt/PDF・DOCXリンク異常なし・孤立ページなし・主キーワード重複なし）。ハブ掲載記事のうち戻りリンク欠落2件を修正。Search Console分析・前月比較はdocs/seo/sc-data/がなくデータ不足のため未実施",
   "last_quarterly_product_review": "2026-07-07 article08 実在10商品へ差し替え（次回: 2026-10）",
   "last_semiannual_ymyl_review": "2026-07-20（相続/税務/遺言/専門職業務範囲/デジタルサービス/医療の該当箇所を確認。詳細は docs/seo/ymyl-review-queue.md「半期事実確認の実施記録」参照。次回: 2027-01）",
   "completed_tasks": [
@@ -53,8 +53,11 @@
     "2026-11-23 週次: check-site全通過（HTML 64・内部リンク2152）・補助監査（canonical/noindex/sitemap/drafts混入/title・description重複/画像alt/PDF・DOCXリンク/孤立ページ）異常なし。編集カレンダー・content-inventoryの公開状態をgit履歴（PR #58/#74/#80/#83/#85/#94/#95/#96）と同期。PR #74統合（旧PR #44/#45/#47/#50/#52/#57/#62）は2026-11-10マージ済みを確認しpendingから解消。2027-01「子どものいない夫婦の終活」の設計書を作成（本文・公開なし）",
     "2026-11-23 PR #97監査修正: 本番58 URLすべてHTTP 200・HTMLがmain a48598dと一致。公開inventoryとsitemapの集合一致。keyword-map車売却の公開状態と更新日5件を同期、about本文追加（0b87c27・2026-07-08）を台帳へ反映、sitemap 4件のlastmod訂正。おひとりさま記事の旧公開不可・案A/B待ちを解消。2027-01記事は設計のみを維持。",
     "2026-11-24 運営者が川崎市終活情報登録記事の公開・デプロイ・コミット・プッシュ・PR作成・マージを承認。正式URL・日付・sitemap・台帳・公開導線を同期。専門家レビュー未実施と受付時間の資料間不一致の注意を保持。",
+    "2026-11-30 週次: check-site全通過（HTML 66・内部リンク2249）・click-tracking通過・印刷時にリビール要素が消える既存不具合をcss/style.cssの@media printで全体修正・補助監査（sitemap 60URLのcanonical一致/noindex・drafts混入なし/画像alt/PDF・DOCXローカルリンク）異常なし。article11へ年末年始の見直し節を追加（編集カレンダー2026-12後半タスクの前倒し、ドラフトPR作成まで。マージ・公開は未実施）",
     "2026-12-01 認知症研究ニュース記事の公開承認反映：正式URL・実公開日・SEO・sitemap・導線・台帳同期。",
-    "2026-12-04 公営墓地申込み記事を正式URLへ移動し公開準備。日付・sitemap・台帳・トップ/ハブ/墓関連記事の導線を同期。地域条件・専門家未監修の注意事項を維持。ユーザーが公開・コミット・プッシュ・PR・マージを明示承認。"
+    "2026-12-04 公営墓地申込み記事を正式URLへ移動し公開準備。日付・sitemap・台帳・トップ/ハブ/墓関連記事の導線を同期。地域条件・専門家未監修の注意事項を維持。ユーザーが公開・コミット・プッシュ・PR・マージを明示承認。",
+    "2026-12-07 週次＋月次: 最新main（e8d08e8）をPR #105ブランチへ統合しコンフリクト解消。check-site全通過（HTML 69・内部リンク2358）・click-tracking通過。補助監査で重複title/description・孤立ページ・主キーワード重複なし。/column/care-insurance-premium-notice-checklist/ と /column/public-cemetery-application-checklist/ に親の終活ハブへの戻りリンクを追加（日付変更なし）",
+    "2026-12-11 運営者指示: PR #105の競合（automation-state.json・internal-link-map.csv・run-log.md）を両方の記録を残して解消し、最新main 84764c0（PR #108/#109）を統合。article11の最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期（本文の変更なし）。check-site・click-tracking・共通ハーネスで検証後にマージ。article11追加部分の専門家レビューは任意・未実施"
   ],
   "pending_review_tasks": [
     "/column/fraud-recovery-contract-checklist/: 2026-12-07公開承認・一般情報と注意事項を掲載。法務の専門家レビュー、モバイル実描画・CLS/LCP・iPhone実機確認は未実施。公開承認と専門家確認は区別する。",
@@ -78,13 +81,16 @@
     "おひとりさまの終活チェックリスト: 2026-11-17に案Aで公開済み（PR #91）。一次情報確認は同PR・source-policy.mdの記録に基づく。法務・医療の専門家レビューは任意・未実施。公開状態とは区別する。",
     "2027-01 子どものいない夫婦の終活: 案A（新規URL候補 /column/childless-couple-shukatsu-checklist/）/案B（既存記事へ統合）の運営者判断、民法の相続人・遺留分の一次情報原文照合（未実施）。設計書 docs/seo/childless-couple-shukatsu-article-plan.md",
     "/column/dementia-research-news-family-checklist/: 2026-12-01公開承認・注意事項掲載。医学・法務の専門家レビュー、全文確認、iPhone実機検証は未実施。",
-    "/column/parent-foot-health-consultation-checklist/: 2026-12-11公開承認・注意事項掲載。論文本文の確認、研究発表ページ（編集用表示・日付表記）の再確認、医療専門家レビュー、iPhone等の実機・SNSのOGP確認は未実施。"
+    "/column/parent-foot-health-consultation-checklist/: 2026-12-11公開承認・注意事項掲載。論文本文の確認、研究発表ページ（編集用表示・日付表記）の再確認、医療専門家レビュー、iPhone等の実機・SNSのOGP確認は未実施。",
+    "article08 2027年版更新: 設計書 docs/seo/article08-2027-update-plan.md。10商品の販売状況・価格・版の一次確認後に実施。前提だったPR #105（article11大幅更新）は2026-12-11にマージ済み。隔週枠で実施"
   ],
   "blocked_tasks": [
     "エンディングノート比較記事の実機確認・自前写真（運営者の実物確認が必要）",
     "著者実名・経歴の掲載（運営者の意向確認が必要）",
     "2026-10 四半期エンディングノート比較記事(article08)の商品確認: 販売状況・価格の確認には外部サイト参照が必要で今回未実施。編集カレンダー2026-12前半の2027年版更新と合わせて実施予定",
     "2026-10期 エンディングノート比較(article08)四半期確認: 価格・販売状況の一次確認が必要。12月前半の2027年版更新と合わせて実施",
-    "おひとりさま記事のSearch Console分析: docs/seo/sc-data/なし。記事自体は2026-11-17公開済み。専門家レビュー未実施だけを理由とする公開不可の旧記録は2026-11-16改定ルールに従い解消。"
+    "おひとりさま記事のSearch Console分析: docs/seo/sc-data/なし。記事自体は2026-11-17公開済み。専門家レビュー未実施だけを理由とする公開不可の旧記録は2026-11-16改定ルールに従い解消。",
+    "2026-11-30 年末年始の行政窓口休業期間の一次情報照合: e-Gov法令検索（laws.e-gov.go.jp）が実行環境のネットワーク許可外で到達不可。本文は具体日付を掲載せず対応",
+    "2026-12-07 article08 2027年版の価格・販売状況確認: 実行環境から出版社・メーカー・Amazon・楽天へ接続不可（外部ネットワーク許可外）。運営者による公式ページ確認、または接続可能な環境が必要"
   ]
 }

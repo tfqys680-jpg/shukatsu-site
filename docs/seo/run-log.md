@@ -1300,6 +1300,27 @@
 - 町田市公式案内を再取得し、受付開始前の記述と申込期間を照合。
 - 公開前後の検証・PRはdigital-shukatsu-first-checklist/publication-review.md参照。
 
+## 2026-11-30 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- 実行日時: 2026-11-30 09:08 JST（定期実行）
+- ブランチ: claude/seo-weekly-2026-11-30（main bfc6f17 起点）
+- 既存の未完了PR: #104（介護保険料の通知書記事・codexブランチ）のみ。週次SEO・article11を扱うPRなし、重複なし
+- 判定: 前回の大幅更新（2026-11-10）から20日で隔週条件を満たすため、優先順位1位の終活チェックリスト（article11）を大幅更新。編集カレンダー2026-12後半の「導入/FAQ/家族で話す案内更新」を、年末年始（約4〜5週間後）の需要に合わせて前倒し。新規記事は11/24・11/27・11/29に運営者指示の公開が続いており、2027-01予定記事は運営者判断・一次情報照合待ちのため今回は作成しない
+- 処理したタスク:
+  - article11: 「年末年始に家族で見直す：年1回の確認手順」節を追加（見直す5項目の優先順位、年内・当日・年明けの手順、会話例3、失敗例3、状況別4ケース）。FAQ2件を追加しFAQPage構造化データと一致。導入文・目次から節へ導線。親の確認は/parent-shukatsu/questions/#sec-kiseiへ分担しカニバリゼーションを回避
+  - 日付同期: Article dateModified・本文の最終更新日・sitemap lastmod・content-inventory・keyword-mapを2026-11-30へ（マージ日が異なる場合は同期が必要）
+  - 内部リンク: article11→questions#sec-kisei、siblings、ohitorisama、where-to-ask、PDF（internal-link-map.csvに1行追加）
+  - テクニカル修正（印刷）: Playwrightの印刷メディア確認で、スクロール前のリビール要素がopacity 0のまま印刷される既存不具合をarticle11で確認（PR #102/#103は5ページへの個別対処）。css/style.cssに@media printで.revealを常時表示する全体ルールを追加。article11・questions・トップ・article08で印刷時の非表示0件、画面表示のアニメーションは維持
+- 変更URL: /articles/article11.html（本文）。css/style.css変更により全ページの印刷表示に影響（画面表示は変更なし）
+- 作成・変更ファイル: css/style.css、articles/article11.html、sitemap.xml、docs/seo/content-inventory.csv、docs/seo/keyword-map.csv、docs/seo/internal-link-map.csv、docs/seo/editorial-calendar.csv、docs/seo/ymyl-review-queue.md、docs/seo/automation-state.json、docs/seo/run-log.md
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 66・内部リンク2249）、`node tools/check-click-tracking.js` PASSED。補助監査: sitemap 60URLのcanonical自己参照一致・意図しないnoindexなし・drafts混入なし・画像alt欠落なし・PDF/DOCXローカルリンク切れなし。robots.txtはAllow: /とSitemap指定のみ。共通ハーネスはコミット後に実行（結果はPR本文）。Playwright（file://）で320/375/390pxの横スクロールなし、印刷メディアで新節を含む全要素の表示を確認。目視のスクリーンショット確認・実機確認は未実施。PDFは変更なし
+- Search Console: docs/seo/sc-data/ なし。分析・効果測定は数値を推測せず未実施
+- 季節需要: 6〜10週間後（2027-01-11〜02-08）は年明け・春彼岸準備前。春彼岸（03-20頃）は2027-02上旬のarticle14更新で対応予定。年末年始の帰省は今回article11と既存questions#sec-kiseiで対応
+- 定期頻度: 月次レビューは12月最初の実行（12/7）で実施。四半期article08確認は外部の価格・販売確認が必要で未実施のまま、12月前半の2027年版更新と合わせる。半期YMYLは2027-01
+- YMYL: 新たな法令・期限・金額の記載なし。年末年始の窓口休業は具体日付を書かず公式案内の確認を案内（e-Gov到達不可で原文照合できないため）。専門家レビュー未実施の表示は維持
+- 阻害要因: Search Consoleデータ未取得、laws.e-gov.go.jpがネットワーク許可外、article08の価格・販売状況の一次確認、2027-01記事の案A/B判断
+- PR: #105（ドラフト）https://github.com/tfqys680-jpg/shukatsu-site/pull/105
+- 次回予定（2026-12-07）: 月次レビュー（親の終活クラスタ内部リンク・title/description重複・孤立ページ・カニバリ）。12月前半のarticle08 2027年版更新の準備（価格・販売状況は確認できた範囲のみ、推測しない）
 ## 2026-12-01 認知症研究ニュースの未公開記事実装
 
 - main 45bd01dce285c51d29c0a63be11f30850c236df9から専用checkoutで着手。初期git statusはclean。同目的のopen PR検索結果なし。既存差分の上書きなし。
@@ -1329,3 +1350,32 @@
 ### 2026-12-07 被害回復の契約確認記事・公開操作の承認反映
 
 ユーザーが公開・デプロイ・コミット・プッシュ・PR作成・マージを明示指示。当該記事の先行する操作禁止を解除。正式URL `/column/fraud-recovery-contract-checklist/` へ移動し、index/follow、実公開用日付2026-12-07、Article・sitemap・SEO台帳・トップ新着/全記事一覧・親の終活ハブを同期。公式HTML・PDF5頁・公式相談先案内を同日再確認。全世代の注意喚起と本人・家族向けという編集判断を区別し、回収保証・架空監修を追加しない。専門家レビューとモバイル実描画/CLS実測は未実施のまま明示。指定画像・原本保持を維持。先行する下書き報告とverification.jsonはその時点の記録として残す。公開作業の最新記録は `fraud-recovery-contract-checklist/publication-review.md` を参照。
+
+## 2026-12-07 週次SEO定期実行＋12月の月次レビュー（Asia/Tokyo 09:07）
+
+- ブランチ: `claude/seo-weekly-2026-11-30`（既存のドラフトPR #105を更新）。PR #105の「次回予定」が今回の作業（月次レビュー・article08準備）そのもので、同じ週次タスクの未完了PRのため、新しいブランチ・PRは作らなかった（2026-07-27の前例と同じ扱い）。
+- 開始時: 作業ツリーはクリーン。origin/main = e8d08e8。open PRは #105 のみ。
+- 最新mainの統合: PR #105（基点45bd01d）へ main e8d08e8 をマージ。run-log.md・ymyl-review-queue.md・automation-state.json のコンフリクトは両方の記録を残して解消（last_new_articleはmainの2026-12-04、last_major_updateはPR #105の内容）。
+- 月次（12月最初の実行）:
+  - title・meta descriptionの重複なし。sitemap 63 URLのcanonicalはすべて自己参照。意図しないnoindexなし。drafts（parent-care-without-burnout）はnoindex・sitemap非掲載。H1は全ページ1つ。画像altの欠落なし。PDF・DOCXのローカルリンク切れなし。robots.txt問題なし。
+  - 孤立ページなし（被リンク最少はarticle03と/column/shukatsu-information-registration-checklist/の各1件。次回以降の関連記事調整の候補）。
+  - keyword-mapの公開中ページで主キーワードの重複なし（カニバリゼーションの機械確認）。
+  - ハブ→記事・記事→ハブ: 親の終活ハブに掲載されているのにハブへ戻るリンクがない記事を確認し、`/column/care-insurance-premium-notice-checklist/` と `/column/public-cemetery-application-checklist/` の関連記事へハブへのリンクを1件ずつ追加。本文・日付は変更していない（リンク追加は実質更新に数えない）。article08・15・17・18もハブから掲載されているが戻りリンクはなく、関連の深さを見て次回判断。
+  - Search Console: docs/seo/sc-data/ がないため、表示回数・CTR・11〜30位クエリ・前月比較は未実施（数値は推測しない）。
+- 編集カレンダー2026-12前半（article08 2027年版）: 実行環境から出版社・メーカー・Amazon・楽天へ接続できず、販売状況・価格を確認できなかった。本文は変更せず、設計と確認表を `docs/seo/article08-2027-update-plan.md` に作成。年号だけの変更はしない。2026-10期の四半期確認も同じ理由で未実施のまま。
+- 新規記事: なし（2026-12-04に運営者承認の新規記事が公開済み）。大幅更新: なし（article11の大幅更新がPR #105で未マージのため、隔週枠を重ねない）。
+- 季節需要（6〜10週間後＝2027-01-18〜02-15）: 該当する主要な季節イベントなし。年末年始の需要はPR #105のarticle11の節で対応済み。春のお彼岸（3月）は次回以降に確認。
+- 変更URL: /column/care-insurance-premium-notice-checklist/、/column/public-cemetery-application-checklist/（関連記事リンク1件ずつ）。作成ファイル: docs/seo/article08-2027-update-plan.md。
+- テスト: `node tools/check-site.js` ALL CHECKS PASSED（HTML 69・内部リンク2358）。`node tools/check-click-tracking.js` PASSED。Playwright（file://）で変更2ページの320/375/390pxに横スクロールなし。共通ハーネス passed（commit 75f634d、harness-regression／site／click-tracking、release_ready=false）。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。
+- YMYL: 今回は本文の追加・変更なし。新たな出典照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
+- 阻害要因: 外部ネットワーク不可（article08の商品確認、e-Gov）。Search Consoleデータなし。
+- 次回予定（2026-12-14）: PR #105のマージ状況確認（マージ日に合わせた日付同期）。article08は商品確認ができ次第、隔週枠で2027年版更新。2027-01の子どものいない夫婦の終活は運営者の案A/B判断待ち。
+
+## 2026-12-11 PR #105の競合解消とマージ（運営者指示）
+
+- 指示: 運営者がPR #105の競合解消とマージを明示指示。
+- 統合: PR #105（head `b46d423`、基点 `e8d08e8`）へ最新main `84764c0`（PR #108/#109）をマージ。`automation-state.json`・`internal-link-map.csv`・`run-log.md` の競合は両方の記録を残して解消（last_new_articleはmainの2026-12-11、last_monthly_reviewはPR側の2026-12-07を採用）。
+- 日付同期: PR #105の保留事項どおり、article11の最終更新日・Article dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期。本文は2026-11-30作成時から変更なし。
+- テスト: `node tools/check-site.js` ALL CHECKS PASSED（HTML 71・内部リンク2430）。`node tools/check-click-tracking.js` PASSED（アフィリエイト38・CTA13・商品12）。Playwright（ローカルHTTP）でarticle11・介護保険料・公営墓地の各ページを320/375/390pxで確認し横スクロールなし・JSエラーなし。印刷メディアでarticle11のリビール要素67件がすべて表示。
+- YMYL: 新たな本文追加・出典照合なし。article11追加部分の専門家レビューは任意・未実施のまま、監修済み表示なし。
+- article08 2027年版: 引き続き保留（10商品の一次確認未了）。設計書 `docs/seo/article08-2027-update-plan.md` はこのマージでmainへ入る。

@@ -12,6 +12,7 @@
 /parent-shukatsu/questions/,/articles/article02.html;/articles/article06.html;/articles/article13.html;/articles/article15.html,柱→記事,項目の深掘り先
 /articles/article11.html,/parent-shukatsu/,柱→ハブ,親の終活の入口
 /articles/article11.html,/parent-shukatsu/questions/,柱→柱,親に聞く30項目
+/articles/article11.html,/parent-shukatsu/questions/#sec-kisei,柱→柱,年末年始の見直し節から親の帰省前確認シートへ（自分の見直しと親の確認を分ける）
 /articles/article11.html,downloads/shukatsu-checklist.pdf,柱→PDF,印刷用チェックリスト
 /articles/article11.html,/parent-shukatsu/siblings/;/parent-shukatsu/living-alone/;/cost/;/where-to-ask/,柱→記事,状況別優先順位・専門家相談セクションから（2026-09-21追加、既存の逆方向リンクと相互化）
 /ending-note/family-story/,/parent-shukatsu/,柱→ハブ,目的別ガイドに追加
@@ -199,6 +200,8 @@
 /articles/article14.html,/column/public-cemetery-application-checklist/,関連記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
 /column/pre-need-grave-guide/,/column/public-cemetery-application-checklist/,関連記事,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還
 /column/public-cemetery-application-checklist/,/column/pre-need-grave-guide/;/articles/article14.html;/articles/article02.html,記事→関連記事,生前墓・墓じまい・終活ノート
+/column/care-insurance-premium-notice-checklist/,/parent-shukatsu/,記事→ハブ（戻り）,親の終活ガイド——何から始める？状況別の進め方（2026-12-07月次確認で追加）
+/column/public-cemetery-application-checklist/,/parent-shukatsu/,記事→ハブ（戻り）,親の終活ガイド——何から始める？状況別の進め方（2026-12-07月次確認で追加）
 /column/fraud-recovery-contract-checklist/,/where-to-ask/;/column/shukatsu-free-consultation-preparation/;/column/seafood-telephone-sales-family-checklist/;/parent-shukatsu/,記事→既存公開記事/ハブ,関連記事4本。主CTAは国民生活センター公式案内。2026-12-07公開承認
 /,/column/fraud-recovery-contract-checklist/,トップ→記事,新着3本・全記事一覧から公開記事へ
 /parent-shukatsu/,/column/fraud-recovery-contract-checklist/,ハブ→記事,被害回復の追加契約確認への導線
