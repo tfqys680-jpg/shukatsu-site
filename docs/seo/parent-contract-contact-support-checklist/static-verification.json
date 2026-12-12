@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    "noindex",
+    "no publication/modification dates",
+    "FAQ3",
+    "H1 single",
+    "canonical planned column URL",
+    "not in sitemap or public article lists",
+    "PNG identical to ZIP",
+    "original prose retained except linked CTA/year clarification",
+    "no unrelated article topics"
+  ],
+  "browser": {
+    "status": "blocked",
+    "reason": "Chromium executable missing; official Playwright download HTTP 403; cloud browser cannot reach local preview (ERR_CONNECTION_REFUSED)",
+    "widths_unverified": [
+      320,
+      375,
+      390,
+      1440
+    ],
+    "cls_measured": false
+  }
+}

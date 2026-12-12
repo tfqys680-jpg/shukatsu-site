@@ -1379,3 +1379,17 @@
 - テスト: `node tools/check-site.js` ALL CHECKS PASSED（HTML 71・内部リンク2430）。`node tools/check-click-tracking.js` PASSED（アフィリエイト38・CTA13・商品12）。Playwright（ローカルHTTP）でarticle11・介護保険料・公営墓地の各ページを320/375/390pxで確認し横スクロールなし・JSエラーなし。印刷メディアでarticle11のリビール要素67件がすべて表示。
 - YMYL: 新たな本文追加・出典照合なし。article11追加部分の専門家レビューは任意・未実施のまま、監修済み表示なし。
 - article08 2027年版: 引き続き保留（10商品の一次確認未了）。設計書 `docs/seo/article08-2027-update-plan.md` はこのマージでmainへ入る。
+
+## 2026-12-12（Asia/Tokyo）指定原稿のローカル下書き実装
+
+- ブランチ `codex/parent-contract-contact-support-20261212`、基準main `8d28d79595dd2d457122877a693499b4cb7f207c`。既存リポジトリを別コピーへ複製して作業、他作業場所の未コミット差分を保護。
+- 対象 `/drafts/parent-contract-contact-support-checklist/`。指定ZIPの02原稿/04画像仕様・PNGを照合し、既存静的HTMLのnoindex下書きとWebP3サイズ/OGPを実装。公開一覧・sitemapは変更なし、台帳に下書き登録。
+- 検索意図は既存の海産物電話勧誘/詐欺回復依頼/身元保証契約前確認/デジタル全体整理と区別。公式出典3件HTML照合、専門家レビュー未実施。本文に一般情報・編集提案と個別判断の注意。
+- サイト検査・クリック計測・ハーネス回帰は成功。共通ハーネス総合blocked（未コミット変更維持）。ブラウザ本体欠損、公式ダウンロードHTTP403、代替ブラウザからlocalhost接続不可でモバイル実描画/CLS未検証。
+- コミット・プッシュ・PR・マージ・公開・デプロイなし。報告・変更一覧：`parent-contract-contact-support-checklist/implementation-review.md`。次はユーザー確認と表示検証の完了。定期SEOタスクの実行状態は更新しない。
+
+## 2026-12-12（Asia/Tokyo）親の契約トラブル記事の公開承認反映
+
+- ユーザーの明示指示により公開・コミット・プッシュ・PR作成・マージを承認。ブランチ `codex/parent-contract-contact-support-20261212` を継続。基準mainは8d28d79から変更なし。
+- 正式URL `/column/parent-contract-contact-support-checklist/` へ移動、noindex解除、公開日/更新日2026-12-12、公開導線・sitemap・台帳を同期。本文と指定画像を保持。
+- 先行する下書き段階の禁止・日付未定記録は履歴。公開操作と検証結果の最新記録：`parent-contract-contact-support-checklist/publication-review.md`。
