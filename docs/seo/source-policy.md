@@ -628,3 +628,7 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 ### 2026-12-12 親の契約トラブル記事・公開承認反映
 
 ユーザーが「公開・デプロイ・コミット・プッシュ・PR作成・マージしてください」と明示承認。今回の記事に関する先行する操作禁止を解除。正式URL `/column/parent-contract-contact-support-checklist/` へ移動しnoindex解除、実公開用日付・更新日2026-12-12、トップ新着/全記事一覧・親の終活ハブ・sitemap・台帳・リンクマップを同期。本文・指定PNG/WebP・FAQ3件・専門家レビュー未実施と個別判断の注意を維持。旧下書き報告/検証は当時の記録として保持。最新結果は同名SEOフォルダーpublication-review.mdを参照。
+
+## 2026-12-13 役割分担メモ追記：出典照合
+
+日本総研の2026-12-02分析 https://www.jri.co.jp/column/opinion/detail/17123/ 、2026-11-17発表 https://www.jri.co.jp/company/release/2026/1117/ 、厚生労働省 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/chiiki-fukusi-yougo/index.html を確認。調査の実施日・対象・制度の対象条件を区別。メモは編集部案。
