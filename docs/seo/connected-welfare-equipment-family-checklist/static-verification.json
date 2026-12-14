@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "checks": [
+    "ZIP hash",
+    "original image",
+    "3 responsive sources and OGP dimensions",
+    "noindex",
+    "no published route",
+    "no sitemap or public-navigation entry",
+    "future canonical and OG URL align",
+    "Article dates unset",
+    "FAQ 3 entries",
+    "SEO title/description and OG/Twitter coherence",
+    "image width/height/eager/fetchpriority/alt",
+    "draft CSV status",
+    "local HTTP responses"
+  ],
+  "image_sha256": "9168a5cd18a0bdfa485eda7cf084b23bc2b3eccca93f72dbc4c9793637849a70",
+  "assets": {
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-1600.webp": {
+      "width": 1600,
+      "height": 900,
+      "bytes": 99142,
+      "format": "WEBP"
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-640.webp": {
+      "width": 640,
+      "height": 360,
+      "bytes": 26232,
+      "format": "WEBP"
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-960.webp": {
+      "width": 960,
+      "height": 540,
+      "bytes": 48458,
+      "format": "WEBP"
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero.png": {
+      "width": 1672,
+      "height": 941,
+      "bytes": 2069592,
+      "format": "PNG"
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-ogp.webp": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 58694,
+      "format": "WEBP"
+    }
+  },
+  "local_http": {
+    "drafts/connected-welfare-equipment-family-checklist/index.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 19787
+    },
+    "css/style.css": {
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 21009
+    },
+    "js/main.js": {
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 6412
+    },
+    "where-to-ask/index.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 25045
+    },
+    "parent-shukatsu/living-alone/index.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 39793
+    },
+    "articles/article02.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 13386
+    },
+    "parent-shukatsu/siblings/index.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 32143
+    },
+    "about.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 9126
+    },
+    "disclaimer.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 6479
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-1600.webp": {
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 99142
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-640.webp": {
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 26232
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero-960.webp": {
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 48458
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-hero.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2069592
+    },
+    "public/images/shukatsu/connected-welfare-equipment-family-checklist-ogp.webp": {
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 58694
+    }
+  },
+  "browser_render": "not verified: Chromium executable missing; browser download HTTP 403",
+  "cls": "not measured"
+}
