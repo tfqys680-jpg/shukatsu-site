@@ -632,3 +632,12 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 ## 2026-12-13 役割分担メモ追記：出典照合
 
 日本総研の2026-12-02分析 https://www.jri.co.jp/column/opinion/detail/17123/ 、2026-11-17発表 https://www.jri.co.jp/company/release/2026/1117/ 、厚生労働省 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/chiiki-fukusi-yougo/index.html を確認。調査の実施日・対象・制度の対象条件を区別。メモは編集部案。
+
+## 2026-12-15 通信機能付き福祉用具（ローカル下書き）
+
+- 厚生労働省 Vol.1559 https://www.mhlw.go.jp/content/001779369.pdf （2026-12-14発出、背景通知2026-10-26）と掲載一覧 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html を2026-12-15 JSTに取得。参照問1～4・9・12～13・19～25を照合し、給付条件・対象外費用・本人同意・通知後対応を区別。家庭の比較表・チェックリストは編集提案。詳細は `connected-welfare-equipment-family-checklist/source-review.md`。
+- 未公開、専門家レビュー未実施。作成日を公開日とせず、別ニュースを混在させない。
+
+### 2026-12-15 通信機能付き福祉用具記事・公開承認反映
+
+運営者の「公開等をお願いいたします。」を当該記事の公開承認として受領。公開前に厚労省の掲載一覧、Vol.1559 PDF全15ページ（対象機器・対象外費用・同意・役割の参照箇所）、背景のVol.1549 PDFを公式掲載一覧経由で再取得。前の直接取得で一時エラーがあったが掲載一覧経由で取得でき、使用事項の記述に齟齬なし。専門家レビュー未実施の表示・個別判断の注意・生成画像の表示は維持。

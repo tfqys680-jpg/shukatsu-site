@@ -1393,3 +1393,15 @@
 - ユーザーの明示指示により公開・コミット・プッシュ・PR作成・マージを承認。ブランチ `codex/parent-contract-contact-support-20261212` を継続。基準mainは8d28d79から変更なし。
 - 正式URL `/column/parent-contract-contact-support-checklist/` へ移動、noindex解除、公開日/更新日2026-12-12、公開導線・sitemap・台帳を同期。本文と指定画像を保持。
 - 先行する下書き段階の禁止・日付未定記録は履歴。公開操作と検証結果の最新記録：`parent-contract-contact-support-checklist/publication-review.md`。
+
+## 2026-12-15（Asia/Tokyo）通信機能付き福祉用具のローカル下書き実装
+
+- 基準main `56af77e5cf4b3b5f3b9c6a0953b88ea6e936936e`、ローカルブランチ codex/connected-welfare-equipment-20261215。他の作業コピーは変更せず、既存リポジトリの新しいクリーンなコピーで作業。
+- 指定ZIPの02/04/manifestと画像を照合し、noindex下書き1本・WebP3サイズ/OGPを実装。公開一覧・sitemapは変更せず、台帳とリンクマップに未公開として登録。公式2資料の参照問を照合し、一般情報と編集提案を区別。既存見守り準備記事と検索意図を分離。
+- 専門家レビュー未実施。定期SEO実行ではないためautomation-stateは更新しない。公開・デプロイ・コミット・プッシュ・PR・マージなし。検証・変更一覧と残課題は同名SEOフォルダーのimplementation-review.mdを参照。運営者の確認待ち。
+
+### 2026-12-15（Asia/Tokyo）通信機能付き福祉用具記事の公開承認反映
+
+- 運営者の「公開等をお願いいたします。」に基づき公開関連操作を承認。基準main 56af77e5cf4b3b5f3b9c6a0953b88ea6e936936e のまま、同じローカルブランチで作業。
+- 公式資料再取得・参照事項の照合。正式URLへ移動、noindex解除、公開日・初回更新日2026-12-15、トップ新着（最新3本維持）・全記事・親の終活ハブ・sitemap・SEO台帳を同期。専門家監修未実施・個別判断の注意、指定画像は保持。
+- 下書き状態の検証記録は履歴。公開準備の確認内容は同名SEOフォルダーpublication-review.md。定期実行設定・その他記事の本文は変更しない。
