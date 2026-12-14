@@ -22,7 +22,7 @@
 2026-11後半,新規,おひとりさまの終活チェックリスト,/column/ohitorisama-shukatsu-checklist/,公開（2026-11-17・運営者承認）,案A。本人の6分野の記入シート。一次情報確認・注意事項記載。法務・医療の専門家レビュー未実施
 2026-12前半,大幅更新,EN比較記事を2027年版へ実質更新,/articles/article08.html,設計のみ（2026-12-07 docs/seo/article08-2027-update-plan.md）・本文未更新,価格/販売状況/確認日を全て更新。外部サイトへ接続できず一次確認不可。年号だけの変更はしない
 2026-12後半,整備,既存チェックリストの導入/FAQ/家族で話す案内更新,/articles/article11.html,前倒し実施（2026-11-30 週次PR #105で作成、2026-12-11 マージ・公開。年末年始の見直し節・FAQ2件・会話例を追加）,薄い年末記事は作らない。親の帰省前確認は/parent-shukatsu/questions/#sec-kisei へ分担
-2027-01,新規,子どものいない夫婦の終活;ペットがいる人の終活,URL未定（候補 /column/childless-couple-shukatsu-checklist/）,設計のみ（子どものいない夫婦：2026-11-23 docs/seo/childless-couple-shukatsu-article-plan.md。ペット：未着手）,運営者の案A/B判断待ち
+2027-01,新規,子どものいない夫婦の終活;ペットがいる人の終活,URL未定（候補 /column/childless-couple-shukatsu-checklist/）,設計のみ（子どものいない夫婦：2026-11-23 docs/seo/childless-couple-shukatsu-article-plan.md。ペット：2026-12-14 docs/seo/pet-owner-shukatsu-article-plan.md）,運営者の案A/B判断待ち（両記事）。ペットは一次情報（環境省・e-Gov）が実行環境から接続不可のため原文照合未実施
 2027-02上旬,更新,春彼岸に向けお墓・墓じまい・永代供養更新,/articles/article14.html,未着手,彼岸の6-8週前
 2027-03,新規,人生会議(ACP)とは;延命治療の希望の伝え方,/column/advance-care-planning-family-checklist/,一部公開(2026-10-22・ACP記事),ACP記事は2026-10-22に医療職レビュー済みとの運営者報告・公開指示を受けPR #56で公開済み。2026-10-23に手術同意書への署名記述の原文照合を完了（docs/seo/acp-draft-review.md）。「延命治療の希望の伝え方」は未着手・医療職レビュー完了まで公開しない
 2027-04,整備,GW帰省を見据え親の終活記事群を再整備,複数,未着手,
@@ -54,3 +54,5 @@
 2026-12-04,新規記事（運営者指定）,公営墓地の申込み前に確認したい5項目｜資格・費用・管理・返還,/column/public-cemetery-application-checklist/,公開（2026-12-04・運営者承認）,米子市の地域条件と編集提案を区別。公開前チェックは編集資料へ保持。専門家レビュー未実施。
 2026-12-07,新規（運営者指定）,詐欺被害の返金を頼む前に｜老後資金を守る契約確認チェック,/column/fraud-recovery-contract-checklist/,公開（2026-12-07・運営者承認）,指定原稿・画像使用。追加契約確認に特化。公開・コミット・プッシュ・PR・マージの明示承認あり。専門家レビュー未実施
 2026-12-11,新規（運営者指定）,親の足の傷が気になったら｜変化の記録と受診相談の準備,/column/parent-foot-health-consultation-checklist/,公開（2026-12-11・運営者承認）,指定原稿・画像使用。公開・コミット・プッシュ・PR・マージの明示承認あり。医療専門家レビュー未実施・注意事項掲載。論文本文と研究発表ページ（編集用表示）の再確認は継続課題
+2026-12-12,新規（運営者指定）,親の契約トラブルに気づいたら｜電話・アプリで困ったときの確認メモ,/column/parent-contract-contact-support-checklist/,公開（2026-12-12・PR #110・運営者承認）,2026-12-14の週次実行で台帳の行を追加（git履歴・content-inventoryと同期）。専門家レビュー未実施
+2026-12-13,既存記事追記（運営者指定）,支援の役割分担メモを既存記事へ追加,/column/end-of-life-local-support-consultation-checklist/,公開（2026-12-13・PR #111・運営者承認）,新規ページを作らず既存記事へ統合。2026-12-14の週次実行で台帳の行を追加（git履歴・content-inventoryと同期）

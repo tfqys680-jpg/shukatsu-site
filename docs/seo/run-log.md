@@ -1393,3 +1393,25 @@
 - ユーザーの明示指示により公開・コミット・プッシュ・PR作成・マージを承認。ブランチ `codex/parent-contract-contact-support-20261212` を継続。基準mainは8d28d79から変更なし。
 - 正式URL `/column/parent-contract-contact-support-checklist/` へ移動、noindex解除、公開日/更新日2026-12-12、公開導線・sitemap・台帳を同期。本文と指定画像を保持。
 - 先行する下書き段階の禁止・日付未定記録は履歴。公開操作と検証結果の最新記録：`parent-contract-contact-support-checklist/publication-review.md`。
+
+## 2026-12-14 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- 実行日時: 2026-12-14 09:08 JST（定期実行）
+- ブランチ: claude/seo-weekly-2026-12-14（main 56af77e 起点）
+- 開始時: 作業ツリーはクリーン。open PRなし（PR #105は2026-12-11にマージ済み）。同名ブランチなし。重複タスクなし
+- 判定: 新規記事・大幅更新は今回なし。理由は次のとおり
+  - 新規記事: 2026-12-11・12-12に運営者指定の新規記事、12-13に既存記事への追記が公開済み。編集カレンダーで次に期限が来る2027-01の2記事のうち「ペットがいる人の終活」は未着手だったが、制度に関わる一次情報（環境省・e-Gov法令検索・法務省）が実行環境から接続不可で原文照合できないため、本文は作らず記事設計と確認事項を作成した
+  - 大幅更新: 前回はarticle11（2026-12-11公開、2026-11-30作成）で14日未満。2026-12前半のarticle08 2027年版は、引き続き10商品の販売状況・価格を一次確認できないため保留（年号だけの変更はしない）
+- 処理したタスク:
+  - docs/seo/pet-owner-shukatsu-article-plan.md を新規作成（検索意図の仮説、keyword-mapと既存5ページの言及箇所によるカニバリゼーション確認、構成案、一次情報の確認事項、運営者判断が必要な点）
+  - editorial-calendar.csv: 2027-01行のペット記事の状態を更新。PR #110（2026-12-12公開）とPR #111（2026-12-13既存記事追記）の行が欠けていたため、git履歴・content-inventoryに合わせて追加
+- 変更URL: なし（公開ページの変更なし）
+- 作成・変更ファイル: docs/seo/pet-owner-shukatsu-article-plan.md（新規）、docs/seo/editorial-calendar.csv、docs/seo/automation-state.json、docs/seo/run-log.md
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 72・内部リンク2472）。`node tools/check-click-tracking.js` PASSED（公開HTML 68・アフィリエイト38・CTA13・商品12）。補助監査: sitemap 66URLのcanonicalがすべて自己参照、sitemap内のnoindexなし、drafts混入なし、インデックス対象なのにsitemap未掲載のページなし、title・meta descriptionの重複なし、画像alt欠落なし、PDF・DOCXのローカルリンク切れなし、robots.txtはAllow: /とSitemap指定のみ。孤立ページなし（被リンク最少は各1件: obon-family-planning-talk、shukatsu-information-registration-checklist、after-guardianship-role-checklist、article03。関連記事調整の候補）。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。公開ページ・CSSの変更がないためモバイル・印刷表示の再確認は不要と判断。共通ハーネスはコミット後に実行（結果はPR本文）
+- Search Console: docs/seo/sc-data/ なし。効果測定・CTR・11〜30位クエリ分析は数値を推測せず未実施
+- 季節需要（6〜10週間後＝2027-01-25〜02-22）: 該当する主要な季節イベントなし。春のお彼岸に向けたarticle14の更新は編集カレンダーどおり2027-02上旬に実施予定
+- 定期頻度: 月次レビューは12月分を2026-12-07に実施済み。四半期article08確認は未実施のまま（外部接続不可）。半期YMYL確認は2027-01の最初の実行で実施予定
+- YMYL: 公開ページの本文追加・変更なし。新たな出典照合なし。ペット記事の設計書には未照合の制度事項を「確認事項」として列挙し、本文化していない。専門家レビューは任意・未実施のまま、監修済み表示なし
+- 阻害要因: 外部ネットワーク不可（www.env.go.jp・laws.e-gov.go.jp・www.moj.go.jp・article08の商品確認先）。Search Consoleデータなし。2027-01の2記事は運営者の案A/B判断待ち
+- PR: ドラフトPRを作成（番号はPR本文・最終報告に記載）
+- 次回予定（2026-12-21）: 年末の需要確認、article08の商品確認（確認できた範囲のみ、推測しない）、被リンクの少ないページの関連記事調整の検討。2027-01の最初の実行で半期YMYL確認と四半期確認の状況整理
