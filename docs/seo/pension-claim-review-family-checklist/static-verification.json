@@ -1,0 +1,90 @@
+{
+  "draft": "drafts/pension-claim-review-family-checklist/index.html",
+  "base_sha": "f4b6263aadafc352c70e26edcdcd7a54c48c1a72",
+  "static_checks": "passed",
+  "http_local": {
+    "/about.html": 200,
+    "/articles/article02.html": 200,
+    "/articles/article11.html": 200,
+    "/css/style.css": 200,
+    "/disclaimer.html": 200,
+    "/drafts/pension-claim-review-family-checklist/": 200,
+    "/favicon.ico": 200,
+    "/index.html": 200,
+    "/js/main.js": 200,
+    "/parent-shukatsu/questions/": 200,
+    "/privacy.html": 200,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-1600.webp": 200,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-640.webp": 200,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-960.webp": 200,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero.png": 200,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-ogp.webp": 200
+  },
+  "images": {
+    "public/images/shukatsu/pension-claim-review-family-checklist-hero-1600.webp": {
+      "size": [
+        1600,
+        900
+      ],
+      "bytes": 116582,
+      "sha256": "68dff8dd3f54a3d5ba4909d3a2215cd03bda0d4c3f677a1e6d25334351a12bce"
+    },
+    "public/images/shukatsu/pension-claim-review-family-checklist-hero-640.webp": {
+      "size": [
+        640,
+        360
+      ],
+      "bytes": 25414,
+      "sha256": "1445689edd8e746c38e261e8e3420f88b69bd2cc7cf649d570fc4962ddd895d4"
+    },
+    "public/images/shukatsu/pension-claim-review-family-checklist-hero-960.webp": {
+      "size": [
+        960,
+        540
+      ],
+      "bytes": 51480,
+      "sha256": "cf20af96f88efdf039aad14bcaf32df9cb7ba7bb4be3b3a9f8513901b9a5b28a"
+    },
+    "public/images/shukatsu/pension-claim-review-family-checklist-hero.png": {
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2334363,
+      "sha256": "6a3491f93c1c3ff707e505c0ee8f0a7bd0b4e4741958a69b981afc35ae5cf61c"
+    },
+    "public/images/shukatsu/pension-claim-review-family-checklist-ogp.webp": {
+      "size": [
+        1200,
+        630
+      ],
+      "bytes": 66110,
+      "sha256": "d8cbcbda4530dec22b16628bef7a5136a976d1cf49cffc3c82f96bd13765154f"
+    }
+  },
+  "datePublished": "unset",
+  "dateModified": "unset",
+  "public_route_created": false,
+  "sitemap_changed": false,
+  "external_source_review": "source-review.md",
+  "browser_mobile": "blocked: Chromium binary absent; Playwright and system Chromium launch failed",
+  "CLS_LCP": "attributes verified; not measured",
+  "http_full_body_bytes": {
+    "/about.html": 9126,
+    "/articles/article02.html": 13386,
+    "/articles/article11.html": 32971,
+    "/css/style.css": 21009,
+    "/disclaimer.html": 6479,
+    "/drafts/pension-claim-review-family-checklist/": 19204,
+    "/favicon.ico": 7053,
+    "/index.html": 37692,
+    "/js/main.js": 6412,
+    "/parent-shukatsu/questions/": 35618,
+    "/privacy.html": 6535,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-1600.webp": 116582,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-640.webp": 25414,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero-960.webp": 51480,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-hero.png": 2334363,
+    "/public/images/shukatsu/pension-claim-review-family-checklist-ogp.webp": 66110
+  }
+}
