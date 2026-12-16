@@ -1416,3 +1416,9 @@
 
 - 運営者の明示指示により本記事の公開関連操作を承認。基準main f4b6263、作業ブランチ codex/pension-claim-review-20261216。公式5ページを再取得・照合。正式URL `/column/pension-claim-review-family-checklist/`、日付、noindex解除、トップ新着・全記事・ハブ、sitemap、SEO台帳/編集カレンダーを同期。
 - 指定原稿・画像を保持、専門家レビュー未実施。下書き時の操作禁止・検証記録は履歴。定期SEO実行ではないためautomation-stateは変更しない。公開検証は同名SEOフォルダ publication-review.md およびPR/CIで記録。
+
+## 2026-12-17（Asia/Tokyo）ペットの終活記事の公開承認反映
+
+- 運営者が新規URL実装・検証・コミット・プッシュ・PR・マージ・公開を明示承認。2027-01予定の記事を前倒し。PR #112は週次設計のみで、本PRでは記事の独立公開。子どものいない夫婦の終活計画は維持。
+- 新規URL：/column/pet-owner-shukatsu-checklist/。最新mainのkeyword-mapに同一主検索意図のページなし。原稿・生成PNG原本、出典照合、FAQ5問、段階別チェックリスト、記入表、WebP・OGP、公開用日付、sitemap・トップ最新3本/全記事・ハブ・計3関連記事への導線、台帳を同期。既存記事は案内リンク追加のみで日付は変更しない。
+- 専門家レビュー未実施、登録手続きの個別例は指定登録機関へ。GSC実測なし。検証・公開結果はPRで報告。
