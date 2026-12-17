@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "local_http": {
+    "http://127.0.0.1:8771/about.html": 200,
+    "http://127.0.0.1:8771/articles/article02.html": 200,
+    "http://127.0.0.1:8771/articles/article07.html": 200,
+    "http://127.0.0.1:8771/articles/article10.html": 200,
+    "http://127.0.0.1:8771/column/handwritten-will-storage-preparation/": 200,
+    "http://127.0.0.1:8771/column/will-for-ordinary-families/": 200,
+    "http://127.0.0.1:8771/column/will-seal-reform-effective-date-checklist/": 200,
+    "http://127.0.0.1:8771/css/style.css": 200,
+    "http://127.0.0.1:8771/disclaimer.html": 200,
+    "http://127.0.0.1:8771/favicon.ico": 200,
+    "http://127.0.0.1:8771/index.html": 200,
+    "http://127.0.0.1:8771/js/main.js": 200,
+    "http://127.0.0.1:8771/privacy.html": 200,
+    "http://127.0.0.1:8771/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-1600.webp": 200,
+    "http://127.0.0.1:8771/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-640.webp": 200,
+    "http://127.0.0.1:8771/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-960.webp": 200,
+    "http://127.0.0.1:8771/public/images/shukatsu/will-seal-reform-effective-date-checklist-ogp.webp": 200
+  },
+  "article_date": "2026-12-17",
+  "faq_aligned": 3,
+  "checklist": 6,
+  "sitemap": true,
+  "source_gazette": true,
+  "mobile_css_static": true,
+  "mobile_actual_and_cls": "unavailable (Chromium binary missing)"
+}
