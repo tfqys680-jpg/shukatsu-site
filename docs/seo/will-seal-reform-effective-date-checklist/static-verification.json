@@ -1,0 +1,39 @@
+{
+  "result": "passed",
+  "faq_dom_jsonld": 3,
+  "checklist_items": 6,
+  "local_http_status": {
+    "http://127.0.0.1:8766/about.html": 200,
+    "http://127.0.0.1:8766/articles/article02.html": 200,
+    "http://127.0.0.1:8766/articles/article07.html": 200,
+    "http://127.0.0.1:8766/articles/article10.html": 200,
+    "http://127.0.0.1:8766/column/handwritten-will-storage-preparation/": 200,
+    "http://127.0.0.1:8766/css/style.css": 200,
+    "http://127.0.0.1:8766/disclaimer.html": 200,
+    "http://127.0.0.1:8766/drafts/will-seal-reform-effective-date-checklist/": 200,
+    "http://127.0.0.1:8766/favicon.ico": 200,
+    "http://127.0.0.1:8766/index.html": 200,
+    "http://127.0.0.1:8766/js/main.js": 200,
+    "http://127.0.0.1:8766/privacy.html": 200,
+    "http://127.0.0.1:8766/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-1600.webp": 200,
+    "http://127.0.0.1:8766/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-640.webp": 200,
+    "http://127.0.0.1:8766/public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-960.webp": 200,
+    "http://127.0.0.1:8766/public/images/shukatsu/will-seal-reform-effective-date-checklist-ogp.webp": 200
+  },
+  "formal_url_local_status": 404,
+  "sitemap_draft_absent": true,
+  "original_sha256": "046a719b2ac6787b01cd4b5b19bef5291cc1e6ebe846ba84f05a9a8788193a8a",
+  "structured_data": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "mobile_css_static": {
+    "viewport_meta": true,
+    "image_sizes": "(max-width: 760px) calc(100vw - 36px), 724px",
+    "fixed_image_aspect": "16:9",
+    "actual_browser": "blocked: executable missing (Chromium /usr/lib/chromium/chromium not found)",
+    "CLS_measurement": "not executed"
+  },
+  "external_links": "primary source retrieval via web search, not general HTTP link checker"
+}
