@@ -1,0 +1,40 @@
+{
+  "original": {
+    "path": "public/images/shukatsu/will-seal-reform-effective-date-checklist-hero.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1942488,
+    "sha256": "046a719b2ac6787b01cd4b5b19bef5291cc1e6ebe846ba84f05a9a8788193a8a"
+  },
+  "webp": [
+    {
+      "path": "public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-640.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 22330,
+      "sha256": "9ea49c2ffca86c3e0de41429a7409f9daf32dcd8320c86b77affb5fbe7e5d61d"
+    },
+    {
+      "path": "public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-960.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 38888,
+      "sha256": "208d71b350237ce10491e5659dde3807ce0affd38030505999c36cd0c9147759"
+    },
+    {
+      "path": "public/images/shukatsu/will-seal-reform-effective-date-checklist-hero-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 82220,
+      "sha256": "18e1a94a39a16254cb1d58fb9857c451c9529b9f737410cc5e003f1bcb4ce309"
+    },
+    {
+      "path": "public/images/shukatsu/will-seal-reform-effective-date-checklist-ogp.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 52698,
+      "sha256": "aa70404bdee29a468a5d8ac0a44c80b4c57d9b4c0739c1471db19da20ebf2f60"
+    }
+  ],
+  "method": "Pillow ImageOps.fit LANCZOS, WebP quality 86 method 6, centering (0.5,0.48), no stretching"
+}
