@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "checks": "draft, metadata, article/FAQ/breadcrumb, image dimensions, alt, responsive markup, no duplicate preload, input integrity, 5 items and checklist, SEO CSV, sitemap/list exclusion",
+  "images": {
+    "hero-640": {
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes": 27368
+    },
+    "hero-960": {
+      "dimensions": [
+        960,
+        540
+      ],
+      "bytes": 50458
+    },
+    "hero-1600": {
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes": 101514
+    },
+    "ogp": {
+      "dimensions": [
+        1200,
+        630
+      ],
+      "bytes": 73036
+    }
+  },
+  "browser_render": "not run: Chromium binary absent; cloud browser localhost connection refused",
+  "CLS_LCP": "static configuration validated; live metrics and duplicate HTTP requests not measured"
+}

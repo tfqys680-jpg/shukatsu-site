@@ -1440,3 +1440,14 @@
 ### 2026-12-17 遺言押印任意化記事の独立再照合（PR #117）
 
 - 先行PR #116の公開を保持。官報原本PDF・現行民法PDFのリンク、改正後の残存要件、既存関連記事2件からの導線を補強。重複URLを増やさず台帳と検証記録を更新。
+
+## 2026-12-19 定年後の働き方と生活設計（運営者指定・ローカル実装）
+- 作業ブランチ: codex/retirement-work-local-20261219（起点main 0c51744）。以前の別ブランチの未コミット変更を保護。
+- 原稿・manifest・同梱画像の一致を確認し、`drafts/retirement-work-family-checklist/index.html` に未公開下書きを追加。予定正式URL: /column/retirement-work-family-checklist/。noindex・公開/更新日未定。公開一覧・sitemapは変更なし。
+- 画像: public/images/shukatsu/retirement-work-family-checklist-hero-{640,960,1600}.webp と同ogp.webp。SEO管理CSV、レビュー記録を更新。最新集計と既存制度を区別。一次情報2件＋発表PDFを再照合。専門家レビュー未実施。
+- 検証: check-site、check-click-tracking、harness-regression成功。共通ハーネスは未コミット状態のためblocked（意図どおり）。PC/モバイル実描画・CLS/LCPは環境不足で未検証。静的検証・画像目視は実施。
+- コミット・プッシュ・PR・マージ・公開・デプロイなし。運営者確認待ち。詳細: retirement-work-family-checklist/implementation-review.md と source-review.md。
+
+## 2026-12-19 定年後の働き方と生活設計（公開承認反映）
+- 運営者の明示承認により `/column/retirement-work-family-checklist/` を正式公開用に整備。既存原稿・画像保持。公開日/最終実質更新日2026-12-19。noindex解除。トップ新着3件・全記事一覧・親の終活ハブ、sitemap・SEO台帳を同期。
+- 専門家レビュー未実施、注意事項維持。公開結果はPR・CI・GitHub Pagesを別途確認する。
