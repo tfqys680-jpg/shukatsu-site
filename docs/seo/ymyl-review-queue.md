@@ -389,3 +389,16 @@
 - 公開・デプロイ・コミット・プッシュ・PR作成・マージは禁止。詳細: `will-seal-reform-effective-date-checklist/source-review.md` および `implementation-review.md`。
 
 - 2026-12-17 公開承認後、官報発行サイトのPDF表示により政令第377号の原文を直接確認（号外第271号4頁）。会見の該当説明も公式検索本文で照合。公開用記事として形式整備し、公開承認を反映。専門家レビュー未実施の旨を明記し、個別法務・医療・税務判断は扱わない。詳細は当該フォルダの publication-review.md。
+
+
+## 2026-12-19 定年後の働き方と生活設計（未公開）
+
+- 対象: `drafts/retirement-work-family-checklist/index.html`。noindex、sitemap非掲載、公開日・更新日未定。運営者確認待ち。
+- 厚労省公表本文・発表PDF・参考PDFを2026-12-19照合。企業実施率と個人の雇用条件、65歳義務と70歳努力義務、公表日と調査基準日を区別。
+- 法務・労務、医療、税務、年金の個別判断は各窓口へ。専門家レビュー未実施。詳細: `retirement-work-family-checklist/source-review.md`、`implementation-review.md`。
+- 公開・デプロイ・コミット・push・PR作成・マージ禁止。
+
+### 2026-12-19 公開承認反映（定年後の働き方と生活設計）
+
+- 運営者が公開・デプロイ・コミット・プッシュ・PR作成・マージを明示承認。正式URL `/column/retirement-work-family-checklist/`。公開予定日・初回実質更新日2026-12-19、noindex解除。
+- 一次資料確認および個別判断の注意事項は先行記録どおり。専門家レビュー未実施のまま、公開承認を専門家確認済みとは扱わない。実公開はマージ・デプロイ後の確認と区別。
