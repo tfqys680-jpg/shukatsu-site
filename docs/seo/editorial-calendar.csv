@@ -60,3 +60,5 @@
 2026-12-17,新規（運営者指定・2027-01から前倒し）,ペットがいる親の終活｜入院・施設入居・死後に備えるチェックリスト,/column/pet-owner-shukatsu-checklist/,公開（運営者明示承認）,PR #112設計の対象。案A新規URL・資料再照合・専門家レビュー未実施
 2026-12-17,新規（運営者指定）,遺言の押印はいつから任意に？2027年6月施行と今の準備,/column/will-seal-reform-effective-date-checklist/,公開（運営者明示承認）,法務省・衆議院制定法律・官報政令第377号を照合。専門家レビュー未実施
 2026-12-19,新規（運営者指定）,定年後は何歳まで働ける？65歳・70歳の違いと家族で確認する5項目,/column/retirement-work-family-checklist/,公開（2026-12-19・運営者明示承認）,公表日2026-12-18・基準日2026-06-01。原稿・画像照合済み。公開・デプロイ・コミット・プッシュ・PR作成・マージの明示承認あり。
+2026-12-15,新規（運営者指定）,通信機能付き福祉用具を家族で確認するチェックリスト,/column/connected-welfare-equipment-family-checklist/,公開（2026-12-15・運営者承認）,2026-12-21の週次実行で台帳の行を追加（run-log・content-inventoryと同期）。専門家レビュー未実施
+2026-12-21,整備（週次）,被リンクの少ないページの関連記事調整・ハブへの戻りリンク追加,/articles/article03.html;/column/shukatsu-information-registration-checklist/;/column/after-guardianship-role-checklist/;/column/obon-family-planning-talk/ほか,ドラフトPR #112を更新（マージ・公開は未実施）,リンク追加のみで本文・日付は変更なし。対象と理由はinternal-link-map.csv
