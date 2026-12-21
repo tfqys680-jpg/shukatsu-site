@@ -1415,3 +1415,61 @@
 - 阻害要因: 外部ネットワーク不可（www.env.go.jp・laws.e-gov.go.jp・www.moj.go.jp・article08の商品確認先）。Search Consoleデータなし。2027-01の2記事は運営者の案A/B判断待ち
 - PR: ドラフトPRを作成（番号はPR本文・最終報告に記載）
 - 次回予定（2026-12-21）: 年末の需要確認、article08の商品確認（確認できた範囲のみ、推測しない）、被リンクの少ないページの関連記事調整の検討。2027-01の最初の実行で半期YMYL確認と四半期確認の状況整理
+
+## 2026-12-15（Asia/Tokyo）通信機能付き福祉用具のローカル下書き実装
+
+- 基準main `56af77e5cf4b3b5f3b9c6a0953b88ea6e936936e`、ローカルブランチ codex/connected-welfare-equipment-20261215。他の作業コピーは変更せず、既存リポジトリの新しいクリーンなコピーで作業。
+- 指定ZIPの02/04/manifestと画像を照合し、noindex下書き1本・WebP3サイズ/OGPを実装。公開一覧・sitemapは変更せず、台帳とリンクマップに未公開として登録。公式2資料の参照問を照合し、一般情報と編集提案を区別。既存見守り準備記事と検索意図を分離。
+- 専門家レビュー未実施。定期SEO実行ではないためautomation-stateは更新しない。公開・デプロイ・コミット・プッシュ・PR・マージなし。検証・変更一覧と残課題は同名SEOフォルダーのimplementation-review.mdを参照。運営者の確認待ち。
+
+### 2026-12-15（Asia/Tokyo）通信機能付き福祉用具記事の公開承認反映
+
+- 運営者の「公開等をお願いいたします。」に基づき公開関連操作を承認。基準main 56af77e5cf4b3b5f3b9c6a0953b88ea6e936936e のまま、同じローカルブランチで作業。
+- 公式資料再取得・参照事項の照合。正式URLへ移動、noindex解除、公開日・初回更新日2026-12-15、トップ新着（最新3本維持）・全記事・親の終活ハブ・sitemap・SEO台帳を同期。専門家監修未実施・個別判断の注意、指定画像は保持。
+- 下書き状態の検証記録は履歴。公開準備の確認内容は同名SEOフォルダーpublication-review.md。定期実行設定・その他記事の本文は変更しない。
+
+## 2026-12-16（Asia/Tokyo）年金請求審査記事のローカル下書き
+
+- 最新main基準 `f4b6263aadafc352c70e26edcdcd7a54c48c1a72`、ローカル作業ブランチ `codex/pension-claim-review-20261216`。別の既存作業コピー・未コミット変更は保護。
+- 指定ZIPの原稿・manifest・画像一致を確認。noindex下書き1本と指定画像のWebP/OGP、SEO台帳を追加。公開ページ・sitemap・既存CSS/JSは変更なし。年金請求（審査・決定通知・初回振込）に特化し、既存死亡後の年金手続きとは別。12/9給付金記事は対象mainに確認できないためリンクなし。
+- 公式一次資料照合、家族の電話相談範囲を補足。専門家レビュー未実施。公開承認・コミット・プッシュ・PR・マージ・デプロイなし。定期実行ではないためautomation-stateは変更しない。詳細は同名SEOフォルダの implementation-review.md。
+
+### 2026-12-16（Asia/Tokyo）年金請求審査記事の公開承認反映
+
+- 運営者の明示指示により本記事の公開関連操作を承認。基準main f4b6263、作業ブランチ codex/pension-claim-review-20261216。公式5ページを再取得・照合。正式URL `/column/pension-claim-review-family-checklist/`、日付、noindex解除、トップ新着・全記事・ハブ、sitemap、SEO台帳/編集カレンダーを同期。
+- 指定原稿・画像を保持、専門家レビュー未実施。下書き時の操作禁止・検証記録は履歴。定期SEO実行ではないためautomation-stateは変更しない。公開検証は同名SEOフォルダ publication-review.md およびPR/CIで記録。
+
+## 2026-12-17（Asia/Tokyo）ペットの終活記事の公開承認反映
+
+- 運営者が新規URL実装・検証・コミット・プッシュ・PR・マージ・公開を明示承認。2027-01予定の記事を前倒し。PR #112は週次設計のみで、本PRでは記事の独立公開。子どものいない夫婦の終活計画は維持。
+- 新規URL：/column/pet-owner-shukatsu-checklist/。最新mainのkeyword-mapに同一主検索意図のページなし。原稿・生成PNG原本、出典照合、FAQ5問、段階別チェックリスト、記入表、WebP・OGP、公開用日付、sitemap・トップ最新3本/全記事・ハブ・計3関連記事への導線、台帳を同期。既存記事は案内リンク追加のみで日付は変更しない。
+- 専門家レビュー未実施、登録手続きの個別例は指定登録機関へ。GSC実測なし。検証・公開結果はPRで報告。
+
+## 2026-12-17（Asia/Tokyo）遺言押印任意化等の記事ローカル実装
+
+- ブランチ: codex/will-seal-reform-local-20261217、未コミット。最新main #115の変更24ファイルを既存コピーと照合し、別作業コピーで実装。既存変更・公開ページは保持。
+- 指定ZIPの原稿・slug・画像SHAを照合。下書き1本、原本とWebP/OGP、SEO台帳・レビュー記録を追加。新規公開URLはなし、sitemap非掲載。
+- 法務省の施行日説明・現行民法968条・衆議院制定法律附則第1条・第5条を照合。官報原本・会見該当部分未取得につき公開保留。専門家レビュー未実施。
+- site/クリック追跡/回帰チェック成功、共通ハーネスは未コミットのためblocked。ローカルHTTP 16件200。ブラウザ実体欠如でモバイル実描画・CLS実測は未実施。
+- 定期SEOではないためautomation-state変更なし。操作禁止を維持。詳細は `will-seal-reform-effective-date-checklist/implementation-review.md`。
+
+## 2026-12-17（Asia/Tokyo）遺言押印任意化等の記事 公開承認反映
+
+- 運営者から明示承認。官報号外第271号4頁 政令第377号（2026-12-16公布）を官報発行サイトPDF表示で直接閲覧。施行期日と附則の該当条項、法務省の説明を照合。
+- 下書きを正式URLへ移動。公開日時・noindex解除、本文の官報出典、sitemap、トップ3件と全記事、ハブ、既存遺言記事の施行期日の注記、台帳を同期。既存遺言記事は実質更新日を更新。専門家レビュー未実施・一般情報の注意は維持。
+- 初回ローカル確認履歴を保持。定期SEO実行とは別の運営者指定作業。CI/公開結果はPRで確認。
+
+### 2026-12-17 遺言押印任意化記事の独立再照合（PR #117）
+
+- 先行PR #116の公開を保持。官報原本PDF・現行民法PDFのリンク、改正後の残存要件、既存関連記事2件からの導線を補強。重複URLを増やさず台帳と検証記録を更新。
+
+## 2026-12-19 定年後の働き方と生活設計（運営者指定・ローカル実装）
+- 作業ブランチ: codex/retirement-work-local-20261219（起点main 0c51744）。以前の別ブランチの未コミット変更を保護。
+- 原稿・manifest・同梱画像の一致を確認し、`drafts/retirement-work-family-checklist/index.html` に未公開下書きを追加。予定正式URL: /column/retirement-work-family-checklist/。noindex・公開/更新日未定。公開一覧・sitemapは変更なし。
+- 画像: public/images/shukatsu/retirement-work-family-checklist-hero-{640,960,1600}.webp と同ogp.webp。SEO管理CSV、レビュー記録を更新。最新集計と既存制度を区別。一次情報2件＋発表PDFを再照合。専門家レビュー未実施。
+- 検証: check-site、check-click-tracking、harness-regression成功。共通ハーネスは未コミット状態のためblocked（意図どおり）。PC/モバイル実描画・CLS/LCPは環境不足で未検証。静的検証・画像目視は実施。
+- コミット・プッシュ・PR・マージ・公開・デプロイなし。運営者確認待ち。詳細: retirement-work-family-checklist/implementation-review.md と source-review.md。
+
+## 2026-12-19 定年後の働き方と生活設計（公開承認反映）
+- 運営者の明示承認により `/column/retirement-work-family-checklist/` を正式公開用に整備。既存原稿・画像保持。公開日/最終実質更新日2026-12-19。noindex解除。トップ新着3件・全記事一覧・親の終活ハブ、sitemap・SEO台帳を同期。
+- 専門家レビュー未実施、注意事項維持。公開結果はPR・CI・GitHub Pagesを別途確認する。
