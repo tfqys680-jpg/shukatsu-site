@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "http": [
+    {
+      "path": "/column/parent-care-family-conversation/",
+      "status": 200
+    },
+    {
+      "path": "/css/style.css",
+      "status": 200
+    },
+    {
+      "path": "/js/main.js",
+      "status": 200
+    },
+    {
+      "path": "/public/images/shukatsu/parent-care-role-sharing-checklist-hero.png",
+      "status": 200
+    },
+    {
+      "path": "/public/images/shukatsu/parent-care-role-sharing-checklist-hero-640.webp",
+      "status": 200
+    },
+    {
+      "path": "/public/images/shukatsu/parent-care-role-sharing-checklist-hero-1200.webp",
+      "status": 200
+    },
+    {
+      "path": "/public/images/shukatsu/parent-care-role-sharing-checklist-hero-1600.webp",
+      "status": 200
+    },
+    {
+      "path": "/public/images/shukatsu/parent-care-role-sharing-checklist-ogp.webp",
+      "status": 200
+    },
+    {
+      "path": "/parent-shukatsu/siblings/",
+      "status": 200
+    },
+    {
+      "path": "/column/housing-type-nursing-home-registration-checklist/",
+      "status": 200
+    },
+    {
+      "path": "/column/advance-care-planning-family-checklist/",
+      "status": 200
+    },
+    {
+      "path": "/where-to-ask/",
+      "status": 200
+    },
+    {
+      "path": "/articles/article02.html",
+      "status": 200
+    },
+    {
+      "path": "/column/work-care-consultation-preparation/",
+      "status": 200
+    },
+    {
+      "path": "/parent-shukatsu/questions/",
+      "status": 200
+    }
+  ],
+  "images": {
+    "parent-care-role-sharing-checklist-hero.png": {
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2311361,
+      "sha256": "472eeec6d14d50a559c8be5e3e42fa952b9ceeb9aa07efbe6e2c062b91616a89"
+    },
+    "parent-care-role-sharing-checklist-hero-640.webp": {
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes": 26856,
+      "sha256": "3a4bde68582a68e4e47dcc9fa87b6d75ea8bd6df097ecac19abc713e2475abb3"
+    },
+    "parent-care-role-sharing-checklist-hero-1200.webp": {
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes": 79112,
+      "sha256": "8146c4675e3a0365d07be86ea89d0da8a0cef39f7235eccd93bad2f42540ec23"
+    },
+    "parent-care-role-sharing-checklist-hero-1600.webp": {
+      "dimensions": [
+        1600,
+        900
+      ],
+      "bytes": 123948,
+      "sha256": "dc2ae122b190892fdefc1247213e1a5d15f45b37c14a04ea4145fb1cbf1e4af3"
+    },
+    "parent-care-role-sharing-checklist-ogp.webp": {
+      "dimensions": [
+        1200,
+        630
+      ],
+      "bytes": 73270,
+      "sha256": "950586a86547d5612bc1928c0739dcdca651c59dc589b98591a2a3a0bad3b95c"
+    }
+  },
+  "image-missing-HTTP": 404,
+  "browser": "unverified; local Chromium executable absent; cloud browser loopback connection refused",
+  "cls": "not measured",
+  "lcp": "not measured",
+  "date": "previous public dates maintained pending approval",
+  "source": "matched three official sources"
+}

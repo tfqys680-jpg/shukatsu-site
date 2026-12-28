@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-23",
+  "title": "親の介護は家族だけで抱えない｜役割分担を話し合う5項目",
+  "slug": "parent-care-role-sharing-checklist",
+  "article": "02-lp-article.txt",
+  "image": "images/parent-care-role-sharing-checklist-hero.png",
+  "image_dimensions": [
+    1672,
+    941
+  ],
+  "status": "draft-not-implemented",
+  "files": [
+    {
+      "path": "01-news-brief.txt",
+      "bytes": 4772,
+      "sha256": "783a56957e14ce3e2b5c36b4bf2882e2331e62a7bc40678e3724bb2782aa4571"
+    },
+    {
+      "path": "02-lp-article.txt",
+      "bytes": 8218,
+      "sha256": "f9822320508bfb3423cb2ff63986bcc8d418240170003b48958c309f308bdc84"
+    },
+    {
+      "path": "03-claude-code-prompt.txt",
+      "bytes": 4397,
+      "sha256": "d16570bf486e3e61b8ecfb66ce104cb08088380d6d4c1b1759fbfd04c8f8a18f"
+    },
+    {
+      "path": "04-image-and-review.txt",
+      "bytes": 1971,
+      "sha256": "dd94d48ac83f0f37b4e7fa9612665b7b5fad9cb36b1f0ceb80ba61e21a7de68f"
+    },
+    {
+      "path": "images/parent-care-role-sharing-checklist-hero.png",
+      "bytes": 2311361,
+      "sha256": "472eeec6d14d50a559c8be5e3e42fa952b9ceeb9aa07efbe6e2c062b91616a89"
+    }
+  ]
+}
