@@ -1543,3 +1543,26 @@
 - 運営者の公開・マージ指示に基づき `/column/tokyo-cremation-schedule-cost-checklist/` へ移動し、公開用の日付とメタデータ、画像、一覧、関連リンク、sitemapと台帳を同期。article13は関連リンクのみ変更。
 - 都の中間まとめ案PDF本文を照合し、報道に基づく了承と区別して追記。会議録は後日掲載予定。専門家レビュー未実施。
 - 公開用ページでサイト検査（HTML 79件・内部リンク2,759件）とクリック計測検査に合格。Chromiumで320・375・390・768・1360pxの表示、FAQ・チェック欄のキーボード操作、相談先リンクを確認。原稿テキストは公開ツリー外に保管。
+
+## 2026-12-28 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- ブランチ: `claude/seo-weekly-2026-12-14`（既存のドラフトPR #112を更新）。同じ週次タスクの未完了PRのため、`claude/seo-weekly-2026-12-28` と新しいPRは作らなかった。
+- 開始時: 作業ツリーはクリーン。origin/main = 65276fc（PR #122まで）。open PRは #112 のみで、mainと競合していた。
+- 最新mainの統合: automation-state.json・editorial-calendar.csv・internal-link-map.csv・run-log.md のコンフリクトを両方の記録を残して解消。
+- 判定: 新規記事・大幅更新は今回なし。
+  - 新規記事: 2026-12-22・12-25に運営者指定の新規記事が2本公開済み。次の予定は2027-01「子どものいない夫婦の終活」で、運営者の案A/B判断と民法の原文照合（e-Gov接続不可）が未了。
+  - 大幅更新: 直近は2026-12-23の親の介護記事（PR #121）で、14日未満。automation-stateのlast_major_updateが2026-12-11のままだったため同期した。
+  - article08 2027年版: 保留を継続。公式サイトへ接続できず、検索でもコクヨLES-E101の公式価格・販売状況を確認できなかった（試行は1商品のみ）。
+- 処理したタスク:
+  - 開催日を過ぎた催しの記述を修正: `/column/family-home-future-plan-checklist/`（掛川市 2026-11-18）、`/column/shukatsu-free-consultation-preparation/`（福津市 2026-11-22）。現在も参加できると読める表現を過去形にし、開催後の内容は未確認と明記。各1段落の修正のため更新日・sitemap lastmodは変更なし。
+  - 被リンクがトップと親の終活ハブだけだった8記事へ、関係する記事の関連記事欄からリンクを追加。
+  - columnの10記事から親の終活ハブへの戻りリンクを追加。対象はinternal-link-map.csvの末尾9行。
+- 変更URL: 上記2記事のほか、/articles/article16.html、/parent-shukatsu/living-alone/、/column/配下の adult-guardianship-municipal-support-guide・advance-care-planning-family-checklist・care-facility-food-housing-cost-application-checklist・dementia-research-news-family-checklist・fraud-recovery-contract-checklist・home-end-of-life-care-checklist・mimoto-hosho-keiyaku-checklist・nursing-home-transfer-contract-checklist・older-parent-winter-bath-checklist・parent-care-family-conversation・parents-home-old-appliance-safety-checklist・pension-claim-review-family-checklist・pension-site-incident-family-checklist・will-seal-reform-effective-date-checklist・work-care-consultation-preparation
+- 作成ファイル: なし
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 79・内部リンク2791）。`node tools/check-click-tracking.js` PASSED（公開HTML 75・アフィリエイト38・CTA13・商品12）。補助監査: sitemap 73URLの実ファイルとcanonical自己参照、noindex・drafts混入、title・description重複、H1、画像alt属性、PDF・DOCXのローカルリンク、robots.txt、孤立ページに異常なし。表示確認と共通ハーネスの結果はPR #112本文に記載。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。
+- Search Console: docs/seo/sc-data/ なし。データ不足のため分析は未実施。
+- 季節需要（6〜10週間後＝2027-02-08〜03-08）: 春のお彼岸（3月中旬〜）の準備期間。article14の更新は編集カレンダーどおり2027-02上旬。
+- YMYL: 制度・期限・金額の記述は変更なし。新たな一次情報の照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
+- 阻害要因: 外部ネットワーク不可（laws.e-gov.go.jp、法務省、国税庁、裁判所、掛川市、コクヨ、Amazon）。Search Consoleデータなし。
+- PR: ドラフトPR #112を更新（マージ・公開は未実施）
+- 次回予定（2027-01-04）: 月次確認、四半期のarticle08商品確認、半期YMYL事実確認。いずれも外部サイトの確認が必要。子どものいない夫婦の終活は、運営者の判断がなければ設計書のとおり案Aでnoindex下書きを検討。大幅更新枠は2027-01-06以降（2027-01-11の実行）。
