@@ -25,7 +25,7 @@
 /,/articles/article17.html,トップ→記事,全記事一覧
 /parent-shukatsu/,/articles/article17.html,ハブ→記事,状況別（親が亡くなった直後）+記事一覧
 /articles/article17.html,/articles/article15.html;/articles/article11.html;/articles/article02.html,記事→記事/柱,相続手続き・チェックリスト・書き方
-/articles/article15.html,/articles/article17.html,記事→記事,関連記事（相互リンク）
+/articles/article15.html,/articles/article17.html,記事→記事,年金の届出と給付請求の説明・関連記事（相互リンク）
 既存記事間リンク,（article01〜17相互）,既存,2026-07-20時点で整備済み
 既存記事間リンク,（article01〜17含め2026-07-21時点で整備済み）,既存,2026-07-21時点で整備済み
 （削除済み）,/ihin-kaitori/,-,Pollet LPは2026-08頃のカラー刷新作業時にサイトから削除済み（該当リンク行はすべて削除。詳細はrun-log.md 2026-08-17参照）
@@ -118,9 +118,9 @@
 /column/handwritten-will-storage-preparation/,/column/will-for-ordinary-families/;/articles/article07.html;/articles/article10.html;/articles/article01.html;/articles/article15.html;/where-to-ask/,記事→記事,本文の深掘りリンク・関連記事欄・CTA(where-to-ask)
 /,/column/handwritten-will-storage-preparation/,トップ→記事,新着記事・全記事一覧（2026-11-02公開）
 /column/will-for-ordinary-families/,/column/handwritten-will-storage-preparation/,記事→記事,関連記事（保管制度を使う前の準備・内容相談との区別）
-/column/bereavement-procedures-family-checklist/,/articles/article15.html;/articles/article17.html;/articles/article02.html;/articles/article06.html;/articles/article18.html;/column/inheritance-online-service-data-backup/;/where-to-ask/,記事→記事,本文の深掘りリンク・関連記事欄・CTA(where-to-ask)
+/column/bereavement-procedures-family-checklist/,/articles/article15.html#sec1;/articles/article15.html#sec3;/articles/article15.html;/articles/article17.html;/articles/article02.html;/articles/article06.html;/articles/article18.html;/column/inheritance-online-service-data-backup/;/where-to-ask/,記事→記事,本文の深掘りリンク・関連記事欄・CTA(where-to-ask)
 /,/column/bereavement-procedures-family-checklist/,トップ→記事,新着記事・全記事一覧（2026-11-05公開）
-/articles/article15.html,/column/bereavement-procedures-family-checklist/,記事→記事,関連記事（おくやみ窓口と家族の分担メモ）
+/articles/article15.html,/column/bereavement-procedures-family-checklist/,記事→記事,期限一覧直後の案内・関連記事（おくやみ窓口と家族の分担チェックリスト）
 /articles/article17.html,/column/bereavement-procedures-family-checklist/,記事→記事,関連記事（年金の死亡届と請求の区別・家族の分担メモ）
 /column/senior-housing-registration-operation-checklist/,/column/housing-type-nursing-home-registration-checklist/;/parent-shukatsu/living-alone/;/column/family-home-future-plan-checklist/;/column/home-end-of-life-care-checklist/;/cost/;/where-to-ask/,記事→記事,本文の深掘りリンク・関連記事欄・CTA(where-to-ask)
 /,/column/senior-housing-registration-operation-checklist/,トップ→記事,新着記事・全記事一覧（2026-11-05公開）

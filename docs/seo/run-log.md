@@ -1,5 +1,22 @@
 # 実行ログ（run-log）
 
+## 2026-12-28 死亡後の手続き2記事・SEO/AEOの承認待ちローカル修正
+
+- 最新main `65276fc76cdb57a02861d5391e4e5b315c4a70bf` を独立cloneで取得。開始時clean、ローカルブランチ `codex/seo-death-procedures-local-20261228`。指定2記事のBlob一致。未完了PR #112（head `e2fb3c1e9b96b8b6865da8b4ff03facc1388e0d7`）は対象HTMLとの重複なし、共有台帳の差分も非重複。他作業の既存差分は変更していない。
+- `articles/article15.html` は期限別の総合ガイド、`column/bereavement-procedures-family-checklist/index.html` は最初の確認・窓口・分担に役割を整理。title/H1/description、冒頭、本文、目次、相互リンク、Article・BreadcrumbList・既存FAQPageを整合。2026-12-14〜20の4/3表示・各0クリックという少数データから、効果・競合は判定しない。
+- 公式資料の本文と検索結果を再照合。法務省2主資料は直接取得HTTP 403、公式検索結果と他の公的情報で照合し注意を記録。京都市の別発表と死亡届案内を直接確認、国税庁令和8年分申告案内はHTTPS 200。詳細はsource-policy。法務・税務等の専門家レビューは未実施。
+- 既存公開URL・公開日・index状態を維持。2026-12-28は実質編集日としてdateModified・sitemapの既存2行・台帳へローカル候補値を反映。実際の公開時に再確認。automation-state・編集カレンダー・他記事HTML・共通CSS/JS・画像・PDFは変更なし。
+- check-site（79 HTML・2,768内部リンク、変更前2,759）、check-click-tracking（75公開HTML・38 affiliate・13 CTA・12 products）、ハーネス回帰4件、メタデータ/FAQ/目次/既存部品/sitemap 73 URL整合、git diff --check成功。ハーネス個別3チェックpassed、未コミットなので総合blocked（release_ready=false）。build/lint/型チェックは設定なし。
+- localhostのChromiumで320/375/390/1360px×2ページの描画・ナビ/目次/ページ先頭/相互リンク、BのFAQと表の横スクロールを検証。画像・ページ横幅異常、ローカルHTTP/JSエラーなし。外部通信を遮断。スマホ実機・本番GA配信・検索表示・SNS OGPは未確認。
+- 公開・デプロイ・コミット・プッシュ・PR作成/更新・マージ・Search Console変更は未実施。承認待ちで停止。トップ・親の終活ハブの旧タイトルの導線は候補として報告のみ。
+
+### 2026-12-28 公開承認反映・PR前の再検証
+
+- 運営者による「法務省の公式資料の再確認とスマートフォンでの最終表示確認を行い、問題がなければコミット、プッシュ、PR作成、マージ、本番公開」の明示承認。対象2記事のみ、ブランチ＋PR・CIを経て公開する。
+- 法務省HTML直接取得は再度403。法務省掲載PDF本文3点、e-Gov戸籍法・不動産登記法のAPI原文（HTTP 200）、公式検索結果と京都市本文で再照合。相続人申告登記の注意とPDFリンクを補足。専門家レビューは未実施、既存注意事項維持。更新日2026-12-28を最終確認。
+- 最終ローカル実描画で320px幅の目次移動先が固定ヘッダーに隠れる既存問題を発見。対象2記事だけに374px以下のscroll-padding-top補正を追加し、320/375/390/1360px×2記事で再検証、8/8合格。見出しが隠れないことを追加検査。共通CSS/JS・他記事は無変更。スマホ実機ではなくビューポート検証、GA4外部送信は遮断。
+- check-site（79 HTML、2768内部リンク）・check-click-tracking・構造化データ/OGP/既存機能・diff check合格。開始時点の最新mainとPR #112に対象記事の競合なし。コミット後の共通ハーネス・PR CIと公開確認は別途実行する。
+
 ## 2026-12-11 親の足の傷と受診相談の準備・未公開ローカル実装
 
 - 最新main `7dc2a0ac0485a6ed739e3dc2cb8fb9d1db7652af` を新規cloneで取得し、開始時clean。ローカルブランチ `claude/draft-parent-foot-health-consultation-20261211`。同目的のリモートブランチなし（未完了PR一覧はAPI未接続で未取得）。
