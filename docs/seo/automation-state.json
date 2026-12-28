@@ -1,8 +1,8 @@
 {
   "timezone": "Asia/Tokyo",
-  "last_run": "2026-12-25 JST（火葬日程・費用記事の公開用実装）",
+  "last_run": "2026-12-28 09:08 JST 週次定期実行（既存のドラフトPR #112のブランチ claude/seo-weekly-2026-12-14 を更新。最新main 65276fcを統合、サイト検査全通過、開催日を過ぎた催しの記述2件を修正、関連リンク調整。新規記事・大幅更新なし）",
   "last_new_article": "2026-12-25 /column/tokyo-cremation-schedule-cost-checklist/（運営者公開承認）",
-  "last_major_update": "2026-12-11 article11 年末年始の見直し節・FAQ2件・会話例を追加（2026-11-30作成の週次PR #105を2026-12-11にマージ・公開。前回: 2026-11-10 article06・article11と帰省FAQを統合）",
+  "last_major_update": "2026-12-23 /column/parent-care-family-conversation/ 役割分担5項目・最新意識調査を統合（運営者指示・PR #121。2026-12-28の週次実行で編集カレンダーと同期。前回: 2026-12-21 article06 家族共有5項目を統合・PR #119、2026-12-11 article11 年末年始の見直し節・PR #105）",
   "last_monthly_review": "2026-12-07 機械監査（title/description重複なし・canonical/noindex/sitemap/drafts混入/H1/画像alt/PDF・DOCXリンク異常なし・孤立ページなし・主キーワード重複なし）。ハブ掲載記事のうち戻りリンク欠落2件を修正。Search Console分析・前月比較はdocs/seo/sc-data/がなくデータ不足のため未実施",
   "last_quarterly_product_review": "2026-07-07 article08 実在10商品へ差し替え（次回: 2026-10）",
   "last_semiannual_ymyl_review": "2026-07-20（相続/税務/遺言/専門職業務範囲/デジタルサービス/医療の該当箇所を確認。詳細は docs/seo/ymyl-review-queue.md「半期事実確認の実施記録」参照。次回: 2027-01）",
@@ -59,7 +59,10 @@
     "2026-12-01 認知症研究ニュース記事の公開承認反映：正式URL・実公開日・SEO・sitemap・導線・台帳同期。",
     "2026-12-04 公営墓地申込み記事を正式URLへ移動し公開準備。日付・sitemap・台帳・トップ/ハブ/墓関連記事の導線を同期。地域条件・専門家未監修の注意事項を維持。ユーザーが公開・コミット・プッシュ・PR・マージを明示承認。",
     "2026-12-07 週次＋月次: 最新main（e8d08e8）をPR #105ブランチへ統合しコンフリクト解消。check-site全通過（HTML 69・内部リンク2358）・click-tracking通過。補助監査で重複title/description・孤立ページ・主キーワード重複なし。/column/care-insurance-premium-notice-checklist/ と /column/public-cemetery-application-checklist/ に親の終活ハブへの戻りリンクを追加（日付変更なし）",
-    "2026-12-11 運営者指示: PR #105の競合（automation-state.json・internal-link-map.csv・run-log.md）を両方の記録を残して解消し、最新main 84764c0（PR #108/#109）を統合。article11の最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期（本文の変更なし）。check-site・click-tracking・共通ハーネスで検証後にマージ。article11追加部分の専門家レビューは任意・未実施"
+    "2026-12-11 運営者指示: PR #105の競合（automation-state.json・internal-link-map.csv・run-log.md）を両方の記録を残して解消し、最新main 84764c0（PR #108/#109）を統合。article11の最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapをマージ日2026-12-11へ同期（本文の変更なし）。check-site・click-tracking・共通ハーネスで検証後にマージ。article11追加部分の専門家レビューは任意・未実施",
+    "2026-12-14 週次: check-site全通過（HTML 72・内部リンク2472）・click-tracking通過・補助監査（sitemap 66URLのcanonical自己参照一致・意図しないnoindex/drafts混入なし・title/description重複なし・画像alt欠落なし・PDF/DOCXローカルリンク切れなし・robots.txt問題なし）。2027-01「ペットがいる人の終活」の記事設計書を作成（docs/seo/pet-owner-shukatsu-article-plan.md。本文は一次情報未照合のため未作成）。編集カレンダーへPR #110/#111の行を追加",
+    "2026-12-21 週次: 最新main（0ba48f0）をPR #112ブランチへ統合しコンフリクト（automation-state.json・editorial-calendar.csv・run-log.md）を両方の記録を残して解消。check-site全通過（HTML 77・内部リンク2694）・click-tracking通過・補助監査異常なし。関連記事リンクを11ページへ追加（article03・終活情報登録・成年後見人の役割・お盆の話し方への導線、新着4記事から親の終活ハブへの戻りリンク。本文・日付変更なし）。ペット記事設計書へ2026-12-17公開済みの状態を追記。ドラフトPR更新まで（マージ・公開は未実施）",
+    "2026-12-28 週次: 最新main（65276fc）をPR #112ブランチへ統合しコンフリクト4ファイルを両方の記録を残して解消。開催日を過ぎた催しの記述を2記事で修正（family-home-future-plan-checklistの掛川市セミナー、shukatsu-free-consultation-preparationの福津市相談会）。被リンクがトップと親の終活ハブだけだった8記事への関連リンクと、columnの10記事から親の終活ハブへの戻りリンクを追加。check-site全通過（HTML 79・内部リンク2791）・click-tracking通過・補助監査異常なし。ドラフトPR更新まで（マージ・公開は未実施）"
   ],
   "pending_review_tasks": [
     "/column/pet-owner-shukatsu-checklist/ 法務・獣医療の専門家レビュー未実施。登録所有者死亡時の個別手続きは指定登録機関へ。",
@@ -75,7 +78,7 @@
     "/parent-shukatsu/jikka-katazuke/（PR #48）: 専門家レビューは未実施・将来推奨。2026-10-19に一次情報の原文照合・本文出典追加と運営者の公開承認を記録。診断・契約・処分権限の判断は行わない。",
     "/column/housing-type-nursing-home-registration-checklist/（PR #51）: 契約・前払金・退去条件・医療的ケアに触れる箇所の弁護士・介護実務者レビューは未実施・将来推奨。厚労省資料は2026-10-22に検索経由で確認（直接取得はこの環境でブロック）。政令・省令の公布時に施行日・対象範囲を再確認する。",
     "/column/advance-care-planning-family-checklist/（人生会議・ACP）: 医療職レビューは運営者報告により完了（2026-10-22、記録はリポジトリ外）。法律部分の司法書士/弁護士レビューは将来推奨・未実施。がん情報サービス原文の手術同意書への署名記述は2026-10-23に照合済み。旧Codex指摘の事実認定の一部を訂正し再確認待ちを解消（acp-draft-review.md）。本文は変更不要と判断。",
-    "/column/family-home-future-plan-checklist/（住まいの終活・実家を空き家にしない5項目）: 2026-10-26公開（運営者の明示承認）。名義・共有・処分権限・相続登記の期限と経過措置（2027-03-31）の司法書士レビュー、税務記述を追加する場合の税理士確認は未実施・将来推奨。掛川市セミナー（2026-11-18）開催後に本文の時制を見直す。",
+    "/column/family-home-future-plan-checklist/（住まいの終活・実家を空き家にしない5項目）: 2026-10-26公開（運営者の明示承認）。名義・共有・処分権限・相続登記の期限と経過措置（2027-03-31）の司法書士レビュー、税務記述を追加する場合の税理士確認は未実施・将来推奨。掛川市セミナー（2026-11-18）の時制は2026-12-28にPR #112で修正（開催後の内容は未確認）。",
     "/column/care-facility-food-housing-cost-application-checklist/: 制度・個別適用・申請先・添付省略・適用開始/更新/提示・代理同意・所得定義の専門家レビューは未実施。出典2件（厚労省Vol.1550 PDF・新宿区ページ）と公開記事全体の原文照合は2026-10-28実施済み（source-policy.md参照）。専門家レビュー完了とは扱わない。",
     "/column/seafood-telephone-sales-family-checklist/（海産物の電話勧誘・送り付けの確認メモ）: 2026-10-30公開（運営者の明示指示）。一次資料4件は同日原文確認済み。法務（契約成立・電話勧誘販売の該当性・クーリング・オフ条件・送り付けと誤配の区別・返金請求）の専門家レビューは未実施。10/28報告書PDFは未確認。",
     "/column/inheritance-online-service-data-backup/（相続のオンラインサービス終了時の資料保管と引き継ぎ）: 2026-11-01公開（運営者の明示指示）。出典3件（PR TIMES 2026-08-31発表・公式サイト告知・国税庁No.4205）は2026-10-31原文確認済み。税務（申告要否・期限・特例・受付/納付記録の確認方法）と法務（告知・規約の最新状況、個人情報の共有、代理操作・死後のアクセス権限）の専門家レビューは未実施。",
@@ -94,6 +97,8 @@
     "2026-10期 エンディングノート比較(article08)四半期確認: 価格・販売状況の一次確認が必要。12月前半の2027年版更新と合わせて実施",
     "おひとりさま記事のSearch Console分析: docs/seo/sc-data/なし。記事自体は2026-11-17公開済み。専門家レビュー未実施だけを理由とする公開不可の旧記録は2026-11-16改定ルールに従い解消。",
     "2026-11-30 年末年始の行政窓口休業期間の一次情報照合: e-Gov法令検索（laws.e-gov.go.jp）が実行環境のネットワーク許可外で到達不可。本文は具体日付を掲載せず対応",
-    "2026-12-07 article08 2027年版の価格・販売状況確認: 実行環境から出版社・メーカー・Amazon・楽天へ接続不可（外部ネットワーク許可外）。運営者による公式ページ確認、または接続可能な環境が必要"
+    "2026-12-07 article08 2027年版の価格・販売状況確認: 実行環境から出版社・メーカー・Amazon・楽天へ接続不可（外部ネットワーク許可外）。運営者による公式ページ確認、または接続可能な環境が必要",
+    "2026-12-21 article08 2027年版・2026-10期四半期確認: 引き続き出版社・メーカー・Amazon・楽天へ接続不可（実行環境のネットワーク許可外）。本文・年号は変更していない",
+    "2026-12-28 article08 2027年版・2026-10期四半期確認: 引き続きメーカー公式・Amazon等へ接続不可。検索結果でもコクヨLES-E101の公式の販売状況・希望小売価格を確認できず（1商品のみ試行）。本文・年号は変更していない"
   ]
 }

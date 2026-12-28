@@ -1411,6 +1411,28 @@
 - 正式URL `/column/parent-contract-contact-support-checklist/` へ移動、noindex解除、公開日/更新日2026-12-12、公開導線・sitemap・台帳を同期。本文と指定画像を保持。
 - 先行する下書き段階の禁止・日付未定記録は履歴。公開操作と検証結果の最新記録：`parent-contract-contact-support-checklist/publication-review.md`。
 
+## 2026-12-14 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- 実行日時: 2026-12-14 09:08 JST（定期実行）
+- ブランチ: claude/seo-weekly-2026-12-14（main 56af77e 起点）
+- 開始時: 作業ツリーはクリーン。open PRなし（PR #105は2026-12-11にマージ済み）。同名ブランチなし。重複タスクなし
+- 判定: 新規記事・大幅更新は今回なし。理由は次のとおり
+  - 新規記事: 2026-12-11・12-12に運営者指定の新規記事、12-13に既存記事への追記が公開済み。編集カレンダーで次に期限が来る2027-01の2記事のうち「ペットがいる人の終活」は未着手だったが、制度に関わる一次情報（環境省・e-Gov法令検索・法務省）が実行環境から接続不可で原文照合できないため、本文は作らず記事設計と確認事項を作成した
+  - 大幅更新: 前回はarticle11（2026-12-11公開、2026-11-30作成）で14日未満。2026-12前半のarticle08 2027年版は、引き続き10商品の販売状況・価格を一次確認できないため保留（年号だけの変更はしない）
+- 処理したタスク:
+  - docs/seo/pet-owner-shukatsu-article-plan.md を新規作成（検索意図の仮説、keyword-mapと既存5ページの言及箇所によるカニバリゼーション確認、構成案、一次情報の確認事項、運営者判断が必要な点）
+  - editorial-calendar.csv: 2027-01行のペット記事の状態を更新。PR #110（2026-12-12公開）とPR #111（2026-12-13既存記事追記）の行が欠けていたため、git履歴・content-inventoryに合わせて追加
+- 変更URL: なし（公開ページの変更なし）
+- 作成・変更ファイル: docs/seo/pet-owner-shukatsu-article-plan.md（新規）、docs/seo/editorial-calendar.csv、docs/seo/automation-state.json、docs/seo/run-log.md
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 72・内部リンク2472）。`node tools/check-click-tracking.js` PASSED（公開HTML 68・アフィリエイト38・CTA13・商品12）。補助監査: sitemap 66URLのcanonicalがすべて自己参照、sitemap内のnoindexなし、drafts混入なし、インデックス対象なのにsitemap未掲載のページなし、title・meta descriptionの重複なし、画像alt欠落なし、PDF・DOCXのローカルリンク切れなし、robots.txtはAllow: /とSitemap指定のみ。孤立ページなし（被リンク最少は各1件: obon-family-planning-talk、shukatsu-information-registration-checklist、after-guardianship-role-checklist、article03。関連記事調整の候補）。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。公開ページ・CSSの変更がないためモバイル・印刷表示の再確認は不要と判断。共通ハーネスはコミット後に実行（結果はPR本文）
+- Search Console: docs/seo/sc-data/ なし。効果測定・CTR・11〜30位クエリ分析は数値を推測せず未実施
+- 季節需要（6〜10週間後＝2027-01-25〜02-22）: 該当する主要な季節イベントなし。春のお彼岸に向けたarticle14の更新は編集カレンダーどおり2027-02上旬に実施予定
+- 定期頻度: 月次レビューは12月分を2026-12-07に実施済み。四半期article08確認は未実施のまま（外部接続不可）。半期YMYL確認は2027-01の最初の実行で実施予定
+- YMYL: 公開ページの本文追加・変更なし。新たな出典照合なし。ペット記事の設計書には未照合の制度事項を「確認事項」として列挙し、本文化していない。専門家レビューは任意・未実施のまま、監修済み表示なし
+- 阻害要因: 外部ネットワーク不可（www.env.go.jp・laws.e-gov.go.jp・www.moj.go.jp・article08の商品確認先）。Search Consoleデータなし。2027-01の2記事は運営者の案A/B判断待ち
+- PR: ドラフトPRを作成（番号はPR本文・最終報告に記載）
+- 次回予定（2026-12-21）: 年末の需要確認、article08の商品確認（確認できた範囲のみ、推測しない）、被リンクの少ないページの関連記事調整の検討。2027-01の最初の実行で半期YMYL確認と四半期確認の状況整理
+
 ## 2026-12-15（Asia/Tokyo）通信機能付き福祉用具のローカル下書き実装
 
 - 基準main `56af77e5cf4b3b5f3b9c6a0953b88ea6e936936e`、ローカルブランチ codex/connected-welfare-equipment-20261215。他の作業コピーは変更せず、既存リポジトリの新しいクリーンなコピーで作業。
@@ -1469,6 +1491,33 @@
 - 運営者の明示承認により `/column/retirement-work-family-checklist/` を正式公開用に整備。既存原稿・画像保持。公開日/最終実質更新日2026-12-19。noindex解除。トップ新着3件・全記事一覧・親の終活ハブ、sitemap・SEO台帳を同期。
 - 専門家レビュー未実施、注意事項維持。公開結果はPR・CI・GitHub Pagesを別途確認する。
 
+## 2026-12-21 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- 実行日時: 2026-12-21 09:08 JST（定期実行）
+- ブランチ: `claude/seo-weekly-2026-12-14`（既存のドラフトPR #112を更新）。PR #112は同じ週次タスクの未完了PRで、その「次回予定」が今回の作業そのもののため、`claude/seo-weekly-2026-12-21` と新しいPRは作らなかった（2026-12-07の前例と同じ扱い）。
+- 開始時: 作業ツリーはクリーン。origin/main = 0ba48f0（PR #118まで）。open PRは #112 のみ。
+- 最新mainの統合: PR #112（head 21eb07f）へ main 0ba48f0 をマージ。automation-state.json・editorial-calendar.csv・run-log.md のコンフリクトは両方の記録を残して解消（last_new_article・2027-01行はmain側、2026-12-12/12-13の台帳行はPR側を保持）。
+- PR #112の設計書の扱い: ペット記事は2026-12-17に運営者承認で公開済みのため、`docs/seo/pet-owner-shukatsu-article-plan.md` に公開済みの状態を追記し履歴として残した。automation-stateの「案A/B判断待ち」「一次情報照合不可」の2件は解消済みとして削除。
+- 判定: 新規記事・大幅更新は今回なし。
+  - 新規記事: 2026-12-15〜12-19に運営者指定の新規記事が5本公開済み。2027-01「子どものいない夫婦の終活」は運営者の案A/B判断と民法の原文照合（e-Gov接続不可）が未了のため本文を作らない。
+  - 大幅更新: 前回（article11、2026-12-11公開）から10日で14日未満。article08 2027年版は今回も出版社・メーカー・Amazon・楽天へ接続できず（プロキシで拒否）、10商品の販売状況・価格を確認できないため保留。年号だけの変更はしていない。
+  - article12の年末向け導入文（カレンダー2026-10後半行の再確認事項）: 追加しない。8週間計画の節に年末など期限がある場合の案内が既にあり、年末まで約10日の時点で導入文だけを足しても実質的な追加にならないため。
+- 処理したタスク（内部リンク。本文・日付・sitemap lastmodは変更なし）:
+  - 被リンクがトップのみだった2ページへの導線: article01・article02 → article03、end-of-life-local-support-consultation-checklist・ohitorisama-shukatsu-checklist → shukatsu-information-registration-checklist
+  - adult-guardianship-municipal-support-guide・guardianship-fee-assistance-checklist → after-guardianship-role-checklist、article05 → obon-family-planning-talk
+  - 親の終活ハブに掲載されているのに戻りリンクがなかった新着4記事（connected-welfare-equipment・parent-contract-contact-support・pension-claim-review・retirement-work）の関連記事欄へハブへのリンクを追加
+  - editorial-calendar.csv: 欠けていた2026-12-15公開記事の行と今回の行を追加。internal-link-map.csv: 上記5行を追加
+- 変更URL: /articles/article01.html、/articles/article02.html、/articles/article05.html、/column/end-of-life-local-support-consultation-checklist/、/column/ohitorisama-shukatsu-checklist/、/column/adult-guardianship-municipal-support-guide/、/column/guardianship-fee-assistance-checklist/、/column/connected-welfare-equipment-family-checklist/、/column/parent-contract-contact-support-checklist/、/column/pension-claim-review-family-checklist/、/column/retirement-work-family-checklist/（いずれも関連リンク1件の追加）
+- 作成ファイル: なし
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 77・内部リンク2694）。`node tools/check-click-tracking.js` PASSED（公開HTML 73・アフィリエイト38・CTA13・商品12）。補助監査: sitemap 71URLの実ファイルあり・canonical自己参照一致、sitemap内のnoindexなし、drafts混入なし、インデックス対象でsitemap未掲載のページなし、title・meta description重複なし、H1は各1、画像alt欠落なし、PDF・DOCXのローカルリンク切れなし、robots.txtはAllow: /とSitemap指定のみ、孤立ページなし（被リンク元が1ページだけのページは解消）。Playwright（ローカルHTTP）で変更ページのうち5ページを320/375/390pxで確認し、横スクロールなし・JSエラーなし。共通ハーネスは最終コミットに対して実行し、結果（対象SHA）はPR #112本文に記載。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。
+- Search Console: docs/seo/sc-data/ なし。効果測定・CTR・11〜30位クエリ分析は数値を推測せず未実施。
+- 季節需要（6〜10週間後＝2027-02-01〜03-01）: 該当する主要な季節イベントなし。春のお彼岸（3月中旬〜）に向けたarticle14の更新は編集カレンダーどおり2027-02上旬。
+- 定期頻度: 月次は2026-12-07に実施済み。四半期article08確認は未実施のまま（外部接続不可）。半期YMYL確認は2027-01の最初の実行で実施予定。
+- YMYL: 本文の追加・変更なし（リンクのみ）。新たな出典照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
+- 阻害要因: 外部ネットワーク不可（article08の商品確認先、www.env.go.jp、laws.e-gov.go.jp）。Search Consoleデータなし。子どものいない夫婦の終活は運営者の案A/B判断待ち。
+- PR: ドラフトPR #112を更新（マージ・公開は未実施）
+- 次回予定（2026-12-28）: PR #112のマージ状況確認。隔週の大幅更新枠が再開（12-25以降）するが、article08は商品確認ができるまで保留のため、優先順位に沿って別の既存記事を検討。2027-01の最初の実行（2027-01-04）で月次・四半期・半期YMYL確認。
+
 ## 2026-12-21 既存デジタル終活記事の更新
 
 - 原稿 digital-estate-family-sharing-checklist は既存 article06 へ統合。恒久URL、既存title/H1、初回公開日を維持。検索意図に合わせた家族共有5項目・最新民間調査・秘密情報の区別・FAQ2件を追加。指定画像WebP・OGPを使用。町田市学習会満員の案内を訂正。日付は実質更新予定日。新規URLなし。
@@ -1511,3 +1560,26 @@
 - 運営者の公開・マージ指示に基づき `/column/tokyo-cremation-schedule-cost-checklist/` へ移動し、公開用の日付とメタデータ、画像、一覧、関連リンク、sitemapと台帳を同期。article13は関連リンクのみ変更。
 - 都の中間まとめ案PDF本文を照合し、報道に基づく了承と区別して追記。会議録は後日掲載予定。専門家レビュー未実施。
 - 公開用ページでサイト検査（HTML 79件・内部リンク2,759件）とクリック計測検査に合格。Chromiumで320・375・390・768・1360pxの表示、FAQ・チェック欄のキーボード操作、相談先リンクを確認。原稿テキストは公開ツリー外に保管。
+
+## 2026-12-28 週次SEO定期実行（Asia/Tokyo 09:08）
+
+- ブランチ: `claude/seo-weekly-2026-12-14`（既存のドラフトPR #112を更新）。同じ週次タスクの未完了PRのため、`claude/seo-weekly-2026-12-28` と新しいPRは作らなかった。
+- 開始時: 作業ツリーはクリーン。origin/main = 65276fc（PR #122まで）。open PRは #112 のみで、mainと競合していた。
+- 最新mainの統合: automation-state.json・editorial-calendar.csv・internal-link-map.csv・run-log.md のコンフリクトを両方の記録を残して解消。
+- 判定: 新規記事・大幅更新は今回なし。
+  - 新規記事: 2026-12-22・12-25に運営者指定の新規記事が2本公開済み。次の予定は2027-01「子どものいない夫婦の終活」で、運営者の案A/B判断と民法の原文照合（e-Gov接続不可）が未了。
+  - 大幅更新: 直近は2026-12-23の親の介護記事（PR #121）で、14日未満。automation-stateのlast_major_updateが2026-12-11のままだったため同期した。
+  - article08 2027年版: 保留を継続。公式サイトへ接続できず、検索でもコクヨLES-E101の公式価格・販売状況を確認できなかった（試行は1商品のみ）。
+- 処理したタスク:
+  - 開催日を過ぎた催しの記述を修正: `/column/family-home-future-plan-checklist/`（掛川市 2026-11-18）、`/column/shukatsu-free-consultation-preparation/`（福津市 2026-11-22）。現在も参加できると読める表現を過去形にし、開催後の内容は未確認と明記。各1段落の修正のため更新日・sitemap lastmodは変更なし。
+  - 被リンクがトップと親の終活ハブだけだった8記事へ、関係する記事の関連記事欄からリンクを追加。
+  - columnの10記事から親の終活ハブへの戻りリンクを追加。対象はinternal-link-map.csvの末尾9行。
+- 変更URL: 上記2記事のほか、/articles/article16.html、/parent-shukatsu/living-alone/、/column/配下の adult-guardianship-municipal-support-guide・advance-care-planning-family-checklist・care-facility-food-housing-cost-application-checklist・dementia-research-news-family-checklist・fraud-recovery-contract-checklist・home-end-of-life-care-checklist・mimoto-hosho-keiyaku-checklist・nursing-home-transfer-contract-checklist・older-parent-winter-bath-checklist・parent-care-family-conversation・parents-home-old-appliance-safety-checklist・pension-claim-review-family-checklist・pension-site-incident-family-checklist・will-seal-reform-effective-date-checklist・work-care-consultation-preparation
+- 作成ファイル: なし
+- テスト結果: `node tools/check-site.js` ALL CHECKS PASSED（HTML 79・内部リンク2791）。`node tools/check-click-tracking.js` PASSED（公開HTML 75・アフィリエイト38・CTA13・商品12）。補助監査: sitemap 73URLの実ファイルとcanonical自己参照、noindex・drafts混入、title・description重複、H1、画像alt属性、PDF・DOCXのローカルリンク、robots.txt、孤立ページに異常なし。表示確認と共通ハーネスの結果はPR #112本文に記載。build/lint専用コマンドはない。外部リンクの到達確認はネットワーク制限のため未実施。
+- Search Console: docs/seo/sc-data/ なし。データ不足のため分析は未実施。
+- 季節需要（6〜10週間後＝2027-02-08〜03-08）: 春のお彼岸（3月中旬〜）の準備期間。article14の更新は編集カレンダーどおり2027-02上旬。
+- YMYL: 制度・期限・金額の記述は変更なし。新たな一次情報の照合なし。専門家レビューは任意・未実施のまま、監修済み表示なし。
+- 阻害要因: 外部ネットワーク不可（laws.e-gov.go.jp、法務省、国税庁、裁判所、掛川市、コクヨ、Amazon）。Search Consoleデータなし。
+- PR: ドラフトPR #112を更新（マージ・公開は未実施）
+- 次回予定（2027-01-04）: 月次確認、四半期のarticle08商品確認、半期YMYL事実確認。いずれも外部サイトの確認が必要。子どものいない夫婦の終活は、運営者の判断がなければ設計書のとおり案Aでnoindex下書きを検討。大幅更新枠は2027-01-06以降（2027-01-11の実行）。
