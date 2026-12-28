@@ -1,5 +1,34 @@
 # 情報源ポリシー（source-policy）
 
+## 2026-12-28 死亡後の手続きの2記事・SEO/AEOローカル修正（公開候補）
+
+対象：`/articles/article15.html` と `/column/bereavement-procedures-family-checklist/`。2026-12-28は実質編集・出典再照合日（日本時間）。既存公開日とURLは維持し、HTML dateModified・sitemap lastmod・inventory/keyword-map の最終実質更新日はローカルの候補値。公開・コミット・プッシュ・PR・マージ・デプロイは未実施。公開承認後に日付を再確認する。
+
+| 資料 | 照合した内容（要約） | 2026-12-28の確認方法 |
+|---|---|---|
+| 法務省 https://www.moj.go.jp/ONLINE/FAMILYREGISTER/5-4.html | 死亡を知った日を起算とする国内7日・国外3か月、届出地、死亡診断書等、取得困難時の相談 | 公式検索結果の本文取得。直接取得はHTTP 403、web open不可。京都市の死亡届案内 https://www.city.kyoto.lg.jp/bunshi/page/0000145226.html を直接取得（HTTP 200）し、国内7日・国外3か月の期限と届出地を照合 |
+| 日本年金機構 https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html | 2026-04-01更新。個人番号収録時の死亡届省略と、未支給年金・その他遺族給付の請求の区別 | 公式本文 |
+| 日本年金機構 https://www.nenkin.go.jp/section/faq/jukyu/jukyushatodoke/kyotsu/shibo/20140421.html | 2025-11-04更新。死亡届が必要な場合の期限10日（国民年金14日）・受給種類に応じた届出先 | 公式本文 |
+| 裁判所 https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_13/index.html ／ https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_14/index.html ／ https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_25/index.html | 相続開始を自分について知った時から3か月、限定承認は共同申述、伸長は申立てによる | 3資料の公式本文 |
+| 国税庁 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2022.htm ／ https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4205.htm | 2026-04-01現在法令等。準確定申告（必要な場合）、相続税（必要な場合）の起算日・申告納付期限 | 公式本文 |
+| 裁判所 https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_17/index.html | 遺言書の検認、検認不要の公正証書・遺言書情報証明書、封印ある遺言書の開封 | 公式本文 |
+| 法務省 https://www.moj.go.jp/MINJI/minji05_00599.html ／ https://www.moj.go.jp/MINJI/minji05_00565.html | 2024-04-01義務化、相続開始と取得を知った日から3年、遺産分割成立後の追加義務、2027-03-31の経過措置、正当理由なき違反時の過料 | 公式検索結果の本文取得（00599は2026-04-01表示）、直接取得はHTTP 403・web open不可。e-Gov不動産登記法と政府広報の検索結果でも照合 |
+| 国税庁 https://www.nta.go.jp/publication/pamph/sozoku/shikata-sozoku2026/index.htm | 令和8年分用の相続税申告案内 | web open不可だったがローカルHTTPS GETでHTTP 200、HTMLのtitle・見出しを確認し既存リンクを維持 |
+| 国税庁 https://www.nta.go.jp/about/introduction/torikumi/madoguchi_jikan/index.htm | 2026-08-03公表、10月1日以降の総合窓口原則9–15時、開庁時間内の時間外対応。申告期限と区別 | 公式本文 |
+| 京都市 https://www.city.kyoto.lg.jp/sogo/page/0000246812.html ／ https://www.city.kyoto.lg.jp/digitalbook/page/0000003155.html | 2026-11-04ページ表示、ハンドブック、コールセンター電話・平日9–17時、年末年始休止。京都市の例で全国共通ではない | 公式本文 |
+| 京都市 https://www.city.kyoto.lg.jp/bunshi/page/0000359294.html | 2026-10-26付発表が11月4日の配布・コールセンター受付開始を案内。案内ページの表示日だけではなく別発表を根拠とし、全国共通の制度新設とはしない | 公式本文 |
+
+- 既存2026-11-05の確認状況は履歴として保持。今回、京都市と年金機構の原文を再取得した。法務省2ページの直接取得は未確認のため、公開前の到達確認事項として残す。専門家レビュー未実施。
+- チェックリスト・家族の分担・問い合わせ会話例は編集提案。申告要否や代理権限・給付受給の個別判断は窓口・専門家へ。一次資料からの直接転載なし。
+- SEO根拠：Google検索セントラル（タイトルリンク・スニペット・クロール可能なリンク）とSearch Consoleパフォーマンスの公式文書を確認。タイトル・スニペットの表示や順位改善を保証しない。表示4件・3件という少数データにより効果・記事間競合を断定しない。
+
+### 2026-12-28 公開承認後の追加照合（PR前）
+
+- 運営者の明示承認を受け、既存2URL・初回公開日は維持、実質更新日2026-12-28を再確認。公開可否はPR・CI・最終検証による。
+- 法務省「死亡届」「相続登記の申請義務化について」HTMLは再取得でもHTTP 403、公式検索取得本文を再照合。代替の公式PDFを取得ツールのPDF原文表示で確認（ローカルHTTPS GETの法務省PDFは403）：法務省等「高齢者等終身サポート事業者ガイドライン」（2024年6月、27～28頁）https://www.moj.go.jp/content/001420018.pdf#page=28 、法務省「相続登記の申請義務の内容とその履行方法について（詳細）」https://www.moj.go.jp/content/001475005.pdf#page=6 、法務省民事局の周知資料 https://www.moj.go.jp/content/001422706.pdf 。死亡届の国内7日・国外3か月、届出地、登記の基本・追加的義務、2027年3月末の経過措置、過料を照合。
+- e-Gov法令APIから戸籍法（https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000224 、25・86～88条）と不動産登記法（https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000123 、76条の2・3、164条）のXML原文をそれぞれHTTP 200で取得し照合。改正法附則の単独API取得は404のため経過措置は法務省の公式案内・周知PDFで照合。京都市の死亡届本文もweb取得で再確認した。
+- 本文に公式PDFの補足リンクを追加、遺産分割後の登記と相続人申告登記の区別を補足。法務省HTMLへの直接アクセス制限は隠さず、代替一次資料による判断と区別。法務・税務の専門家レビューは未実施。既存の注意事項を保持。
+
 ## 2026-12-11 親の足の傷と受診相談の準備（ローカル下書き）
 
 - 対象：`drafts/parent-foot-health-consultation-checklist/index.html`。未公開・noindex・sitemap非掲載・記事日付未定。2026-12-11は原稿作成・出典確認日で公開日ではない。
