@@ -685,3 +685,11 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 
 - /column/pet-owner-shukatsu-checklist/。PR #112の設計を参照。12/16に原稿・出典記録作成、12/17に環境省chip・Q&A、厚労省狂犬病予防法・特例、動物愛護管理法の自治体掲載PDF、民法公式PDF、信託法・法務省の公式検索本文、東京都の相談案内等を再照合。詳細は `pet-owner-shukatsu-checklist/source-review.md`・publication-review.md。e-Gov現行HTMLや指定登録機関の相続時個別手続きの直接確認は未完了。推測で補わない。
 - 一時預かりと所有者変更、飼い主死亡と犬猫死亡の届出、国登録と自治体登録、特例、相続と世話の担当を区別。終生飼養は努力義務。費用・受入・相続の結果を保証せず専門家へ誘導。一般例・編集提案・AI生成画像の表示、専門家レビュー未実施を明示。
+
+## 2026-12-29 福祉用具レンタル料金の照合（公開承認済み）
+
+対象は `/column/welfare-equipment-rental-price-checklist/`。下記は2026-12-29に原文と掲載ファイルを確認。5項目・メモ・会話例は編集提案。
+
+- 厚生労働省 [介護保険最新情報 Vol.1566](https://www.mhlw.go.jp/content/001786776.pdf)（2026-12-28）。2027年4月貸与分から適用予定。12月1日の暫定版から上限・全国平均・取扱い等に変更なし。現在の契約額との比較ではない。
+- [福祉用具・住宅改修](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html#h2_free3)・[第32回価格表](https://www.mhlw.go.jp/content/12300000/001786796.xlsx)・[過去公表分](https://www.mhlw.go.jp/stf/newpage_14518.html)。商品コード・商品名・型番・全国平均・上限の各列と、コード変更後も上限が適用される旨を確認。
+- テクノエイド協会 [商品コード一覧の掲載元](https://www.techno-aids.or.jp/tekisei/index.shtml)の[2027年1月1日時点版](https://www.techno-aids.or.jp/download.php?file=%2Ftekisei%2Fcodelist202701.xlsx)でコード・商品名・型番を確認。コード一覧の基準日と価格適用月は区別する。
