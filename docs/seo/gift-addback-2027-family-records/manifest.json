@@ -1,0 +1,39 @@
+{
+  "title": "2027年の生前贈与加算｜7年になる時期と家族で残す記録",
+  "slug": "gift-addback-2027-family-records",
+  "draft_date": "2027-01-01",
+  "publication_date": null,
+  "news_count": 5,
+  "shukatsu_related_count": 3,
+  "image": {
+    "path": "images/gift-addback-2027-family-records-hero.png",
+    "width": 1672,
+    "height": 941
+  },
+  "files": [
+    {
+      "path": "01-news-brief.txt",
+      "sha256": "63d9bd96e0057b9ae731c4f65242d3ccc5af780bb5d097b5fcff502de456fad6"
+    },
+    {
+      "path": "02-lp-article.txt",
+      "sha256": "ba414b7c6f2b79a18029ea54e222a84f2acc854a0717602bcde2378ac4bf2bba"
+    },
+    {
+      "path": "03-claude-code-prompt.txt",
+      "sha256": "9dd156512026ba29ca3e94702c861d1a496d2d9ad74b82f57fce4a3526948f98"
+    },
+    {
+      "path": "04-image-and-review.txt",
+      "sha256": "a857b7b747f69610cb5c6e49dfdda1cedad79d05177570e934325d90e32c6053"
+    },
+    {
+      "path": "05-publish-after-approval.txt",
+      "sha256": "4411f9d509a3ee13c6b1b7329226c5c7d8d8e5736b32579a81b87dee27901788"
+    },
+    {
+      "path": "images/gift-addback-2027-family-records-hero.png",
+      "sha256": "3777836ac598d7d8f84c59e1f4a1c98baee7794feaa330e5909d8dddf8f4731d"
+    }
+  ]
+}

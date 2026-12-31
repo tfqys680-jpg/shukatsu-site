@@ -1596,3 +1596,9 @@
 - 変更：`/column/shukatsu-information-registration-checklist/` に #sec5、目次、出典[8][9]、記事の範囲と確認日の記述。
 - ローカル実装の確認後、運営者がコミット・プッシュ・PR・マージ・公開を明示承認。最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapを2026-12-31へ同期（公開日2026-11-24は維持）。
 - 未実施：Search Console申請、スマートフォン実機確認、専門家レビュー、川崎市資料の再確認。
+
+## 2027-01-01 生前贈与加算の移行期間と家族の記録（公開承認済み）
+
+- 運営者指定の原稿・画像をmanifestと照合し、/column/gift-addback-2027-family-records/ を公開用に実装。生前贈与加算を主題とする既存記事はなく、article15・遺言関連記事とは検索意図を分けた。
+- 国税庁No.4161・4103・4408、令和5年度改正のあらまし、相続税法第19条の原文を直接取得して照合。専門家レビュー未実施。詳細は source-policy.md、ymyl-review-queue.md、`gift-addback-2027-family-records/source-review.md`。
+- トップ新着・全記事、親の終活ハブ、article15、相続のオンラインサービス記事の関連記事、sitemap・台帳を同期。既存記事はリンク追加のみで実質更新日は維持。検証結果は公開PRを参照。
