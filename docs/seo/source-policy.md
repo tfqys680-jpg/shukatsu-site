@@ -693,3 +693,13 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 - 厚生労働省 [介護保険最新情報 Vol.1566](https://www.mhlw.go.jp/content/001786776.pdf)（2026-12-28）。2027年4月貸与分から適用予定。12月1日の暫定版から上限・全国平均・取扱い等に変更なし。現在の契約額との比較ではない。
 - [福祉用具・住宅改修](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html#h2_free3)・[第32回価格表](https://www.mhlw.go.jp/content/12300000/001786796.xlsx)・[過去公表分](https://www.mhlw.go.jp/stf/newpage_14518.html)。商品コード・商品名・型番・全国平均・上限の各列と、コード変更後も上限が適用される旨を確認。
 - テクノエイド協会 [商品コード一覧の掲載元](https://www.techno-aids.or.jp/tekisei/index.shtml)の[2027年1月1日時点版](https://www.techno-aids.or.jp/download.php?file=%2Ftekisei%2Fcodelist202701.xlsx)でコード・商品名・型番を確認。コード一覧の基準日と価格適用月は区別する。
+
+## 2026-12-31 /column/shukatsu-information-registration-checklist/ #sec5（鈴鹿市の例の追記。公開承認済み）
+
+| 記載箇所 | 内容 | 出典 | 確認日 |
+|---|---|---|---|
+| #sec5 全体 | 鈴鹿市終活情報登録事業（ページ番号1018164、2026年12月2日更新）：対象4要件、照会への回答方式、入院時の支援・葬儀・遺言の執行等は行わない、電話で来課予約、2027年1月4日受付開始 | https://www.city.suzuka.lg.jp/fukushi/korei/1018164.html | 2026-12-31（HTTP 200・本文照合） |
+| #sec5 比較表・登録後 | 案内チラシ（作成日の表示なし）：住民登録、親族がいても疎遠等の事情があれば対象となる旨、登録項目、携帯用・住宅掲示用カード、変更届出、年1回誕生月の確認通知 | https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/018/164/001.pdf | 2026-12-31（HTTP 200・本文照合） |
+
+- 鈴鹿市の登録手数料の有無は両資料に明記がないため、本文に書いていない（チラシは証明書類等の取得費用が登録者負担とのみ記載）。
+- 川崎市の記述は変更していない。川崎市の資料は今回再確認していない。
