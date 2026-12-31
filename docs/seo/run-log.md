@@ -1589,3 +1589,10 @@
 - 阻害要因: 外部ネットワーク不可（laws.e-gov.go.jp、法務省、国税庁、裁判所、掛川市、コクヨ、Amazon）。Search Consoleデータなし。
 - PR: ドラフトPR #112を更新（マージ・公開は未実施）
 - 次回予定（2027-01-04）: 月次確認、四半期のarticle08商品確認、半期YMYL事実確認。いずれも外部サイトの確認が必要。子どものいない夫婦の終活は、運営者の判断がなければ設計書のとおり案Aでnoindex下書きを検討。大幅更新枠は2027-01-06以降（2027-01-11の実行）。
+
+## 2026-12-31 終活情報登録記事へ鈴鹿市の例を追記（公開承認済み）
+
+- 新規記事案（municipal-shukatsu-information-registration-checklist）は既存の川崎市の記事と検索意図が重なるため、運営者の了承を得て既存記事への追記に変更。新規URL・画像追加なし。
+- 変更：`/column/shukatsu-information-registration-checklist/` に #sec5、目次、出典[8][9]、記事の範囲と確認日の記述。
+- ローカル実装の確認後、運営者がコミット・プッシュ・PR・マージ・公開を明示承認。最終更新日・dateModified・sitemap lastmod・content-inventory・keyword-mapを2026-12-31へ同期（公開日2026-11-24は維持）。
+- 未実施：Search Console申請、スマートフォン実機確認、専門家レビュー、川崎市資料の再確認。
