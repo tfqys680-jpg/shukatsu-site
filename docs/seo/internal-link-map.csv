@@ -266,3 +266,8 @@
 /parent-shukatsu/,/column/gift-addback-2027-family-records/,ハブ→記事,親の終活に関わる記事一覧
 /articles/article15.html,/column/gift-addback-2027-family-records/,記事→記事,関連記事から生前贈与加算と記録の整理へ
 /column/inheritance-online-service-data-backup/,/column/gift-addback-2027-family-records/,記事→記事,関連記事から生前贈与加算と記録の整理へ
+/column/independent-senior-housing-family-checklist/,/column/senior-housing-registration-operation-checklist/;/column/nursing-home-transfer-contract-checklist/;/column/housing-type-nursing-home-registration-checklist/;/column/mimoto-hosho-keiyaku-checklist/;/column/family-home-future-plan-checklist/;/cost/;/where-to-ask/;/parent-shukatsu/,記事→記事/柱,本文の深掘り・関連記事欄・CTA（where-to-ask）
+/,/column/independent-senior-housing-family-checklist/,トップ→記事,新着・全記事一覧
+/parent-shukatsu/,/column/independent-senior-housing-family-checklist/,ハブ→記事,記事一覧から比較5項目へ
+/column/senior-housing-registration-operation-checklist/,/column/independent-senior-housing-family-checklist/,記事→記事,関連記事から自立段階の住宅比較へ
+/column/nursing-home-transfer-contract-checklist/,/column/independent-senior-housing-family-checklist/,記事→記事,関連記事から自立段階の住宅比較へ

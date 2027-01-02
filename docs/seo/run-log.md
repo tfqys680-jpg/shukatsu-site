@@ -1602,3 +1602,8 @@
 - 運営者指定の原稿・画像をmanifestと照合し、/column/gift-addback-2027-family-records/ を公開用に実装。生前贈与加算を主題とする既存記事はなく、article15・遺言関連記事とは検索意図を分けた。
 - 国税庁No.4161・4103・4408、令和5年度改正のあらまし、相続税法第19条の原文を直接取得して照合。専門家レビュー未実施。詳細は source-policy.md、ymyl-review-queue.md、`gift-addback-2027-family-records/source-review.md`。
 - トップ新着・全記事、親の終活ハブ、article15、相続のオンラインサービス記事の関連記事、sitemap・台帳を同期。既存記事はリンク追加のみで実質更新日は維持。検証結果は公開PRを参照。
+
+## 2027-01-02 自立段階の高齢者住宅選び（公開承認済み）
+
+- 運営者指定の原稿・画像をmanifestと照合し、下書きの確認後、運営者の明示承認を受けて `/column/independent-senior-housing-family-checklist/` を公開用に実装。
+- トップ新着・全記事、親の終活ハブ、サ高住と老人ホーム退去条件の関連記事、sitemap、台帳を同期。既存記事はリンク追加のみで実質更新日は維持。検証結果は `independent-senior-housing-family-checklist/implementation-review.md`。

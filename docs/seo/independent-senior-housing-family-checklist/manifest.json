@@ -1,0 +1,47 @@
+{
+  "briefDateJST": "2027-01-02",
+  "status": "unpublished-draft",
+  "site": "shukatsu-guide.jp",
+  "title": "元気なうちの高齢者住宅選び｜自立・費用・将来の介護を確認する5項目",
+  "slug": "independent-senior-housing-family-checklist",
+  "article": "02-lp-article.txt",
+  "localInstructions": "03-claude-code-prompt.txt",
+  "approvalInstructions": "04-approved-publication-prompt.txt",
+  "image": "images/independent-senior-housing-family-checklist-hero.png",
+  "imageDimensions": {
+    "width": 1672,
+    "height": 941
+  },
+  "files": [
+    {
+      "path": "01-news-brief.txt",
+      "bytes": 5170,
+      "sha256": "d662dca75615b87e1b3b2d4b6d120552f427100cf19cb9a27453f9d231cae085"
+    },
+    {
+      "path": "02-lp-article.txt",
+      "bytes": 11209,
+      "sha256": "d5591612e286cde35a78130ee8fbdb89b33d895ebbb6d6fe3582c17224800365"
+    },
+    {
+      "path": "03-claude-code-prompt.txt",
+      "bytes": 6073,
+      "sha256": "65477c7a58c8de2d1a426908e115079b8b8c1706af12f2717b4a537e2abe8697"
+    },
+    {
+      "path": "04-approved-publication-prompt.txt",
+      "bytes": 4759,
+      "sha256": "3cc643ef2d277f5c95459e6ebacdcfda1a04a934b234cc73f91a847c5ccb49b7"
+    },
+    {
+      "path": "05-image-guide.txt",
+      "bytes": 3040,
+      "sha256": "033b92f19c19a673913a7423396eb15c3671c259329cf89c4e7826f572cabfc0"
+    },
+    {
+      "path": "images/independent-senior-housing-family-checklist-hero.png",
+      "bytes": 2070395,
+      "sha256": "0aa922a36da52f3b0137b3dda6b9403520b841a2c1c782a8579ec1435e32488a"
+    }
+  ]
+}

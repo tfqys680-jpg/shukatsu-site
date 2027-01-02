@@ -707,3 +707,10 @@ Web取得で福津市の11/6更新・11/22開催・会場・無料・申込な�
 ## 2027-01-01 生前贈与加算の移行期間（公開承認済み）
 
 - 国税庁No.4161・4103・4408（いずれも令和8年4月1日現在法令等）、令和5年度改正のあらまし、e-Gov相続税法第19条を直接取得して照合。2027年の新発表ではなく既存改正の移行時期として扱う。詳細は `gift-addback-2027-family-records/source-review.md`。専門家レビュー未実施。運営者が公開を明示承認。
+
+## 2027-01-02 自立段階の高齢者住宅選び（公開承認済み）
+
+- 対象：`/column/independent-senior-housing-family-checklist/`。公開直前にも下記の原文を再確認し、本文との差異なし。
+- LIFULL 2026-12-17発表 https://lifull.com/news/51762/ ：12.0％→27.4％、期間、「自立」の定義を原文で照合。同サイトの問い合わせ割合であり全国の入居率ではない。制度・料金の予測は不採用。
+- 国土交通省 https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html ：登録基準と、2026-12-25更新の情報提供システム全機能停止を照合。2027-01-02時点で未復旧・再開時期の記載なし。
+- 詳細：`independent-senior-housing-family-checklist/source-review.md`。
